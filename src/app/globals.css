@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root { --bg: #faf8f4; --surface: #ffffff; --ink: #24211d; --muted: #6f685e; --line: #e6e0d6; --accent: #b23a2b; --good: #2f7d4f; --bad: #c0362c; }
+.dark { --bg: #17161a; --surface: #1f1e23; --ink: #ece8e1; --muted: #a39d93; --line: #35333a; --accent: #e3705f; --good: #5fbd86; --bad: #f0776b; color-scheme: dark; }
+
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-ink: var(--ink); --color-muted: var(--muted);
+  --color-line: var(--line); --color-accent: var(--accent); --color-good: var(--good); --color-bad: var(--bad);
+}
+
+body { background: var(--bg); color: var(--ink); font-family: var(--font-sans), var(--font-jp), sans-serif; line-height: 1.7; }
+[lang="ja"] { font-family: var(--font-jp), sans-serif; }
+.kaisho { font-family: var(--font-klee), var(--font-jp), serif !important; }
+rt { font-size: 0.55em; color: var(--muted); user-select: none; }
+.no-furigana rt { visibility: hidden; }
+input[type="range"] { accent-color: var(--accent); }
+button:not(:disabled) { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@utility card { border: 1px solid var(--line); background: var(--surface); border-radius: 0.75rem; padding: 1rem; }
+@utility btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; border: 1px solid var(--line); background: var(--surface); border-radius: 0.6rem; padding: 0.45rem 0.9rem; font-size: 0.875rem; &:hover:not(:disabled) { border-color: var(--accent); } &:disabled { opacity: 0.45; } }
+@utility btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; background: var(--accent); color: var(--surface); border-radius: 0.6rem; padding: 0.55rem 1.1rem; font-weight: 600; }
+@utility icon-btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 0.5rem; padding: 0.45rem; color: var(--muted); &:hover:not(:disabled) { color: var(--accent); } &:disabled { opacity: 0.3; } }
+@utility chip { display: inline-flex; align-items: center; gap: 0.3rem; border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 0.75rem; font-size: 0.875rem; &[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); } }
+
+/* Nội dung bài học chuyển từ tài liệu gốc */
+.prose-jp { overflow-wrap: anywhere; }
+.prose-jp [id] { scroll-margin-top: 4.5rem; }
+.prose-jp h2 { font-size: 1.2rem; font-weight: 700; margin: 1.5rem 0 0.6rem; }
+.prose-jp h3, .prose-jp h4 { font-weight: 700; margin: 1rem 0 0.4rem; }
+.prose-jp p { margin: 0.5rem 0; }
+.prose-jp ul { list-style: disc; padding-left: 1.3rem; }
+.prose-jp ol { list-style: decimal; padding-left: 1.3rem; }
+.prose-jp a { color: var(--accent); text-decoration: underline; }
+.prose-jp img { max-width: 100%; height: auto; border-radius: 0.5rem; margin: 0.5rem auto; }
+.prose-jp div:has(> table) { overflow-x: auto; }
+.prose-jp table { border-collapse: collapse; min-width: 100%; font-size: 0.925rem; }
+.prose-jp th, .prose-jp td { border: 1px solid var(--line); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; overflow-wrap: normal; }
+.prose-jp th { background: color-mix(in srgb, var(--accent) 7%, transparent); }
+.prose-jp .nfs-pt, .prose-jp .concept-card, .prose-jp .quick-answer-card, .prose-jp .reading-passage-card, .prose-jp .nhf-callout, .prose-jp .nfw-list > li {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 0.75rem; padding: 0.75rem 1rem; margin: 0.75rem 0; }
+.prose-jp .nfs-form { font-weight: 600; color: var(--accent); }
+.prose-jp .nfs-pt > div:has(> [lang="ja"]) { border-left: 3px solid var(--line); padding-left: 0.75rem; margin: 0.6rem 0; }
+.prose-jp .say { border: 1px solid var(--line); border-radius: 999px; padding: 0 0.6rem; font-size: 0.75rem; color: var(--accent); }
+.prose-jp details { margin: 0.5rem 0; }
+.prose-jp summary { cursor: pointer; font-weight: 600; }
+
+/* Ô viết: lớn hơn trên tablet và máy tính đủ cao */
+.writing-pad { --cell: 260px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+@media (min-width: 768px) and (min-height: 700px) { .writing-pad { --cell: 400px; } }
+
+/* Màn cảm ứng: vùng chạm tối thiểu 44px */
+@media (pointer: coarse) {
+  .btn, .btn-primary, .chip, .icon-btn, .prose-jp summary { min-height: 44px; }
+  .icon-btn, .chip { min-width: 44px; justify-content: center; }
+  .prose-jp .say { min-height: 40px; min-width: 56px; }
+  input[type="range"] { height: 32px; }
+}
+
+/* Bảng tổng quan kanji của tài liệu gốc */
+.prose-jp ul.nkl-tiles { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 0.5rem; }
+.prose-jp .nkl-tiles a { display: flex; flex-direction: column; align-items: center; height: 100%; padding: 0.5rem; border: 1px solid var(--line); border-radius: 0.6rem; background: var(--surface); color: var(--ink); text-decoration: none; text-align: center; line-height: 1.4; }
+.prose-jp .nkl-tiles a:hover { border-color: var(--accent); }
+.prose-jp .nkl-tiles b { font-size: 1.75rem; }
+.prose-jp .nkl-tiles i { font-style: normal; font-size: 0.75rem; font-weight: 700; color: var(--accent); }
+.prose-jp .nkl-tiles small { color: var(--muted); }
