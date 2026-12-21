@@ -2,7 +2,10 @@
 Thứ tự: 25 bài Minna 26–50 (kèm chuyên đề ngữ pháp, từ vựng, kanji, đọc hiểu, nghe) → luyện đề JLPT.
 Mỗi bài Minna được xếp thành 1–2 ngày, tải cân bằng, tối đa HARD_CAP phút/ngày."""
 import math
+import sys
 
+unit_head = None  # gán ở cuối file
+VOCAB_CHUNK = 8
 REVIEW_EVERY = 6   # sau 6 ngày học có 1 ngày ôn tập
 TARGET = 60        # số phút mục tiêu cho một ngày
 HARD_CAP = 65      # không ngày học nào vượt quá mức này
@@ -78,13 +81,20 @@ def shorten(s, n=64):
     return cut + '…'
 
 
-def build_plan(lessons):
+def minna_head(num, by_id):
+    mid = f'ngu-phap-minna-no-nihongo-bai-{num}'
+    return mid, f"Minna bài {num}", shorten(by_id[mid]['title'].split(': ', 1)[1])
+
+
+def build_plan(lessons, cfg=None):
+    """cfg: module lộ trình của cấp khác dùng chung cách xếp ngày; bỏ trống là N4."""
+    cfg = cfg or sys.modules[__name__]
     by_id = {l['id']: l for l in lessons}
 
     def minutes(i):
         lesson = by_id[i]
         drill = 5 if lesson['category'] == 'grammar' and any(b['t'] == 'listen' for b in lesson['blocks']) else 0
-        return LONG.get(i) or MINUTES[lesson['category']] + drill
+        return cfg.LONG.get(i) or cfg.MINUTES[lesson['category']] + drill
 
     def pack(ids):
         """Chia dãy bài (giữ thứ tự) thành ít ngày nhất có thể, tải đều nhau."""
@@ -100,24 +110,23 @@ def build_plan(lessons):
         return out
 
     learning = []  # (phase, title, ids[, tùy chọn của ngày kiểm tra tổng hợp])
-    for num, spec in UNITS.items():
-        mid = f'ngu-phap-minna-no-nihongo-bai-{num}'
-        name = shorten(by_id[mid]['title'].split(': ', 1)[1])
-        groups = pack([mid] + [pid(t) for t in spec.split()])
+    for num, spec in cfg.UNITS.items():
+        mid, head, name = cfg.unit_head(num, by_id)
+        groups = pack([mid] + [cfg.pid(t) for t in spec.split()])
         for k, ids in enumerate(groups):
-            title = f'Minna bài {num}: {name}' if k == 0 else f'Minna bài {num}: luyện tập và mở rộng' + (f' ({k + 1})' if k > 1 else '')
+            title = f'{head}: {name}' if k == 0 else f'{head}: luyện tập và mở rộng' + (f' ({k + 1})' if k > 1 else '')
             learning.append(('core', title, ids))
     # Ngày kiểm tra tổng hợp kanji và từ vựng, theo đúng thứ tự đã học
-    order = [pid(t) for spec in UNITS.values() for t in spec.split()]
-    kanji = [i for i in order if i.startswith('kanji-n4__')]  # 14 bài của trang gốc + 3 bài bổ sung
-    vocab = [i for i in order if i.startswith('tu-vung-n4__')]
+    order = [cfg.pid(t) for spec in cfg.UNITS.values() for t in spec.split()]
+    kanji = [i for i in order if i.startswith(cfg.PREFIX['k'])]
+    vocab = [i for i in order if i.startswith(cfg.PREFIX['v'])]
     chunks = lambda xs, n: [xs[i:i + n] for i in range(0, len(xs), n)]
     for part, ids in enumerate(chunks(kanji, math.ceil(len(kanji) / 2)), 1):
         learning.append(('exam', f'Ôn kanji ({part}/2): {len(ids)} bài', ids, {'title': f'Kiểm tra kanji phần {part}/2', 'words': 24}))
-    for part, ids in enumerate(chunks(vocab, 8), 1):
+    for part, ids in enumerate(chunks(vocab, cfg.VOCAB_CHUNK), 1):
         learning.append(('exam', f'Ôn từ vựng ({part}/3): {len(ids)} chủ đề', ids, {'title': f'Kiểm tra từ vựng phần {part}/3', 'words': 60}))
-    for title, tokens in EXAM_DAYS:
-        learning.append(('exam', title, [pid(t) for t in tokens.split()]))
+    for title, tokens in cfg.EXAM_DAYS:
+        learning.append(('exam', title, [cfg.pid(t) for t in tokens.split()]))
 
     days, block = [], []
 
@@ -143,7 +152,7 @@ def build_plan(lessons):
 
     used = [t['id'] for d in days for t in d['tasks'] if t['type'] == 'lesson']
     assert len(used) == len(set(used)), sorted({i for i in used if used.count(i) > 1})
-    missing = set(by_id) - set(used) - LIBRARY_ONLY
+    missing = set(by_id) - set(used) - cfg.LIBRARY_ONLY
     assert not missing, ('bài chưa vào lộ trình', sorted(missing))
     unknown = set(used) - set(by_id)
     assert not unknown, ('bài không tồn tại', sorted(unknown))
@@ -151,3 +160,6 @@ def build_plan(lessons):
             and not any('day-du' in t['id'] for t in d['tasks'])]  # đề đầy đủ phải làm liền một buổi
     assert not over, ('ngày quá tải', over)
     return days
+
+
+unit_head = minna_head

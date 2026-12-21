@@ -2,7 +2,7 @@
 import { Clock, Play, Volume2 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { addMissed, setScore, useProgress } from '@/lib/progress';
-import type { Block, ListenBlock, QuizBlock } from '@/lib/types';
+import type { Block, ListenBlock, QuizBlock, ScoreKey } from '@/lib/types';
 import Html from './Html';
 import ListenCard from './ListenCard';
 import Quiz from './Quiz';
@@ -16,11 +16,13 @@ type Attempt = {
 };
 const NEW: Attempt = { stage: 0, phase: 'ready', deadline: 0, answers: {}, played: [] };
 
-// Điểm quy đổi tối đa, điểm liệt và điểm đỗ của JLPT N5, N4
-const SCORES = { lang: { label: 'Kiến thức ngôn ngữ và Đọc hiểu', max: 120, min: 38 }, listen: { label: 'Nghe hiểu', max: 60, min: 19 } };
-const PASS: Record<string, number> = { n5: 80, n4: 90 };
+// Điểm quy đổi tối đa, điểm liệt và điểm đỗ của JLPT. N5, N4 gộp Đọc hiểu vào Kiến thức ngôn ngữ; N3 tính riêng.
+const LISTEN = { key: 'listen' as ScoreKey, label: 'Nghe hiểu', max: 60, min: 19 };
+const BASIC = [{ key: 'lang' as ScoreKey, label: 'Kiến thức ngôn ngữ và Đọc hiểu', max: 120, min: 38 }, LISTEN];
+const SPLIT = [{ key: 'lang' as ScoreKey, label: 'Kiến thức ngôn ngữ', max: 60, min: 19 }, { key: 'read' as ScoreKey, label: 'Đọc hiểu', max: 60, min: 19 }, LISTEN];
+const EXAM: Record<string, { pass: number; scores: typeof BASIC }> = { n5: { pass: 80, scores: BASIC }, n4: { pass: 90, scores: BASIC }, n3: { pass: 95, scores: SPLIT } };
 
-type Section = { title: string; minutes: number; score: 'lang' | 'listen'; items: { b: Block; i: number }[] };
+type Section = { title: string; minutes: number; score: ScoreKey; items: { b: Block; i: number }[] };
 
 function split(blocks: Block[]) {
   const intro: Block[] = [];
@@ -62,7 +64,7 @@ function OnceAudio({ src, done, onDone }: { src: string; done: boolean; onDone: 
       <button type="button" className="btn-primary" disabled={done || playing} onClick={play}>
         {playing ? <Volume2 size={18} /> : <Play size={18} />} {done ? 'Đã nghe' : playing ? 'Đang phát…' : 'Nghe (1 lần)'}
       </button>
-      {error && <span className="text-sm text-bad">Không phát được file âm thanh. Hãy chạy <code>npm run data</code> (N5) hoặc <code>npm run data -- n4</code>.</span>}
+      {error && <span className="text-sm text-bad">Không phát được file âm thanh. Hãy chạy <code>npm run data</code> (N5), <code>npm run data -- n4</code> hoặc <code>npm run data -- n3</code>.</span>}
     </div>
   );
 }
@@ -98,7 +100,9 @@ export default function ExamView({ blocks, scoreKey, onComplete }: { blocks: Blo
   const top = useRef<HTMLDivElement>(null);
   const scores = useProgress().scores;
   const level = scoreKey.split(':')[0];
-  const pass = PASS[level];
+  const { pass, scores: parts } = EXAM[level];
+  /** Các câu thuộc một phần tính điểm: câu có ghi riêng (đọc hiểu) thì theo câu, còn lại theo phần thi */
+  const scored = (key: ScoreKey) => sections.flatMap((s) => s.items.filter((x) => x.b.t === 'quiz' && (x.b.score ?? s.score) === key));
 
   useEffect(() => { setNow(Date.now()); setAttempt(loadAttempt(scoreKey)); }, [scoreKey]);
   const running = attempt?.phase === 'run';
@@ -131,8 +135,8 @@ export default function ExamView({ blocks, scoreKey, onComplete }: { blocks: Blo
       return;
     }
     update((a) => ({ ...a, phase: 'done' }));
-    for (const key of ['lang', 'listen'] as const) {
-      const t = tally(attempt.answers, sections.filter((s) => s.score === key).flatMap((s) => s.items));
+    for (const { key } of parts) {
+      const t = tally(attempt.answers, scored(key));
       setScore(`${scoreKey}:${key}`, t.correct, t.total);
     }
     const all = tally(attempt.answers, quizzes);
@@ -155,9 +159,9 @@ export default function ExamView({ blocks, scoreKey, onComplete }: { blocks: Blo
   const numbers = new Map(quizzes.map((x) => [x.i, ++num]));
 
   if (attempt.phase === 'done') {
-    const rows = (['lang', 'listen'] as const).map((key) => {
-      const t = tally(attempt.answers, sections.filter((s) => s.score === key).flatMap((s) => s.items));
-      return { ...SCORES[key], ...t, point: t.total ? Math.round((t.correct / t.total) * SCORES[key].max) : 0 };
+    const rows = parts.map((p) => {
+      const t = tally(attempt.answers, scored(p.key));
+      return { ...p, ...t, point: t.total ? Math.round((t.correct / t.total) * p.max) : 0 };
     });
     const total = rows.reduce((a, r) => a + r.point, 0);
     const passed = total >= pass && rows.every((r) => r.point >= r.min);
@@ -208,7 +212,7 @@ export default function ExamView({ blocks, scoreKey, onComplete }: { blocks: Blo
 
   const section = sections[attempt.stage];
   if (attempt.phase === 'ready') {
-    const last = scores[`${scoreKey}:lang`] && scores[`${scoreKey}:listen`];
+    const last = parts.every((p) => scores[`${scoreKey}:${p.key}`]);
     return (
       <div ref={top} className="space-y-4">
         {attempt.stage === 0 && intro.map((b, i) => (b.t === 'html' ? <Html key={i} html={b.html} /> : null))}

@@ -17,18 +17,29 @@ Mỗi địa chỉ lưu tiến trình riêng, muốn chuyển thì xuất/nhập
 
 `nihongofree-n5/` là tài liệu gốc, không sửa trực tiếp. `npm run data` chuyển tài liệu thành
 `src/data/n5/` và chép audio, ảnh, PDF sang `public/n5/`.
+N4 và N3 làm tương tự: `npm run data -- n4`, `npm run data -- n3` (N3 cần dữ liệu N5 và N4 đã tạo trước).
 
 | File | Việc |
 | --- | --- |
 | `scripts/build_data.py` | Đọc HTML gốc, lọc sạch, tách từ vựng, kanji, câu hỏi, bài nghe |
 | `scripts/extra_n5.py`, `extra_n5_minna.py`, `extra_n5_mock.py` | Nội dung N5 soạn bổ sung: bài tập Minna, 3 đề đầy đủ, từ còn thiếu |
+| `scripts/extra_n5_them.py` | Từ và ngữ pháp N5 còn thiếu khi đối chiếu với OpenJLPT |
+| `scripts/only_openjlpt.py` | Loại từ vựng và kanji không có trong OpenJLPT |
 | `scripts/extra_listen.py` | Luyện nghe cuối mỗi bài Minna; audio giọng máy, tạo file mới cần macOS (`say`) |
 | `scripts/extra_work*.py` | Bài công việc: mẫu câu, hội thoại, đóng vai, đánh giá cuối cấp (audio cần `say` và `ffmpeg`) |
 | `scripts/extra_intro.py`, `extra_furigana.py` | Bài nhập môn ngày 1; furigana cho chữ chưa dạy trong đề thi |
+| `scripts/extra_n3_mock.py`, `extra_work_n3.py` | N3 do trợ lý soạn: 3 đề đầy đủ, 9 câu 即時応答, bài công việc và đánh giá |
+| `scripts/plan_n3.py`, `plan_n4.py` | Lộ trình N3, N4 |
 | `scripts/plan.py` | Lộ trình theo ngày (muốn đổi thứ tự hay tải lượng thì sửa ở đây) |
 | `scripts/check_coverage.py` | Đối chiếu dữ liệu với tài liệu gốc |
 
 Tiến trình học lưu trong `localStorage`; xuất/nhập file JSON ở trang chủ.
+
+## Tra cứu N5–N1
+
+`src/data/openjlpt/` là bản sao dữ liệu của [OpenJLPT](https://github.com/evanclan/OpenJLPT) (commit `0d1d341`, CC BY-SA 4.0),
+không sửa trực tiếp. Trang `/courses/<cấp>/ref/vocab`, `kanji`, `grammar` đọc từ đây; nghĩa tiếng Việt và âm Hán Việt
+được ghép từ dữ liệu khoá học khi trùng từ hoặc chữ.
 
 ## Thứ tự nét
 

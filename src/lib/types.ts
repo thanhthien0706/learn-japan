@@ -1,6 +1,8 @@
 export type Category = 'vocab' | 'grammar' | 'kanji' | 'reading' | 'listening' | 'mock' | 'guide' | 'work';
 
-export type QuizBlock = { t: 'quiz'; id: string; q: string; options: { html: string; correct: boolean }[]; explain: string; context?: boolean };
+/** Phần tính điểm: kiến thức ngôn ngữ, đọc hiểu (chỉ tách riêng từ N3), nghe hiểu */
+export type ScoreKey = 'lang' | 'read' | 'listen';
+export type QuizBlock = { t: 'quiz'; id: string; q: string; options: { html: string; correct: boolean }[]; explain: string; context?: boolean; score?: ScoreKey };
 export type ListenBlock = {
   t: 'listen'; title: string; audio: string; image: { src: string; alt: string } | null;
   situation: string; lines: string[]; vi: string[];
@@ -18,7 +20,7 @@ export type Block =
   | QuizBlock
   | ListenBlock
   /** Mở đầu một phần thi có bấm giờ của đề thi thử đầy đủ */
-  | { t: 'section'; title: string; minutes: number; score: 'lang' | 'listen' }
+  | { t: 'section'; title: string; minutes: number; score: ScoreKey }
   | { t: 'words'; items: Word[] }
   | { t: 'kanji'; items: Kanji[] };
 

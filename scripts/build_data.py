@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
-"""Chuyển tài liệu nihongofree-<cấp>/ thành dữ liệu JSON cho web. Chạy: python3 scripts/build_data.py [n5|n4]"""
+"""Chuyển tài liệu nihongofree-<cấp>/ thành dữ liệu JSON cho web. Chạy: python3 scripts/build_data.py [n5|n4|n3]"""
 import glob, hashlib, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dom import N, load
 import plan as plan_n5
 import plan_n4
+import plan_n3
 import extra_kanji_n4
 import extra_n5
+import extra_n5_them
 import extra_n4
 import extra_listen
 import extra_furigana
 import extra_intro
 import extra_work
+import only_openjlpt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVEL = sys.argv[1] if len(sys.argv) > 1 else 'n5'
-assert LEVEL in ('n5', 'n4'), LEVEL
+assert LEVEL in ('n5', 'n4', 'n3'), LEVEL
 SRC = os.path.join(ROOT, 'nihongofree-' + LEVEL)
 OUT = os.path.join(ROOT, 'src/data/' + LEVEL)
 PUB = os.path.join(ROOT, 'public/' + LEVEL)
@@ -30,6 +33,8 @@ ALLOWED = {'p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'table', 'thead', 'tbody', '
 DROP_TAGS = {'script', 'style', 'svg', 'nav', 'form', 'input', 'select', 'textarea', 'iframe', 'h1', 'noscript', 'label'}
 DROP_CLASSES = {'article-meta-bar', 'controls-toolbar', 'toc-box', 'breadcrumb', 'nhf-quiz-feedback', 'nfls-btns',
                 'nfls-track', 'article-social-share-box', 'nf-guide-links', 'nvw-bar', 'nfs-dl', 'nhf-related-box', 'nfl'}
+# Lỗi của trang gốc: đáp án sai trùng y hệt đáp án đúng -> thay bằng phương án nhiễu khác
+SOURCE_FIXES = {('jlpt-n3__de-thi-thu-n3-so-1', '変更'): '変向', ('jlpt-n3__de-thi-thu-n3-so-1', '確認'): '確任'}
 DROP_IDS = {'hoc-tiep', 'tai-pdf', 'nguon-tham-khao-gia-dinh'}
 
 
@@ -165,6 +170,12 @@ class Page:
             label = re.sub(r'^(<span[^>]*>)\s*[1-4][.．]\s*', r'\1', label)
             opts.append({'html': squash(label), 'correct': correct})
         assert opts and sum(o['correct'] for o in opts) == 1, (self.id, self.inner(q))
+        right = next(o['html'] for o in opts if o['correct'])
+        for o in opts:
+            if not o['correct'] and o['html'] == right:
+                text = re.sub(r'<[^>]+>', '', right)
+                o['html'] = right.replace(text, SOURCE_FIXES[(self.id, text)])
+        assert len({o['html'] for o in opts}) == len(opts), (self.id, 'đáp án trùng', self.inner(q))
         qid = hashlib.md5((self.id + self.inner(q) + ''.join(o['html'] for o in opts)).encode()).hexdigest()[:12]
         self.add({'t': 'quiz', 'id': qid, 'q': self.inner(q), 'options': opts, 'explain': why})
 
@@ -216,6 +227,23 @@ class Page:
                                    'hanviet': squash(td[hi].text()) if hi is not None else '', 'tags': [],
                                    'meaning': squash(td[mi].text()), 'example': '', 'exampleVi': '', 'note': ''})
 
+    def word_cards(self, n):
+        """Danh sách từ dạng thẻ (từ, nghĩa, ví dụ, cụm đi kèm), khác với thẻ kanji cùng lớp nvw-words."""
+        items = []
+        for li in [x for x in n.all('li', 'nvw-card') if x.all(cls='nvw-word')]:
+            jp, ex = li.one(cls='nvw-word'), li.one(cls='nvw-ex')
+            parts = [f"{self.inner(c.one(cls='nvw-jp'))}: {squash(c.one(cls='nvw-colm').text())}" for c in li.all(cls='nvw-col')]
+            extra = li.one(cls='nvw-note')
+            if extra: parts.append(squash(extra.text()).removeprefix('Ghi chú').strip())
+            note = ' · '.join(parts)
+            hv = li.one(cls='nvw-tag-hv')
+            items.append({'jp': self.inner(jp), 'word': squash(jp.text()), 'reading': squash(reading(jp)),
+                          'hanviet': squash(hv.text()).removeprefix('Hán Việt:').strip() if hv else '', 'tags': [],
+                          'meaning': squash(li.one(cls='nvw-mean').text()), 'example': self.inner(ex.one(cls='nvw-jp')) if ex else '',
+                          'exampleVi': squash(ex.one(cls='nvw-tr').text()) if ex else '', 'note': note})
+        self.words += items
+        self.add({'t': 'words', 'items': items})
+
     def kanji_card(self, li):
         def chips(dt):
             dl = li.one('dl')
@@ -247,6 +275,7 @@ class Page:
             if 'nfls-box' in c: self.listen(k)
             elif 'nhf-quiz-card' in c: self.quiz(k)
             elif 'nfw-list' in c and k.all(cls='nfw-jp'): self.word_list(k)
+            elif 'nvw-words' in c and k.all(cls='nvw-word') and not k.all(cls='nkl-card'): self.word_cards(k)
             elif 'nvw-words' in c:
                 self.add({'t': 'kanji', 'items': [self.kanji_card(li) for li in k.all('li', 'nkl-card')]})
             elif k.all(cls='nhf-quiz-card') or k.all(cls='nfls-box') or k.all(cls='nfw-jp') or k.all(cls='nvw-words'):
@@ -294,6 +323,28 @@ def minna_lessons():
     return out
 
 
+def grammar_units_n3():
+    """Tách trang tổng hợp 103 mẫu (13 nhóm) thành 16 bài vừa một buổi; nhóm dài chia đôi."""
+    pid = 'ngu-phap-n3__tong-hop-ngu-phap-n3'
+    page = Page(pid, set())
+    out = []
+    groups = [s for s in page.main.all('section') if (s.a.get('id') or '').startswith('nhom-')]
+    for sec in groups:
+        name = re.sub(r'^Nhóm \d+:\s*|\s*\(.*$', '', squash(sec.one('h2').text()))
+        points = sec.all(cls='nfs-pt')
+        parts = 2 if len(points) >= 10 else 1
+        size = -(-len(points) // parts)
+        for k in range(parts):
+            p = Page(pid, set())
+            wrap = N('div'); wrap.c = points[k * size:(k + 1) * size]
+            p.walk(wrap); p.flush()
+            num = len(out) + 1
+            title = f'Mẫu câu N3 chặng {num}: {name}' + (f' ({k + 1}/{parts})' if parts > 1 else '')
+            out.append({'id': f'ngu-phap-n3__nhom-{num:02d}', 'title': title, 'category': 'grammar', 'blocks': p.blocks})
+    assert len(out) == 16 and sum(len(s.all(cls='nfs-pt')) for s in groups) == 103, len(out)
+    return out
+
+
 def write(path, data):
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
@@ -338,6 +389,7 @@ def main():
         minna = minna_lessons()
         extra_n5.add_exercises(minna)
         extra_n5.add_words(lessons, words)
+        extra_n5_them.add(minna, words)
         lessons += [v for _, v in sorted(minna.items())]
         extra_listen.add_listening(LEVEL, minna.values())
         lessons += extra_n4.mock_lessons('n5', lessons, extra_n5.mock_lessons())
@@ -347,15 +399,24 @@ def main():
         kanji += [k for l in extra for b in l['blocks'] if b['t'] == 'kanji' for k in b['items']]
         extra_listen.add_listening(LEVEL, [l for l in lessons if l['id'].startswith('ngu-phap-minna-no-nihongo-bai-')])
         lessons += extra_n4.mock_lessons('n4', lessons, extra_n4.text_mocks())
+    if LEVEL == 'n3':
+        units = grammar_units_n3()
+        extra_listen.add_listening(LEVEL, units)
+        lessons += units
+        lessons += extra_n4.mock_lessons('n3', lessons, extra_n4.text_mocks_n3(), extra_n4.quick_pairs())
     lessons += extra_work.lessons(LEVEL)
     if LEVEL == 'n5':
         lessons.append(extra_intro.lesson())
+    words, kanji = only_openjlpt.apply(lessons, words, kanji)
     # chữ đã học: kanji và từ vựng của cấp này cùng các cấp trước
     known_words, known_kanji = list(words), list(kanji)
-    if LEVEL == 'n4':
+    for earlier in {'n4': ('n5',), 'n3': ('n5', 'n4')}.get(LEVEL, ()):
         for name, target in (('vocab', known_words), ('kanji', known_kanji)):
-            with open(os.path.join(ROOT, 'src/data/n5', name + '.json'), encoding='utf-8') as f:
+            with open(os.path.join(ROOT, 'src/data', earlier, name + '.json'), encoding='utf-8') as f:
                 target += json.load(f)
+    # từ bổ sung chỉ là một dòng trong danh sách từ, chưa đủ để coi từng chữ Hán của nó là đã học
+    known_words = [w for w in known_words
+                   if not (w.get('lesson', '').startswith('minna-') and w['word'] in extra_n5_them.ADDED)]
     extra_furigana.add_furigana([l for l in lessons if any(b['t'] == 'section' for b in l['blocks'])], known_words, known_kanji)
     for l in lessons:
         write(os.path.join(OUT, 'lessons', l['id'] + '.json'), l)
@@ -367,7 +428,7 @@ def main():
     write(os.path.join(OUT, 'kanji.json'), kanji)
     os.makedirs(PUB, exist_ok=True)
     write(os.path.join(PUB, 'cards.json'), build_cards(lessons, words, kanji))
-    plan = (plan_n5 if LEVEL == 'n5' else plan_n4).build_plan(lessons)
+    plan = {'n5': plan_n5, 'n4': plan_n4, 'n3': plan_n3}[LEVEL].build_plan(lessons)
     write(os.path.join(OUT, 'plan.json'), plan)
     print('days', len(plan), 'phút tối đa', max(d['minutes'] for d in plan))
     for sub, src in (('audio', 'assets/audio'), ('img', 'assets/img'), ('pdf', 'pdf')):

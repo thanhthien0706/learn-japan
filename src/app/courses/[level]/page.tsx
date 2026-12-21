@@ -2,8 +2,9 @@ import { Mic } from 'lucide-react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import CoursePlan from '@/components/CoursePlan';
+import RefLinks from '@/components/RefLinks';
 import ReviewSummary from '@/components/ReviewSummary';
-import { getPlan, LEVELS } from '@/lib/data';
+import { GAPS, getPlan, LEVELS } from '@/lib/data';
 import { taskKey } from '@/lib/types';
 
 export const dynamicParams = false;
@@ -21,6 +22,12 @@ export default async function Course({ params }: { params: Promise<{ level: stri
       {days.length ? (
         <>
           <ReviewSummary level={level} />
+          {GAPS[level] && (
+            <section className="card">
+              <h2 className="font-semibold">Khoá này còn thiếu gì</h2>
+              <ul className="mt-1 list-disc space-y-1 pl-5 text-sm text-muted">{GAPS[level].map((g) => <li key={g}>{g}</li>)}</ul>
+            </section>
+          )}
           <section className="card flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 className="font-semibold">Luyện nói: nhại theo</h2>
@@ -30,7 +37,8 @@ export default async function Course({ params }: { params: Promise<{ level: stri
           </section>
           <CoursePlan level={level} days={days} />
         </>
-      ) : <p className="text-muted">Chưa có tài liệu cho cấp độ này.</p>}
+      ) : <p className="text-muted">Chưa có lộ trình học theo ngày cho cấp độ này: còn thiếu bài giảng tiếng Việt, bài đọc, bài nghe, tình huống công việc và đề thi thử.</p>}
+      <RefLinks level={level} />
     </div>
   );
 }

@@ -60,7 +60,7 @@ export default function Dashboard({ levels }: { levels: LevelSummary[] }) {
                 <ProgressTracker keys={[...new Set(l.days.flatMap((d) => d.keys))]} />
               </Link>
             ) : (
-              <p className="text-muted"><b>{l.level.toUpperCase()}</b> · chưa có tài liệu</p>
+              <Link href={`/courses/${l.level}`} className="block text-muted"><b>{l.level.toUpperCase()}</b> · chưa có lộ trình, có danh sách tra cứu</Link>
             )}
           </div>
         ))}

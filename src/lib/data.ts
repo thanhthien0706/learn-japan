@@ -5,7 +5,17 @@ import type { Day, Lesson, LessonMeta, Kanji } from './types';
 
 export const LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1'] as const;
 /** Cấp độ đã có tài liệu */
-export const READY = ['n5', 'n4'];
+export const READY = ['n5', 'n4', 'n3'];
+
+/** Phần còn thiếu của từng cấp, hiện trên trang lộ trình để người học tự bổ sung */
+export const GAPS: Record<string, string[]> = {
+  n3: [
+    'Kanji: khoá có 165 chữ N3 (cộng N5, N4 là khoảng 430 chữ có bài học), trong khi ước tính không chính thức cho N3 là khoảng 650 chữ.',
+    'Từ vựng: cả ba cấp có khoảng 1.560 từ (đã bỏ các từ không có trong OpenJLPT), trong khi ước tính không chính thức cho N3 là khoảng 3.700 từ.',
+    'Đề thi: 3 đề đầy đủ và các bài công việc do trợ lý soạn, chưa có người bản ngữ hay giáo viên soát. Đoạn đọc ngắn hơn đề thật.',
+    'Nên làm thêm đề chính thức mẫu trên jlpt.jp trước khi đăng ký thi.',
+  ],
+};
 
 function read<T>(...parts: string[]): T {
   return JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src/data', ...parts), 'utf8')) as T;

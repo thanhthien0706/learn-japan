@@ -1,4 +1,4 @@
-"""Chuỗi bài tiếng Nhật công việc N5 và N4: mẫu câu, hội thoại có audio, đóng vai và bài đánh giá cuối cấp.
+"""Chuỗi bài tiếng Nhật công việc N5, N4 và N3: mẫu câu, hội thoại có audio, đóng vai và bài đánh giá cuối cấp.
 
 Nội dung do trợ lý soạn, cần người biết tiếng Nhật soát lại. 漢字[かな] tạo furigana.
 Audio là giọng máy (`say` + `ffmpeg`, cần macOS khi tạo file mới). Người nói “nam” là giọng Kyoko hạ cao độ.
@@ -69,7 +69,16 @@ def _listen(level, title, situation, parts, lines):
             'vi': [f'{"Bạn" if who == ME else _ja(NAMES[who])}: {vi}' for who, _, vi in lines]}
 
 
-def _unit(level, slug, title, situation, phrases, dialogue, questions, tips):
+def _writing(tasks):
+    """Đề viết kèm bài mẫu ẩn: người học viết trước rồi mới mở mẫu."""
+    out = '<section><h2>Luyện viết</h2><p>Tự viết ra giấy hoặc gõ vào ứng dụng ghi chú trước, sau đó mở bài mẫu để so: đủ lời chào, xưng tên, việc cần nói, lời nhờ.</p>'
+    for k, (task, model) in enumerate(tasks, 1):
+        lines = ''.join(f'<p lang="ja">{_ja(x)}</p>' for x in model)
+        out += f'<h3>Đề {k}</h3><p>{task}</p><details><summary>Bài mẫu</summary>{lines}</details>'
+    return _html(out + '</section>')
+
+
+def _unit(level, slug, title, situation, phrases, dialogue, questions, tips, writing=()):
     lid = f'cong-viec-{level}__{slug}'
     rows = ''.join(f'<tr><td>{_ja(ja)}</td><td>{vi}</td></tr>' for ja, vi in phrases)
     notes = ''.join(f'<li>{_ja(t)}</li>' for t in tips)
@@ -87,6 +96,8 @@ def _unit(level, slug, title, situation, phrases, dialogue, questions, tips):
                      'hãy tự nói lượt của mình trong khoảng đó. Xong thì mở script để so.</p></section>'),
                _listen(level, 'Đóng vai: bạn nói lượt của mình', '',
                        [('gap', ja) if who == ME else ('say', who, ja) for who, ja, _ in dialogue], dialogue)]
+    if writing:
+        blocks.append(_writing(writing))
     return {'id': lid, 'title': f'Công việc {level.upper()}: {title}', 'category': 'work', 'blocks': blocks}
 
 
@@ -105,4 +116,5 @@ def _assessment(level, cases):
 
 def lessons(level):
     data = __import__(f'extra_work_{level}')
-    return [_unit(level, *u) for u in data.UNITS] + [_assessment(level, data.ASSESSMENT)]
+    writing = getattr(data, 'WRITING', {})
+    return [_unit(level, *u, writing=writing.get(u[0], ())) for u in data.UNITS] + [_assessment(level, data.ASSESSMENT)]
