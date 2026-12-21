@@ -1,6 +1,7 @@
 'use client';
-import { Eraser, Eye, EyeOff, Undo2 } from 'lucide-react';
+import { Eraser, Eye, EyeOff, PenLine, RotateCcw, Undo2, X } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState, type PointerEvent } from 'react';
+import StrokeOrder, { loadStrokes, type Strokes } from './StrokeOrder';
 
 type Point = { x: number; y: number };
 type Stroke = { width: number; points: Point[] };
@@ -19,6 +20,17 @@ export default function WritingCanvas({ text, recall }: { text: string; /** vi�
   const [guideOn, setGuide] = useState(true);
   const guide = recall ? recall.reveal : guideOn;
   const [count, setCount] = useState(0);
+  const [strokeData, setStrokeData] = useState<Strokes | null>(null);
+  const [run, setRun] = useState(0); // 0 = đang tắt; tăng lên để chạy lại từ đầu
+  const [failed, setFailed] = useState(false);
+  const showOrder = run > 0 && strokeData !== null && (!recall || recall.reveal);
+  // Số nét của các ô đứng trước, để các chữ chạy nối tiếp nhau
+  const offsets = chars.map((_, i) => chars.slice(0, i).reduce((n, c) => n + (strokeData?.[c]?.length ?? 0), 0));
+
+  const playOrder = () => {
+    setFailed(false);
+    loadStrokes().then((d) => { setStrokeData(d); setRun((n) => n + 1); }, () => setFailed(true));
+  };
 
   const draw = useCallback(() => {
     const canvas = canvasRef.current;
@@ -99,8 +111,10 @@ export default function WritingCanvas({ text, recall }: { text: string; /** vi�
               <svg className="absolute inset-0 h-full w-full text-line" viewBox="0 0 100 100" preserveAspectRatio="none">
                 <path d="M50 0V100M0 50H100" stroke="currentColor" strokeWidth="0.8" strokeDasharray="3 3" fill="none" />
               </svg>
-              {guide && chars[i] && (
-                <span lang="ja" className="kaisho absolute inset-0 flex select-none items-center justify-center text-ink/15" style={{ fontSize: '76cqw' }}>
+              {showOrder && strokeData[chars[i]] ? (
+                <StrokeOrder key={run} paths={strokeData[chars[i]]} offset={offsets[i]} />
+              ) : guide && chars[i] && (
+                <span lang="ja" className="kaisho pointer-events-none absolute inset-0 flex select-none items-center justify-center leading-none text-ink/15" style={{ fontSize: '76cqw' }}>
                   {chars[i]}
                 </span>
               )}
@@ -111,6 +125,14 @@ export default function WritingCanvas({ text, recall }: { text: string; /** vi�
           onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} />
       </div>
       <div className="flex flex-wrap items-center justify-center gap-2">
+        {(!recall || recall.reveal) && (
+          <button type="button" className="btn" onClick={playOrder}>
+            {showOrder ? <><RotateCcw size={16} /> Chạy lại</> : <><PenLine size={16} /> Thứ tự nét</>}
+          </button>
+        )}
+        {showOrder && (
+          <button type="button" className="btn" onClick={() => setRun(0)}><X size={16} /> Tắt thứ tự nét</button>
+        )}
         <button type="button" className="btn" disabled={!count} onClick={() => { strokes.current.pop(); setCount(strokes.current.length); draw(); }}>
           <Undo2 size={16} /> Hoàn tác
         </button>
@@ -127,6 +149,13 @@ export default function WritingCanvas({ text, recall }: { text: string; /** vi�
           <input type="range" min={2} max={16} value={width} onChange={(e) => setWidth(Number(e.target.value))} />
         </label>
       </div>
+      {failed && <p className="text-center text-sm text-bad" role="alert">Không tải được dữ liệu thứ tự nét, hãy thử lại.</p>}
+      {showOrder && (
+        <p className="text-center text-xs text-muted">
+          Số trong vòng tròn là chỗ đặt bút và thứ tự nét.
+          {chars.some((c) => !strokeData[c]) && ' Có ký tự chưa có dữ liệu nét.'} Nguồn: KanjiVG (CC BY-SA 3.0).
+        </p>
+      )}
     </div>
   );
 }

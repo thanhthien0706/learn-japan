@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { kanaList, KANA_NOTES, type Kana } from '@/lib/kana';
 import { speak } from '@/lib/speak';
 import type { KanaTask } from '@/lib/types';
@@ -67,21 +67,32 @@ function KanaQuiz({ list, onComplete }: { list: Kana[]; onComplete?: () => void 
 
 export default function KanaBoard({ task, onComplete }: { task: KanaTask; onComplete?: () => void }) {
   const list = kanaList(task.script, task.groups);
+  const [selected, setSelected] = useState(0);
+  const pad = useRef<HTMLDivElement>(null);
+  const choose = (i: number) => {
+    setSelected(i);
+    speak(list[i].char);
+    // Màn hẹp: bảng viết nằm dưới bảng chữ nên cuộn tới cho thấy
+    if (!window.matchMedia('(min-width: 1024px)').matches) pad.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
   return (
     <div className="space-y-4">
       {task.groups.flatMap((g) => KANA_NOTES[g] ?? []).map((n) => <p key={n} className="text-sm">{n}</p>)}
       <div className="grid items-start gap-4 lg:grid-cols-2">
         <div className="grid grid-cols-5 gap-2">
-          {list.map((k) => (
-            <button type="button" key={k.char} onClick={() => speak(k.char)} className="rounded-lg border border-line bg-surface py-2 hover:border-accent">
+          {list.map((k, i) => (
+            <button type="button" key={k.char} onClick={() => choose(i)} aria-pressed={i === selected}
+              className="rounded-lg border border-line bg-surface py-2 hover:border-accent aria-pressed:border-accent aria-pressed:bg-accent/10">
               <span lang="ja" className="block text-2xl sm:text-3xl">{k.char}</span>
               <span className="text-xs text-muted">{k.romaji}</span>
             </button>
           ))}
         </div>
         <div className="space-y-3">
-          <h3 className="font-semibold">Tập viết</h3>
-          <WritingPractice items={list.map((k) => ({ text: k.char, hint: k.romaji }))} />
+          <div ref={pad} className="scroll-mt-20 space-y-3">
+            <h3 className="font-semibold">Tập viết</h3>
+            <WritingPractice items={list.map((k) => ({ text: k.char, hint: k.romaji }))} index={selected} onIndexChange={setSelected} />
+          </div>
           <h3 className="font-semibold">Kiểm tra nhanh</h3>
           <KanaQuiz list={list} onComplete={onComplete} />
         </div>

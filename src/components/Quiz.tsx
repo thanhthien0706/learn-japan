@@ -22,7 +22,7 @@ export default function Quiz({ quiz, num, picked, onPick }: { quiz: QuizBlock; n
           );
         })}
       </div>
-      {answered && quiz.explain && <p className="rounded-lg bg-bg p-3 text-sm" aria-live="polite">{quiz.explain}</p>}
+      {answered && quiz.explain && <p className="rounded-lg bg-bg p-3 text-sm" aria-live="polite"><Html inline html={quiz.explain} /></p>}
     </div>
   );
 }

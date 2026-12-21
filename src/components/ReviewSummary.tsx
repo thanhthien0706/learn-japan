@@ -4,12 +4,12 @@ import Link from 'next/link';
 import { useDeck } from '@/lib/deck';
 import { useProgress } from '@/lib/progress';
 
-export default function ReviewSummary({ level }: { level: string }) {
+export default function ReviewSummary({ level, showLevel = false }: { level: string; showLevel?: boolean }) {
   const state = useDeck(level, useProgress());
   return (
     <section className="card flex flex-wrap items-center justify-between gap-3">
       <div>
-        <h2 className="font-semibold">Ôn tập ngắt quãng</h2>
+        <h2 className="font-semibold">Ôn tập ngắt quãng{showLevel && ` · ${level.toUpperCase()}`}</h2>
         <p className="text-sm text-muted">
           {!state.ready ? (state.error ? 'Không tải được thẻ. Chạy “npm run data” rồi tải lại trang.' : 'Đang tải…')
             : state.queue.length ? `Ôn hôm nay: ${state.queue.length} thẻ. Nên ôn xong rồi mới học bài mới.`

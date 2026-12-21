@@ -7,6 +7,22 @@
 * **Định hướng đầu ra:** Thời gian học cho mỗi cấp độ không cố định cứng nhắc. Mục tiêu tối thượng là sau khi hoàn thành toàn bộ lộ trình của một cấp độ, người học có đủ năng lực thi đỗ kỳ thi **JLPT** tương ứng.
 * **Nguồn dữ liệu:** Người dùng sẽ cung cấp toàn bộ tài liệu thô (PDF, text, danh sách từ vựng, ngữ pháp, file audio, đề thi mẫu...). Nhiệm vụ của AI Agent là **đọc hiểu, tổng hợp, cấu trúc hóa** tài liệu đó thành các khóa học chi tiết, **lên kế hoạch học tập theo từng ngày (Daily Study Plan)** và tích hợp lên website.
 
+### Điều kiện bắt buộc cho MỌI khóa học
+
+Mỗi khóa học trong website (N5, N4 và mọi cấp thêm sau này) đều hướng tới **người chưa biết gì về tiếng Nhật, học lần lượt từ N5 đến N1, để vừa làm việc được bằng tiếng Nhật vừa thi đỗ chứng chỉ JLPT**. Hai đầu ra này ngang nhau: khóa chỉ đủ để thi mà không giúp giao tiếp công việc (hoặc ngược lại) là **chưa đạt**.
+
+1. **Học được từ con số 0, theo đúng thứ tự:** mỗi cấp chỉ được giả định người học đã xong các cấp trước trên chính website này, không cần tài liệu hay lớp học bên ngoài. Kiến thức mới (chữ, từ, mẫu câu) phải được dạy trước khi xuất hiện trong bài tập, bài đọc, bài nghe. Giải thích bằng tiếng Việt, có furigana.
+2. **Đủ 4 kỹ năng ngay từ đầu cấp:** nghe, nói, đọc, viết xuất hiện đều đặn trong lộ trình ngày; không dồn luyện nghe hoặc nói xuống cuối khóa.
+3. **Giao tiếp công việc ở mọi cấp:** mỗi cấp có chuỗi bài tình huống công sở rải đều trong lộ trình (hội thoại có audio, lời thoại, bản dịch, luyện nói theo vai), độ khó tăng dần:
+   * **N5:** chào hỏi nơi làm việc, tự giới thiệu, xin phép, nhờ nói lại, giờ giấc, số đếm.
+   * **N4:** nhận và xác nhận chỉ thị, báo cáo - liên lạc - trao đổi (報連相), xin nghỉ, đi muộn, nghe điện thoại cơ bản, phỏng vấn xin việc.
+   * **N3:** họp, giải thích sự cố, email công việc, kính ngữ trong tình huống thường ngày.
+   * **N2:** tiếp khách, trao đổi với đối tác, thương lượng, viết báo cáo, đọc tài liệu công ty.
+   * **N1:** thuyết trình, chủ trì họp, đàm phán, văn bản trang trọng.
+4. **Đủ cho kỳ thi thật:** mỗi cấp có đề thi thử đầy đủ **tất cả các phần thi, kể cả nghe hiểu**, có bấm giờ, chấm cả điểm tổng và điểm liệt từng phần.
+5. **Có đầu ra kiểm chứng được:** cuối mỗi cấp có bài đánh giá giao tiếp công việc (tự ghi âm theo tình huống, có câu mẫu và tiêu chí tự chấm) bên cạnh đề JLPT.
+6. **Không nói quá:** thời lượng ghi trên web phải thực tế; phần nào chưa đủ dữ liệu thì ghi rõ là còn thiếu và báo người dùng bổ sung.
+
 ---
 
 ## 2. Tech Stack & Kiến trúc (Next.js)
@@ -119,6 +135,10 @@ Trước khi bàn giao bất kỳ phần code hoặc kế hoạch học tập n�
 * \[ \] **Độ bao phủ (Coverage):** 100% kiến thức trong tài liệu người dùng cung cấp đã được đưa vào lộ trình theo ngày chưa? Có bị sót từ vựng, ngữ pháp hay Kanji nào không?
 * \[ \] **Logic sư phạm:** Có ngày nào bị nhồi nhét quá nặng không? Thứ tự bài học có đảm bảo *học kiến thức nền trước rồi mới dùng nó trong bài đọc/nghe* không?
 * \[ \] **Mục tiêu JLPT:** Có ngày ôn tập định kỳ và đề thi thử cuối khóa không? Hoàn thành ngày cuối cùng có đủ năng lực thi JLPT tương ứng không?
+* \[ \] **Người mới từ số 0:** Đi lần lượt từng ngày (từ N5), có chỗ nào đòi hỏi kiến thức chưa được dạy không?
+* \[ \] **Đề thi đầy đủ:** Đề thử có đủ mọi phần (kể cả nghe hiểu) đúng số câu và thời gian của cấp đó không?
+* \[ \] **4 kỹ năng:** Nghe và nói có xuất hiện đều từ giai đoạn đầu của cấp không?
+* \[ \] **Giao tiếp công việc:** Các tình huống công sở của cấp đó (mục 1) đã có đủ hội thoại, audio, luyện nói và bài đánh giá cuối cấp chưa?
 
 ### B. Kiểm thử Kỹ thuật (Next.js App)
 

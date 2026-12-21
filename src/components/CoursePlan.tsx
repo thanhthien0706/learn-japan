@@ -2,7 +2,7 @@
 import { CheckCircle2 } from 'lucide-react';
 import Link from 'next/link';
 import { useProgress } from '@/lib/progress';
-import { PHASE_LABEL, type Day } from '@/lib/types';
+import { phaseLabel, type Day } from '@/lib/types';
 import ProgressTracker from './ProgressTracker';
 
 export type DaySummary = Pick<Day, 'day' | 'phase' | 'title' | 'minutes'> & { keys: string[] };
@@ -12,9 +12,9 @@ export default function CoursePlan({ level, days }: { level: string; days: DaySu
   return (
     <div className="space-y-8">
       <ProgressTracker keys={[...new Set(days.flatMap((d) => d.keys))]} label={`Toàn khoá ${level.toUpperCase()}`} />
-      {(Object.keys(PHASE_LABEL) as Day['phase'][]).map((phase) => (
+      {(['kana', 'core', 'exam'] as Day['phase'][]).filter((phase) => days.some((d) => d.phase === phase)).map((phase) => (
         <section key={phase}>
-          <h2 className="mb-3 text-lg font-semibold">{PHASE_LABEL[phase]}</h2>
+          <h2 className="mb-3 text-lg font-semibold">{phaseLabel(level, phase)}</h2>
           <ol className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {days.filter((d) => d.phase === phase).map((d) => {
               const n = d.keys.filter((k) => done[k]).length;

@@ -1,24 +1,35 @@
 #!/usr/bin/env python3
-"""Chuyển tài liệu nihongofree-n5/ thành dữ liệu JSON cho web. Chạy: python3 scripts/build_data.py"""
+"""Chuyển tài liệu nihongofree-<cấp>/ thành dữ liệu JSON cho web. Chạy: python3 scripts/build_data.py [n5|n4]"""
 import glob, hashlib, html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dom import N, load
-from plan import build_plan
+import plan as plan_n5
+import plan_n4
+import extra_kanji_n4
+import extra_n5
+import extra_n4
+import extra_listen
+import extra_furigana
+import extra_intro
+import extra_work
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, 'nihongofree-n5')
-OUT = os.path.join(ROOT, 'src/data/n5')
-PUB = os.path.join(ROOT, 'public/n5')
+LEVEL = sys.argv[1] if len(sys.argv) > 1 else 'n5'
+assert LEVEL in ('n5', 'n4'), LEVEL
+SRC = os.path.join(ROOT, 'nihongofree-' + LEVEL)
+OUT = os.path.join(ROOT, 'src/data/' + LEVEL)
+PUB = os.path.join(ROOT, 'public/' + LEVEL)
 
 # Trang mục lục / trang công cụ chỉ chạy bằng JavaScript của web gốc: không có nội dung học riêng.
-SKIP = {'bang-chu-cai-tieng-nhat', 'hiragana', 'katakana', 'jlpt-n5', 'jlpt-n5__luyen-nghe',
-        'doc-hieu__n5', 'kanji-n5', 'ngu-phap-n5', 'tu-vung-n5', 'luyen-kanji__n5'}
+SKIP = {'bang-chu-cai-tieng-nhat', 'hiragana', 'katakana'} | {
+    f'{LEVEL}'.join(p) for p in (('jlpt-', ''), ('jlpt-', '__luyen-nghe'), ('doc-hieu__', ''), ('kanji-', ''),
+                                  ('ngu-phap-', ''), ('tu-vung-', ''), ('luyen-kanji__', ''))}
 ALLOWED = {'p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'strong', 'b', 'em', 'i',
            'u', 'code', 'ruby', 'rt', 'rp', 'br', 'div', 'span', 'section', 'img', 'a', 'details', 'summary', 'small',
            'figure', 'figcaption', 'dl', 'dt', 'dd', 'blockquote', 'hr', 'mark', 'sup', 'sub'}
 DROP_TAGS = {'script', 'style', 'svg', 'nav', 'form', 'input', 'select', 'textarea', 'iframe', 'h1', 'noscript', 'label'}
 DROP_CLASSES = {'article-meta-bar', 'controls-toolbar', 'toc-box', 'breadcrumb', 'nhf-quiz-feedback', 'nfls-btns',
-                'nfls-track', 'article-social-share-box', 'nf-guide-links', 'nvw-bar', 'nfs-dl', 'nhf-related-box'}
+                'nfls-track', 'article-social-share-box', 'nf-guide-links', 'nvw-bar', 'nfs-dl', 'nhf-related-box', 'nfl'}
 DROP_IDS = {'hoc-tiep', 'tai-pdf', 'nguon-tham-khao-gia-dinh'}
 
 
@@ -78,12 +89,12 @@ class Page:
         if n.tag == 'details' and 'open' in n.a: out['open'] = ''
         if n.tag == 'img':
             name = (n.a.get('src') or '').split('/')[-1]
-            out.update(src='/n5/img/' + name, alt=n.a.get('alt') or '', loading='lazy')
+            out.update(src=f'/{LEVEL}/img/' + name, alt=n.a.get('alt') or '', loading='lazy')
         if n.tag == 'a':
             href = n.a.get('href') or ''
             m = re.match(r'([\w\-]+)\.html(#.*)?$', href)
             if href.startswith('#'): out['href'] = href
-            elif m and m.group(1) in self.ids: out['href'] = '/courses/n5/library/' + m.group(1)
+            elif m and m.group(1) in self.ids: out['href'] = f'/courses/{LEVEL}/library/' + m.group(1)
         return out
 
     def render(self, n):
@@ -96,7 +107,7 @@ class Page:
             clip = ''
             if m and self.clip_audio and int(m.group(1)) < len(self.clips):
                 s, d = self.clips[int(m.group(1))]
-                clip = f' data-audio="/n5/audio/{self.clip_audio}" data-start="{s}" data-dur="{d}"'
+                clip = f' data-audio="/{LEVEL}/audio/{self.clip_audio}" data-start="{s}" data-dur="{d}"'
             return f'<button type="button" class="say" data-say="{html.escape(say)}"{clip} aria-label="Nghe phát âm">Nghe</button>'
         if n.tag == 'img' and not os.path.exists(os.path.join(SRC, 'assets/img', (n.a.get('src') or '').split('/')[-1])):
             return ''
@@ -166,7 +177,7 @@ class Page:
         img = n.one('img')
         head, sit = n.one('h3'), n.one(cls='nfls-sit')
         self.add({'t': 'listen', 'title': squash(head.text()) if head else 'Bài nghe',
-                  'audio': '/n5/audio/' + btn.a['data-audio'].split('/')[-1],
+                  'audio': f'/{LEVEL}/audio/' + btn.a['data-audio'].split('/')[-1],
                   'image': self.attrs(img) if img else None,
                   'situation': self.inner(sit), 'lines': lines, 'vi': vi})
         if quiz: self.quiz(quiz)
@@ -301,9 +312,12 @@ def build_cards(lessons, words, kanji):
             card[k] = card[k] or w[k]
     quizzes = []
     for l in lessons:
+        exam = any(b['t'] == 'section' for b in l['blocks'])  # câu nghe của đề đầy đủ đã có ở đề luyện nghe
         for i, b in enumerate(l['blocks']):
-            if b['t'] == 'quiz':
+            if b['t'] == 'quiz' and not b.get('context'):
                 prev = l['blocks'][i - 1] if i else None
+                if exam and prev and prev['t'] == 'listen':
+                    continue
                 quizzes.append({'lesson': l['id'], 'quiz': b, 'listen': prev if prev and prev['t'] == 'listen' else None})
     return {'words': list(merged.values()), 'kanji': kanji, 'quizzes': quizzes}
 
@@ -320,7 +334,29 @@ def main():
         words += [dict(w, lesson=pid) for w in p.words]
         for b in p.blocks:
             if b['t'] == 'kanji': kanji += b['items']
-    lessons += [v for _, v in sorted(minna_lessons().items())]
+    if LEVEL == 'n5':
+        minna = minna_lessons()
+        extra_n5.add_exercises(minna)
+        extra_n5.add_words(lessons, words)
+        lessons += [v for _, v in sorted(minna.items())]
+        extra_listen.add_listening(LEVEL, minna.values())
+        lessons += extra_n4.mock_lessons('n5', lessons, extra_n5.mock_lessons())
+    if LEVEL == 'n4':  # 23 kanji có trong bảng 150 kanji nhưng chưa có bài: soạn bổ sung
+        extra = extra_kanji_n4.lessons()
+        lessons += extra
+        kanji += [k for l in extra for b in l['blocks'] if b['t'] == 'kanji' for k in b['items']]
+        extra_listen.add_listening(LEVEL, [l for l in lessons if l['id'].startswith('ngu-phap-minna-no-nihongo-bai-')])
+        lessons += extra_n4.mock_lessons('n4', lessons, extra_n4.text_mocks())
+    lessons += extra_work.lessons(LEVEL)
+    if LEVEL == 'n5':
+        lessons.append(extra_intro.lesson())
+    # chữ đã học: kanji và từ vựng của cấp này cùng các cấp trước
+    known_words, known_kanji = list(words), list(kanji)
+    if LEVEL == 'n4':
+        for name, target in (('vocab', known_words), ('kanji', known_kanji)):
+            with open(os.path.join(ROOT, 'src/data/n5', name + '.json'), encoding='utf-8') as f:
+                target += json.load(f)
+    extra_furigana.add_furigana([l for l in lessons if any(b['t'] == 'section' for b in l['blocks'])], known_words, known_kanji)
     for l in lessons:
         write(os.path.join(OUT, 'lessons', l['id'] + '.json'), l)
     write(os.path.join(OUT, 'index.json'), [
@@ -331,7 +367,7 @@ def main():
     write(os.path.join(OUT, 'kanji.json'), kanji)
     os.makedirs(PUB, exist_ok=True)
     write(os.path.join(PUB, 'cards.json'), build_cards(lessons, words, kanji))
-    plan = build_plan(lessons)
+    plan = (plan_n5 if LEVEL == 'n5' else plan_n4).build_plan(lessons)
     write(os.path.join(OUT, 'plan.json'), plan)
     print('days', len(plan), 'phút tối đa', max(d['minutes'] for d in plan))
     for sub, src in (('audio', 'assets/audio'), ('img', 'assets/img'), ('pdf', 'pdf')):
@@ -342,7 +378,7 @@ def main():
         print(t, sum(b['t'] == t for l in lessons for b in l['blocks']))
     empty = [l['id'] for l in lessons if sum(len(json.dumps(b)) for b in l['blocks']) < 1500]
     print('gần rỗng:', empty)
-    missing = sorted({a for l in lessons for a in re.findall(r'/n5/(?:audio|img)/[^"\\\s]+', json.dumps(l)) if not os.path.exists(ROOT + '/public' + a)})
+    missing = sorted({a for l in lessons for a in re.findall(rf'/{LEVEL}/(?:audio|img)/[^"\\\s]+', json.dumps(l)) if not os.path.exists(ROOT + '/public' + a)})
     print('file thiếu:', missing)
 
 

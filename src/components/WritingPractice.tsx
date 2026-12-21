@@ -4,8 +4,14 @@ import { useState } from 'react';
 import WritingCanvas from './WritingCanvas';
 
 /** Chọn lần lượt từng chữ/từ để viết */
-export default function WritingPractice({ items }: { items: { text: string; hint?: string }[] }) {
-  const [i, setI] = useState(0);
+export default function WritingPractice({ items, index, onIndexChange }: {
+  items: { text: string; hint?: string }[];
+  /** Truyền cả hai khi nơi khác cũng cần chọn chữ đang viết */
+  index?: number; onIndexChange?: (i: number) => void;
+}) {
+  const [own, setOwn] = useState(0);
+  const i = index ?? own;
+  const setI = onIndexChange ?? setOwn;
   const item = items[Math.min(i, items.length - 1)];
   if (!item) return null;
   return (

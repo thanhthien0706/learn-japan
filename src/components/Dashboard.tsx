@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { useRef, useState } from 'react';
 import { exportProgress, importProgress, useProgress } from '@/lib/progress';
 import ProgressTracker from './ProgressTracker';
-import ReviewSummary from './ReviewSummary';
 
 export type LevelSummary = { level: string; days: { day: number; title: string; keys: string[] }[] };
 
@@ -13,8 +12,12 @@ export default function Dashboard({ levels }: { levels: LevelSummary[] }) {
   const file = useRef<HTMLInputElement>(null);
   const [message, setMessage] = useState('');
 
-  const lastLevel = levels.find((l) => l.level === progress.last?.level && l.days.length) ?? levels[0];
-  const unfinished = lastLevel.days.find((d) => d.keys.some((k) => !progress.done[k]));
+  const started = levels.filter((l) => l.days.length);
+  // Chưa có bài đang học thì vào cấp đầu tiên còn bài chưa xong (hết N5 sẽ sang N4)
+  const lastLevel = started.find((l) => l.level === progress.last?.level)
+    ?? started.find((l) => l.days.some((d) => d.keys.some((k) => !progress.done[k]))) ?? levels[0];
+  // Ngày cũ chỉ còn thiếu luyện nói thì không kéo người học quay lại
+  const unfinished = lastLevel.days.find((d) => d.keys.some((k) => !progress.done[k] && !k.includes(':speak:')));
   const lastDay = lastLevel.days.find((d) => d.day === progress.last?.day);
   const target = lastDay && lastDay.keys.some((k) => !progress.done[k]) ? lastDay : unfinished ?? lastLevel.days.at(-1)!;
 
@@ -46,8 +49,6 @@ export default function Dashboard({ levels }: { levels: LevelSummary[] }) {
           {progress.last ? 'Tiếp tục học' : 'Bắt đầu học'} <ArrowRight size={18} />
         </Link>
       </section>
-
-      <ReviewSummary level="n5" />
 
       <section className="space-y-3">
         <h2 className="text-lg font-semibold">Lộ trình N5 → N1</h2>

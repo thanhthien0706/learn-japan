@@ -2,7 +2,9 @@
 import { CheckCircle2, ChevronDown, Circle } from 'lucide-react';
 import { useEffect, useState, type ReactNode } from 'react';
 import { setDone, setLast, useProgress } from '@/lib/progress';
+import type { Sentence } from '@/lib/text';
 import type { Block, KanaTask, Kanji, Word } from '@/lib/types';
+import DailySpeak from './DailySpeak';
 import KanaBoard from './KanaBoard';
 import LessonView from './LessonView';
 import ProgressTracker from './ProgressTracker';
@@ -12,6 +14,7 @@ import WritingPractice from './WritingPractice';
 export type DayTask = { key: string; title: string; label: string } & (
   | { kind: 'lesson'; blocks: Block[] }
   | { kind: 'kana'; task: KanaTask }
+  | { kind: 'speak'; items: Sentence[] }
   | { kind: 'review'; blocks: Block[]; kana: KanaTask[]; words: Word[]; kanji: Kanji[] }
 );
 
@@ -21,6 +24,7 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 function Body({ task }: { task: DayTask }) {
   const finish = () => setDone(task.key, true);
+  if (task.kind === 'speak') return <DailySpeak items={task.items} onComplete={finish} />;
   if (task.kind === 'kana') return <KanaBoard task={task.task} onComplete={finish} />;
   if (task.kind === 'lesson') return <LessonView blocks={task.blocks} scoreKey={task.key} onComplete={finish} />;
   return (

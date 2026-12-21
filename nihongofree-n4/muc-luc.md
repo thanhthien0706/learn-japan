@@ -90,7 +90,7 @@ Lập ngày 20/12/2026 từ sitemap của trang. 149 trang tiếng Việt.
 - [Từ vựng N4 tại bưu điện và ngân hàng: gửi đồ, chuyển tiền và giao tiếp](https://nihongofree.com/tu-vung-n4/buu-dien-ngan-hang/)
 - [Từ vựng N4 về điện thoại và tin nhắn: gọi điện thoại, để lại lời nhắn](https://nihongofree.com/tu-vung-n4/dien-thoai-tin-nhan/)
 
-## Ngữ pháp (59)
+## Ngữ pháp (52)
 
 - [Ngữ pháp N4: 24 chuyên đề trọng tâm và 25 bài Minna no Nihongo (bài 26–50)](https://nihongofree.com/ngu-phap-n4/)
 - [から và ので khác nhau ra sao? Phân biệt nguyên nhân trong tiếng Nhật](https://nihongofree.com/ngu-phap-n4/kara-va-node-khac-nhau/)
@@ -144,13 +144,6 @@ Lập ngày 20/12/2026 từ sitemap của trang. 149 trang tiếng Việt.
 - [Ngữ pháp Minna no Nihongo bài 48: thể sai khiến (使役形), 〜させていただけませんか](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-48/)
 - [Ngữ pháp Minna no Nihongo bài 49: tôn kính ngữ (尊敬語)](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-49/)
 - [Ngữ pháp Minna no Nihongo bài 50: khiêm nhường ngữ (謙譲語) và thể lịch sự ございます](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-50/)
-- [Ngữ pháp Minna no Nihongo bài 24: くれます, 〜てあげます, 〜てもらいます, 〜てくれます](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-24/)
-- [Ngữ pháp Minna no Nihongo bài 18: thể từ điển, 〜ことができます, 趣味は〜ことです, 〜まえに](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-18/)
-- [Ngữ pháp Minna no Nihongo bài 17: thể ない, 〜ないでください, 〜なければなりません, 〜なくてもいいです](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-17/)
-- [Ngữ pháp Minna no Nihongo bài 19: thể た, 〜たことがあります, 〜たり〜たりします, 〜くなります](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-19/)
-- [Ngữ pháp Minna no Nihongo bài 23: 〜とき (khi), 〜と (hễ mà… thì…)](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-23/)
-- [Ngữ pháp Minna no Nihongo bài 12: quá khứ của tính từ và danh từ, so sánh より, どちら, いちばん](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-12/)
-- [Ngữ pháp Minna no Nihongo bài 15: 〜てもいいですか, 〜てはいけません, 〜ています (trạng thái)](https://nihongofree.com/ngu-phap-minna-no-nihongo-bai-15/)
 
 ## Luyện nghe (14)
 

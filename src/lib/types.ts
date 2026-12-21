@@ -1,6 +1,6 @@
-export type Category = 'vocab' | 'grammar' | 'kanji' | 'reading' | 'listening' | 'mock' | 'guide';
+export type Category = 'vocab' | 'grammar' | 'kanji' | 'reading' | 'listening' | 'mock' | 'guide' | 'work';
 
-export type QuizBlock = { t: 'quiz'; id: string; q: string; options: { html: string; correct: boolean }[]; explain: string };
+export type QuizBlock = { t: 'quiz'; id: string; q: string; options: { html: string; correct: boolean }[]; explain: string; context?: boolean };
 export type ListenBlock = {
   t: 'listen'; title: string; audio: string; image: { src: string; alt: string } | null;
   situation: string; lines: string[]; vi: string[];
@@ -17,6 +17,8 @@ export type Block =
   | { t: 'html'; html: string }
   | QuizBlock
   | ListenBlock
+  /** Mở đầu một phần thi có bấm giờ của đề thi thử đầy đủ */
+  | { t: 'section'; title: string; minutes: number; score: 'lang' | 'listen' }
   | { t: 'words'; items: Word[] }
   | { t: 'kanji'; items: Kanji[] };
 
@@ -27,20 +29,25 @@ export type KanaTask = { type: 'kana'; script: 'hiragana' | 'katakana'; groups: 
 export type Task =
   | { type: 'lesson'; id: string }
   | KanaTask
-  | { type: 'review'; lessons: string[]; kana: KanaTask[]; days: number[] };
+  | { type: 'speak' }
+  | { type: 'review'; lessons: string[]; kana: KanaTask[]; days: number[]; title?: string; words?: number };
 export type Day = { day: number; phase: 'kana' | 'core' | 'exam'; title: string; minutes: number; tasks: Task[] };
 
 export const CATEGORY_LABEL: Record<Category, string> = {
   vocab: 'Từ vựng', grammar: 'Ngữ pháp', kanji: 'Kanji', reading: 'Đọc hiểu',
-  listening: 'Luyện nghe', mock: 'Đề thi thử', guide: 'Hướng dẫn',
+  listening: 'Luyện nghe', mock: 'Đề thi thử', guide: 'Hướng dẫn', work: 'Tiếng Nhật công việc',
 };
-export const PHASE_LABEL: Record<Day['phase'], string> = {
-  kana: 'Chặng 1 · Bảng chữ cái', core: 'Chặng 2 · Nền tảng N5', exam: 'Chặng 3 · Luyện đề JLPT',
-};
+/** Tên chặng học; N5 có thêm chặng bảng chữ cái nên số thứ tự khác các cấp sau */
+export function phaseLabel(level: string, phase: Day['phase']): string {
+  const names = { kana: 'Bảng chữ cái', core: `Nền tảng ${level.toUpperCase()}`, exam: 'Luyện đề JLPT' };
+  const order: Day['phase'][] = level === 'n5' ? ['kana', 'core', 'exam'] : ['core', 'exam'];
+  return `Chặng ${order.indexOf(phase) + 1} · ${names[phase]}`;
+}
 
 /** Khoá tiến trình của một nhiệm vụ */
 export function taskKey(level: string, day: number, task: Task): string {
   if (task.type === 'lesson') return `${level}:lesson:${task.id}`;
+  if (task.type === 'speak') return `${level}:speak:${day}`;
   if (task.type === 'kana') return `${level}:kana:${task.script}:${task.groups.join('+')}`;
   return `${level}:review:${day}`;
 }

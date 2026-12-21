@@ -18,6 +18,7 @@ problems, lost_total, total = [], 0, 0
 for m in json.load(open(os.path.join(b.OUT, 'index.json'))):
     pid = m['id']
     if pid.startswith('minna-'): continue
+    if not os.path.exists(os.path.join(b.SRC, 'trang', pid + '.html')): continue  # bài soạn bổ sung
     root = load(os.path.join(b.SRC, 'trang', pid + '.html'))
     main = root.one(cls='entry-content') or root
     data = json.load(open(os.path.join(b.OUT, 'lessons', pid + '.json')))

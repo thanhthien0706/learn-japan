@@ -1,15 +1,18 @@
 'use client';
-import { PenLine } from 'lucide-react';
+import { Mic, PenLine } from 'lucide-react';
 import { useState } from 'react';
+import { plainJa } from '@/lib/text';
 import type { Word } from '@/lib/types';
 import Html from './Html';
 import Say from './Say';
+import ShadowPanel from './ShadowPanel';
 import WritingCanvas from './WritingCanvas';
 
 export default function WordList({ items }: { items: Word[] }) {
   const [hide, setHide] = useState(false);
   const [shown, setShown] = useState<Set<number>>(new Set());
   const [writing, setWriting] = useState<number | null>(null);
+  const [shadow, setShadow] = useState<number | null>(null);
   return (
     <div className="space-y-3">
       <button type="button" className="chip" aria-pressed={hide} onClick={() => { setHide(!hide); setShown(new Set()); }}>Ẩn nghĩa để tự kiểm tra</button>
@@ -36,8 +39,14 @@ export default function WordList({ items }: { items: Word[] }) {
               </div>
               {w.example && (
                 <div className="border-t border-line pt-2 text-sm">
-                  <p lang="ja"><Html inline html={w.example} /></p>
+                  <div className="flex items-start gap-2">
+                    <p lang="ja" className="flex-1"><Html inline html={w.example} /></p>
+                    <button type="button" className="icon-btn" aria-label={`Nhại theo câu ví dụ của ${w.word}`} aria-expanded={shadow === i} onClick={() => setShadow(shadow === i ? null : i)}>
+                      <Mic size={18} />
+                    </button>
+                  </div>
                   {!hidden && <p className="text-muted">{w.exampleVi}</p>}
+                  {shadow === i && <div className="mt-2 rounded-lg bg-bg p-3"><ShadowPanel text={plainJa(w.example)} /></div>}
                 </div>
               )}
               {w.note && !hidden && <p className="text-xs text-muted"><Html inline html={w.note} /></p>}

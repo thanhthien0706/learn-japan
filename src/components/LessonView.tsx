@@ -2,14 +2,22 @@
 import { useState } from 'react';
 import { addMissed, setScore, useProgress } from '@/lib/progress';
 import type { Block } from '@/lib/types';
+import ExamView from './ExamView';
 import Html from './Html';
 import KanjiList from './KanjiList';
 import ListenCard from './ListenCard';
 import Quiz from './Quiz';
 import WordList from './WordList';
 
+type Props = { blocks: Block[]; scoreKey: string; onComplete?: () => void };
+
+/** Đề thi đầy đủ có các phần bấm giờ, còn lại là bài luyện chấm ngay từng câu */
+export default function LessonView(props: Props) {
+  return props.blocks.some((b) => b.t === 'section') ? <ExamView {...props} /> : <Practice {...props} />;
+}
+
 /** Hiển thị các khối của một bài theo đúng thứ tự tài liệu. Làm hết câu hỏi thì gọi onComplete. */
-export default function LessonView({ blocks, scoreKey, onComplete }: { blocks: Block[]; scoreKey: string; onComplete?: () => void }) {
+function Practice({ blocks, scoreKey, onComplete }: Props) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const best = useProgress().scores[scoreKey];
   const quizzes = blocks.flatMap((b, i) => (b.t === 'quiz' ? [i] : []));
@@ -42,7 +50,8 @@ export default function LessonView({ blocks, scoreKey, onComplete }: { blocks: B
         if (b.t === 'quiz') return <Quiz key={i} quiz={b} num={quizzes.indexOf(i) + 1} picked={answers[i]} onPick={(c) => pick(i, c)} />;
         if (b.t === 'listen') return <ListenCard key={i} block={b} />;
         if (b.t === 'words') return <WordList key={i} items={b.items} />;
-        return <KanjiList key={i} items={b.items} />;
+        if (b.t === 'kanji') return <KanjiList key={i} items={b.items} />;
+        return null;
       })}
       {quizzes.length > 0 && answered > 0 && (
         <div className="card flex flex-wrap items-center justify-between gap-2" aria-live="polite">

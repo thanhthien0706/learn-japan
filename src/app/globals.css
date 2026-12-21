@@ -46,6 +46,13 @@ button:not(:disabled) { cursor: pointer; }
 .prose-jp details { margin: 0.5rem 0; }
 .prose-jp summary { cursor: pointer; font-weight: 600; }
 
+/* Hoạt ảnh thứ tự nét */
+.stroke-anim { fill: none; stroke: color-mix(in srgb, var(--accent) 45%, transparent); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 1 2; stroke-dashoffset: 1.01; animation: stroke-draw linear forwards; }
+.stroke-num { opacity: 0; animation: stroke-show 0.01s forwards; }
+@keyframes stroke-draw { to { stroke-dashoffset: 0; } }
+@keyframes stroke-show { to { opacity: 1; } }
+
 /* Ô viết: lớn hơn trên tablet và máy tính đủ cao */
 .writing-pad { --cell: 260px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 @media (min-width: 768px) and (min-height: 700px) { .writing-pad { --cell: 400px; } }

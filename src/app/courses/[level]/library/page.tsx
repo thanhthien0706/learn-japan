@@ -6,12 +6,18 @@ import { CATEGORY_LABEL, type Category } from '@/lib/types';
 export const dynamicParams = false;
 export const generateStaticParams = () => READY.map((level) => ({ level }));
 
-const PDFS = [
-  ['checklist-14-ngay-nhap-mon-tieng-nhat.pdf', 'Checklist 14 ngày nhập môn'],
-  ['tap-viet-hiragana-katakana-nihongofree-1.pdf', 'Sổ tập viết Hiragana và Katakana'],
-  ['so-tay-ngu-phap-minna-n5-bai-1-25-nihongofree.pdf', 'Sổ tay ngữ pháp Minna bài 1–25'],
-  ['tong-hop-ngu-phap-n5-nihongofree.pdf', 'Tổng hợp ngữ pháp N5'],
-];
+const PDFS: Record<string, string[][]> = {
+  n5: [
+    ['checklist-14-ngay-nhap-mon-tieng-nhat.pdf', 'Checklist 14 ngày nhập môn'],
+    ['tap-viet-hiragana-katakana-nihongofree-1.pdf', 'Sổ tập viết Hiragana và Katakana'],
+    ['so-tay-ngu-phap-minna-n5-bai-1-25-nihongofree.pdf', 'Sổ tay ngữ pháp Minna bài 1–25'],
+    ['tong-hop-ngu-phap-n5-nihongofree.pdf', 'Tổng hợp ngữ pháp N5'],
+  ],
+  n4: [
+    ['checklist-14-ngay-nhap-mon-tieng-nhat.pdf', 'Checklist 14 ngày nhập môn'],
+    ['tong-hop-ngu-phap-n4-nihongofree.pdf', 'Tổng hợp ngữ pháp N4'],
+  ],
+};
 
 export default async function Library({ params }: { params: Promise<{ level: string }> }) {
   const { level } = await params;
@@ -23,7 +29,7 @@ export default async function Library({ params }: { params: Promise<{ level: str
       <section className="card">
         <h2 className="mb-2 font-semibold">File PDF</h2>
         <ul className="space-y-1 text-sm">
-          {PDFS.map(([file, name]) => (
+          {(PDFS[level] ?? []).map(([file, name]) => (
             <li key={file}><a className="inline-flex items-center gap-2 hover:text-accent" href={`/${level}/pdf/${file}`} target="_blank"><Download size={14} /> {name}</a></li>
           ))}
         </ul>
