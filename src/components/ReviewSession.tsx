@@ -113,7 +113,7 @@ export default function ReviewSession({ level }: { level: string }) {
     setTurn((t) => t + 1);
   }, [id, turn]);
 
-  if (!state.ready) return <p className="text-muted">{state.error ? 'Không tải được thẻ. Chạy “npm run data” rồi tải lại trang.' : 'Đang tải thẻ…'}</p>;
+  if (!state.ready) return <p className="text-muted">{state.error ? 'Không tải được thẻ. Kiểm tra thư mục “public” rồi tải lại trang.' : 'Đang tải thẻ…'}</p>;
   if (!card) {
     return (
       <div className="card space-y-3 text-center">

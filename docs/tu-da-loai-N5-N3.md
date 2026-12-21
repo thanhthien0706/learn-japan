@@ -1,7 +1,7 @@
 # Từ đã loại vì không có trong OpenJLPT
 
 Lọc ngày 21/12/2026 bằng `scripts/only_openjlpt.py`, so với cả N5–N1. Kanji không có chữ nào bị loại.
-Muốn khôi phục: bỏ lời gọi `only_openjlpt.apply` trong `scripts/build_data.py` rồi `npm run data` lần lượt n5, n4, n3.
+Muốn khôi phục: lấy lại nguồn và script bằng `git checkout 48a8778 -- nihongofree-n3 nihongofree-n4 nihongofree-n5 scripts package.json`, bỏ lời gọi `only_openjlpt.apply` trong `scripts/build_data.py` rồi `npm run data` lần lượt n5, n4, n3.
 
 ## N5 (121 từ)
 

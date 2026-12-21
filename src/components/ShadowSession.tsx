@@ -99,7 +99,7 @@ export default function ShadowSession({ level }: { level: string }) {
 
   const choose = (m: Mode) => { setMode(m); setIndex(0); };
 
-  if (error) return <p className="text-bad">Không tải được dữ liệu. Chạy “npm run data” rồi tải lại trang.</p>;
+  if (error) return <p className="text-bad">Không tải được dữ liệu. Kiểm tra thư mục “public” rồi tải lại trang.</p>;
   if (!cards) return <p className="text-muted">Đang tải…</p>;
   return (
     <div className="space-y-5">

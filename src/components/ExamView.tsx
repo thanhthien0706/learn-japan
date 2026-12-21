@@ -64,7 +64,7 @@ function OnceAudio({ src, done, onDone }: { src: string; done: boolean; onDone: 
       <button type="button" className="btn-primary" disabled={done || playing} onClick={play}>
         {playing ? <Volume2 size={18} /> : <Play size={18} />} {done ? 'Đã nghe' : playing ? 'Đang phát…' : 'Nghe (1 lần)'}
       </button>
-      {error && <span className="text-sm text-bad">Không phát được file âm thanh. Hãy chạy <code>npm run data</code> (N5), <code>npm run data -- n4</code> hoặc <code>npm run data -- n3</code>.</span>}
+      {error && <span className="text-sm text-bad">Không phát được file âm thanh. Hãy khôi phục thư mục <code>public/</code> từ git.</span>}
     </div>
   );
 }

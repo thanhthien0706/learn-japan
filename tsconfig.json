@@ -36,7 +36,6 @@
     ".next/dev/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules",
-    "nihongofree-n5"
+    "node_modules"
   ]
 }

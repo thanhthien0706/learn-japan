@@ -9,6 +9,10 @@ export const READY = ['n5', 'n4', 'n3'];
 
 /** Phần còn thiếu của từng cấp, hiện trên trang lộ trình để người học tự bổ sung */
 export const GAPS: Record<string, string[]> = {
+  n5: [
+    'Từ vựng, Kanji và ngữ pháp theo đúng danh sách OpenJLPT (674 từ, 84 chữ, 81 mẫu); đây là ước lượng của cộng đồng, không phải danh sách chính thức của JLPT.',
+    'Phần tiếng Việt do trợ lý soạn hoặc lấy từ tài liệu cũ, chưa có giáo viên soát.',
+  ],
   n3: [
     'Kanji: khoá có 165 chữ N3 (cộng N5, N4 là khoảng 430 chữ có bài học), trong khi ước tính không chính thức cho N3 là khoảng 650 chữ.',
     'Từ vựng: cả ba cấp có khoảng 1.560 từ (đã bỏ các từ không có trong OpenJLPT), trong khi ước tính không chính thức cho N3 là khoảng 3.700 từ.',

@@ -11,7 +11,7 @@ export default function ReviewSummary({ level, showLevel = false }: { level: str
       <div>
         <h2 className="font-semibold">Ôn tập ngắt quãng{showLevel && ` · ${level.toUpperCase()}`}</h2>
         <p className="text-sm text-muted">
-          {!state.ready ? (state.error ? 'Không tải được thẻ. Chạy “npm run data” rồi tải lại trang.' : 'Đang tải…')
+          {!state.ready ? (state.error ? 'Không tải được thẻ. Kiểm tra thư mục “public” rồi tải lại trang.' : 'Đang tải…')
             : state.queue.length ? `Ôn hôm nay: ${state.queue.length} thẻ. Nên ôn xong rồi mới học bài mới.`
             : state.deck.size ? 'Hôm nay không còn thẻ nào đến hạn.' : 'Hoàn thành bài đầu tiên để có thẻ ôn.'}
         </p>

@@ -1,0 +1,2540 @@
+[
+ {
+  "char": "国",
+  "strokes": "8 nét",
+  "hanviet": "QUỐC",
+  "meaning": "đất nước",
+  "on": [
+   "コク"
+  ],
+  "kun": [
+   "くに"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>国<rt>くに</rt></ruby>",
+    "meaning": "đất nước, quê"
+   },
+   {
+    "jp": "<ruby>外国<rt>がいこく</rt></ruby>",
+    "meaning": "nước ngoài"
+   },
+   {
+    "jp": "<ruby>国内<rt>こくない</rt></ruby>",
+    "meaning": "trong nước, nội địa"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Viên ngọc 玉 được bảo vệ trong biên giới 囗.",
+   "Cách viết": "Viết khung vi 囗 bao ngoài (sổ trái, ngang gập), viết chữ ngọc 玉 bên trong (ngang, sổ, hai ngang, chấm), cuối cùng đóng đáy."
+  }
+ },
+ {
+  "char": "人",
+  "strokes": "2 nét",
+  "hanviet": "NHÂN",
+  "meaning": "người",
+  "on": [
+   "ジン",
+   "ニン"
+  ],
+  "kun": [
+   "ひと"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>日本人<rt>にほんじん</rt></ruby>",
+    "meaning": "người Nhật"
+   },
+   {
+    "jp": "<ruby>三人<rt>さんにん</rt></ruby>",
+    "meaning": "ba người"
+   },
+   {
+    "jp": "<ruby>一人<rt>ひとり</rt></ruby>",
+    "meaning": "một người, một mình"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hình người đang bước đi, hai chân dạng ra.",
+   "Cách viết": "Nét phẩy dài bên trái trước, nét mác nghiêng bên phải sau tựa vào nét phẩy."
+  }
+ },
+ {
+  "char": "大",
+  "strokes": "3 nét",
+  "hanviet": "ĐẠI",
+  "meaning": "lớn",
+  "on": [
+   "ダイ",
+   "タイ"
+  ],
+  "kun": [
+   "おおきい"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>大<rt>おお</rt></ruby>きい",
+    "meaning": "to, lớn"
+   },
+   {
+    "jp": "<ruby>大学<rt>だいがく</rt></ruby>",
+    "meaning": "đại học"
+   },
+   {
+    "jp": "<ruby>大変<rt>たいへん</rt></ruby>",
+    "meaning": "vất vả, rất"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người dang rộng hai tay: to lớn.",
+   "Cách viết": "Nét ngang trước, nét phẩy dài từ đỉnh quét sang trái, cuối cùng nét mác từ giữa kéo nghiêng sang phải.",
+   "Hay nhầm": "Khác với chữ 犬 (Khuyển có dấu chấm ở vai phải) và chữ 太 (Thái có dấu chấm ở dưới bụng)."
+  }
+ },
+ {
+  "char": "前",
+  "strokes": "9 nét",
+  "hanviet": "TIỀN",
+  "meaning": "trước",
+  "on": [
+   "ゼン"
+  ],
+  "kun": [
+   "まえ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>名前<rt>なまえ</rt></ruby>",
+    "meaning": "tên"
+   },
+   {
+    "jp": "<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>",
+    "meaning": "trước nhà ga"
+   },
+   {
+    "jp": "<ruby>前<rt>まえ</rt></ruby>",
+    "meaning": "phía trước"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Âm Hán Việt TIỀN như \"tiền đề\", \"tiền sảnh\": ở phía trước.",
+   "Cách viết": "Nét chấm và nét phẩy trên đầu, nét ngang dài, bên dưới viết bộ nguyệt 月 lệch trái và bộ đao 刂 bên phải."
+  }
+ },
+ {
+  "char": "生",
+  "strokes": "5 nét",
+  "hanviet": "SINH",
+  "meaning": "sống, sinh ra, sống (chưa nấu)",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [
+   "いきる",
+   "うまれる",
+   "なま"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>先生<rt>せんせい</rt></ruby>",
+    "meaning": "giáo viên"
+   },
+   {
+    "jp": "<ruby>生<rt>う</rt></ruby>まれます",
+    "meaning": "được sinh ra"
+   },
+   {
+    "jp": "<ruby>一生<rt>いっしょう</rt></ruby>",
+    "meaning": "cả đời, suốt đời"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mầm cây mọc lên từ đất.",
+   "Cách viết": "Nét phẩy trên bên trái, hai nét ngang ngắn, nét sổ đứng ở giữa, cuối cùng nét ngang dài nhất ở đáy."
+  }
+ },
+ {
+  "char": "学",
+  "strokes": "8 nét",
+  "hanviet": "HỌC",
+  "meaning": "học",
+  "on": [
+   "ガク"
+  ],
+  "kun": [
+   "まなぶ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>学生<rt>がくせい</rt></ruby>",
+    "meaning": "sinh viên"
+   },
+   {
+    "jp": "<ruby>大学<rt>だいがく</rt></ruby>",
+    "meaning": "đại học"
+   },
+   {
+    "jp": "<ruby>学校<rt>がっこう</rt></ruby>",
+    "meaning": "trường học"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Đứa trẻ 子 dưới mái nhà đang học.",
+   "Cách viết": "Ba nét chấm phẩy trên đầu, nét phẩy ngang gập mái che 冖, bên dưới viết chữ tử 子 (ngang gập, cong móc, ngang)."
+  }
+ },
+ {
+  "char": "子",
+  "strokes": "3 nét",
+  "hanviet": "TỬ",
+  "meaning": "con, trẻ em",
+  "on": [
+   "シ",
+   "ス"
+  ],
+  "kun": [
+   "こ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>子<rt>こ</rt></ruby>ども",
+    "meaning": "trẻ em"
+   },
+   {
+    "jp": "<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>",
+    "meaning": "bé gái"
+   },
+   {
+    "jp": "<ruby>電子<rt>でんし</rt></ruby>",
+    "meaning": "điện tử"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Em bé quấn tã, dang hai tay.",
+   "Cách viết": "Nét ngang gập móc ngắn ở trên, nét cong móc ở giữa, cuối cùng nét ngang dài cắt qua."
+  }
+ },
+ {
+  "char": "外",
+  "strokes": "5 nét",
+  "hanviet": "NGOẠI",
+  "meaning": "ngoài",
+  "on": [
+   "ガイ",
+   "ゲ"
+  ],
+  "kun": [
+   "そと",
+   "ほか"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>外<rt>そと</rt></ruby>",
+    "meaning": "bên ngoài"
+   },
+   {
+    "jp": "<ruby>外国人<rt>がいこくじん</rt></ruby>",
+    "meaning": "người nước ngoài"
+   },
+   {
+    "jp": "<ruby>外国<rt>がいこく</rt></ruby>",
+    "meaning": "nước ngoài"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "NGOẠI như \"ngoại quốc\": người nước ngoài là 外国人.",
+   "Cách viết": "Viết chữ tịch 夕 bên trái trước (phẩy, ngang gập, chấm), rồi viết chữ bốc 卜 bên phải (sổ dài, chấm phải)."
+  }
+ },
+ {
+  "char": "女",
+  "strokes": "3 nét",
+  "hanviet": "NỮ",
+  "meaning": "phụ nữ",
+  "on": [
+   "ジョ",
+   "ニョ"
+  ],
+  "kun": [
+   "おんな"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>",
+    "meaning": "người phụ nữ"
+   },
+   {
+    "jp": "<ruby>女性<rt>じょせい</rt></ruby>",
+    "meaning": "nữ giới"
+   },
+   {
+    "jp": "<ruby>長女<rt>ちょうじょ</rt></ruby>",
+    "meaning": "con gái cả"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người phụ nữ ngồi khoanh tay.",
+   "Cách viết": "Nét phẩy gập trước, nét phẩy dài cắt chéo qua, cuối cùng nét ngang dài cắt ngang thân."
+  }
+ },
+ {
+  "char": "先",
+  "strokes": "6 nét",
+  "hanviet": "TIÊN",
+  "meaning": "trước, đi trước",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "さき"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>先生<rt>せんせい</rt></ruby>",
+    "meaning": "giáo viên"
+   },
+   {
+    "jp": "<ruby>先週<rt>せんしゅう</rt></ruby>",
+    "meaning": "tuần trước"
+   },
+   {
+    "jp": "<ruby>先月<rt>せんげつ</rt></ruby>",
+    "meaning": "tháng trước"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người sinh ra trước (先生) là thầy.",
+   "Cách viết": "Nét phẩy ngắn trên đầu, nét ngang ngắn, nét sổ đứng, nét ngang dài, rồi hai nét chân đi ở dưới."
+  }
+ },
+ {
+  "char": "名",
+  "strokes": "6 nét",
+  "hanviet": "DANH",
+  "meaning": "tên",
+  "on": [
+   "メイ",
+   "ミョウ"
+  ],
+  "kun": [
+   "な"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>名前<rt>なまえ</rt></ruby>",
+    "meaning": "tên"
+   },
+   {
+    "jp": "<ruby>有名<rt>ゆうめい</rt></ruby>",
+    "meaning": "nổi tiếng"
+   },
+   {
+    "jp": "<ruby>名字<rt>みょうじ</rt></ruby>",
+    "meaning": "họ (tên họ)"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Buổi tối 夕 không nhìn thấy mặt, phải gọi tên bằng miệng 口.",
+   "Cách viết": "Viết chữ tịch 夕 ở trên (phẩy, ngang gập, chấm), rồi viết chữ khẩu 口 ở dưới (sổ, ngang gập, ngang đóng)."
+  }
+ },
+ {
+  "char": "男",
+  "strokes": "7 nét",
+  "hanviet": "NAM",
+  "meaning": "đàn ông",
+  "on": [
+   "ダン",
+   "ナン"
+  ],
+  "kun": [
+   "おとこ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>",
+    "meaning": "người đàn ông"
+   },
+   {
+    "jp": "<ruby>男性<rt>だんせい</rt></ruby>",
+    "meaning": "nam giới"
+   },
+   {
+    "jp": "<ruby>男子<rt>だんし</rt></ruby>",
+    "meaning": "con trai, nam giới"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Ruộng 田 và sức 力: người dùng sức làm ruộng.",
+   "Cách viết": "Viết chữ điền 田 ở trên trước (5 nét), sau đó viết chữ lực 力 ở dưới (ngang gập móc rồi phẩy)."
+  }
+ },
+ {
+  "char": "語",
+  "strokes": "14 nét",
+  "hanviet": "NGỮ",
+  "meaning": "ngôn ngữ",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [
+   "かたる"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>日本語<rt>にほんご</rt></ruby>",
+    "meaning": "tiếng Nhật"
+   },
+   {
+    "jp": "<ruby>英語<rt>えいご</rt></ruby>",
+    "meaning": "tiếng Anh"
+   },
+   {
+    "jp": "<ruby>単語<rt>たんご</rt></ruby>",
+    "meaning": "từ vựng"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Bộ ngôn 言 (lời nói) đi với 吾 (tôi): lời tôi nói.",
+   "Cách viết": "Viết bộ ngôn 言 bên trái trước (chấm, ba ngang, miệng 口), rồi viết chữ ngũ 五 trên chữ khẩu 口 bên phải."
+  }
+ },
+ {
+  "char": "誰",
+  "strokes": "15 nét",
+  "hanviet": "THÙY",
+  "meaning": "ai",
+  "on": [
+   "スイ"
+  ],
+  "kun": [
+   "だれ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>誰<rt>だれ</rt></ruby>",
+    "meaning": "ai"
+   },
+   {
+    "jp": "<ruby>誰<rt>だれ</rt></ruby>か",
+    "meaning": "ai đó"
+   }
+  ],
+  "notes": {}
+ },
+ {
+  "char": "年",
+  "strokes": "6 nét",
+  "hanviet": "NIÊN",
+  "meaning": "năm",
+  "on": [
+   "ネン"
+  ],
+  "kun": [
+   "とし"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>来年<rt>らいねん</rt></ruby>",
+    "meaning": "năm sau"
+   },
+   {
+    "jp": "<ruby>毎年<rt>まいとし</rt></ruby>",
+    "meaning": "hằng năm"
+   },
+   {
+    "jp": "<ruby>今年<rt>ことし</rt></ruby>",
+    "meaning": "năm nay"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người nông dân vác bó lúa sau một năm thu hoạch.",
+   "Cách viết": "Nét phẩy trên, nét ngang ngắn, nét ngang thứ hai, nét sổ ngắn bên trái, nét ngang dài, cuối cùng nét sổ dài ở giữa."
+  }
+ },
+ {
+  "char": "本",
+  "strokes": "5 nét",
+  "hanviet": "BẢN",
+  "meaning": "sách, gốc",
+  "on": [
+   "ホン"
+  ],
+  "kun": [
+   "もと"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>本<rt>ほん</rt></ruby>",
+    "meaning": "quyển sách"
+   },
+   {
+    "jp": "<ruby>日本<rt>にほん</rt></ruby>",
+    "meaning": "Nhật Bản"
+   },
+   {
+    "jp": "<ruby>本日<rt>ほんじつ</rt></ruby>",
+    "meaning": "hôm nay (trang trọng)"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Cái cây 木 có vạch đánh dấu ở gốc: gốc rễ.",
+   "Cách viết": "Viết chữ mộc 木 trước (ngang, sổ, phẩy, mác), sau đó thêm một nét ngang ngắn cắt phần dưới thân cây."
+  }
+ },
+ {
+  "char": "時",
+  "strokes": "10 nét",
+  "hanviet": "THỜI",
+  "meaning": "giờ, lúc",
+  "on": [
+   "ジ"
+  ],
+  "kun": [
+   "とき"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>時間<rt>じかん</rt></ruby>",
+    "meaning": "thời gian"
+   },
+   {
+    "jp": "<ruby>時計<rt>とけい</rt></ruby>",
+    "meaning": "đồng hồ"
+   },
+   {
+    "jp": "<ruby>時々<rt>ときどき</rt></ruby>",
+    "meaning": "thỉnh thoảng"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mặt trời 日 bên cạnh ngôi chùa 寺: chùa đánh chuông báo giờ.",
+   "Cách viết": "Viết bộ nhật 日 bên trái trước (4 nét), rồi viết chữ tự 寺 bên phải (bộ thổ 土 trên bộ thốn 寸)."
+  }
+ },
+ {
+  "char": "書",
+  "strokes": "10 nét",
+  "hanviet": "THƯ",
+  "meaning": "viết",
+  "on": [
+   "ショ"
+  ],
+  "kun": [
+   "かく"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>書<rt>か</rt></ruby>きます",
+    "meaning": "viết"
+   },
+   {
+    "jp": "<ruby>辞書<rt>じしょ</rt></ruby>",
+    "meaning": "từ điển"
+   },
+   {
+    "jp": "<ruby>教科書<rt>きょうかしょ</rt></ruby>",
+    "meaning": "sách giáo khoa"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Tay cầm bút 聿 viết lên trang giấy.",
+   "Cách viết": "Viết các nét ngang và sổ của cây bút 聿 ở trên trước, sau đó viết chữ nhật 日 ở đáy bên dưới."
+  }
+ },
+ {
+  "char": "聞",
+  "strokes": "14 nét",
+  "hanviet": "VĂN",
+  "meaning": "nghe, hỏi",
+  "on": [
+   "ブン",
+   "モン"
+  ],
+  "kun": [
+   "きく"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>聞<rt>き</rt></ruby>きます",
+    "meaning": "nghe, hỏi"
+   },
+   {
+    "jp": "<ruby>新聞<rt>しんぶん</rt></ruby>",
+    "meaning": "báo"
+   },
+   {
+    "jp": "<ruby>聞<rt>き</rt></ruby>こえます",
+    "meaning": "nghe thấy"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Áp tai 耳 vào cửa 門 để nghe.",
+   "Cách viết": "Viết bộ môn 門 bao ngoài trước (khung trái rồi khung phải), sau đó viết chữ nhĩ 耳 ở chính giữa bên trong."
+  }
+ },
+ {
+  "char": "何",
+  "strokes": "7 nét",
+  "hanviet": "HÀ",
+  "meaning": "cái gì",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "なに",
+   "なん"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>何<rt>なに</rt></ruby>",
+    "meaning": "cái gì"
+   },
+   {
+    "jp": "<ruby>何時<rt>なんじ</rt></ruby>",
+    "meaning": "mấy giờ"
+   },
+   {
+    "jp": "<ruby>何人<rt>なんにん</rt></ruby>",
+    "meaning": "mấy người"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người 亻 đứng cạnh 可 hỏi \"cái gì?\".",
+   "Cách viết": "Viết bộ nhân đứng 亻 bên trái (phẩy, sổ), rồi chữ khả 可 bên phải (ngang, miệng 口, nét sổ móc)."
+  }
+ },
+ {
+  "char": "万",
+  "strokes": "3 nét",
+  "hanviet": "VẠN",
+  "meaning": "mười nghìn",
+  "on": [
+   "マン",
+   "バン"
+  ],
+  "kun": [],
+  "words": [
+   {
+    "jp": "<ruby>一万円<rt>いちまんえん</rt></ruby>",
+    "meaning": "10.000 yên"
+   },
+   {
+    "jp": "<ruby>万年筆<rt>まんねんひつ</rt></ruby>",
+    "meaning": "bút máy"
+   },
+   {
+    "jp": "<ruby>十万<rt>じゅうまん</rt></ruby>",
+    "meaning": "100.000"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Tiếng Nhật đếm theo vạn: 10.000 là 一万, không phải \"mười nghìn\".",
+   "Cách viết": "Nét ngang trên cùng trước, rồi nét ngang gập có móc, cuối cùng nét phẩy dài kéo xuống bên trái."
+  }
+ },
+ {
+  "char": "行",
+  "strokes": "6 nét",
+  "hanviet": "HÀNH",
+  "meaning": "đi, thực hiện",
+  "on": [
+   "コウ",
+   "ギョウ"
+  ],
+  "kun": [
+   "いく",
+   "おこなう"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>行<rt>い</rt></ruby>きます",
+    "meaning": "đi"
+   },
+   {
+    "jp": "<ruby>銀行<rt>ぎんこう</rt></ruby>",
+    "meaning": "ngân hàng"
+   },
+   {
+    "jp": "<ruby>行<rt>おこな</rt></ruby>います",
+    "meaning": "tiến hành, tổ chức"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hình ngã tư đường: nơi người đi lại.",
+   "Cách viết": "Viết bộ xích 彳 bên trái trước (phẩy ngắn, phẩy dài, sổ đứng), bên phải viết nét ngang, ngang ngắn rồi nét sổ móc."
+  }
+ },
+ {
+  "char": "金",
+  "strokes": "8 nét",
+  "hanviet": "KIM",
+  "meaning": "vàng, tiền, kim loại",
+  "on": [
+   "キン",
+   "コン"
+  ],
+  "kun": [
+   "かね"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>金曜日<rt>きんようび</rt></ruby>",
+    "meaning": "thứ sáu"
+   },
+   {
+    "jp": "お<ruby>金<rt>かね</rt></ruby>",
+    "meaning": "tiền"
+   },
+   {
+    "jp": "<ruby>料金<rt>りょうきん</rt></ruby>",
+    "meaning": "tiền phí"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mái nhà che những thỏi vàng chôn dưới đất.",
+   "Cách viết": "Phẩy và mác trên đầu, nét ngang ngắn, nét ngang dài, sổ giữa, hai chấm hai bên, đóng đáy bằng nét ngang."
+  }
+ },
+ {
+  "char": "下",
+  "strokes": "3 nét",
+  "hanviet": "HẠ",
+  "meaning": "dưới",
+  "on": [
+   "カ",
+   "ゲ"
+  ],
+  "kun": [
+   "した",
+   "さがる",
+   "ください"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>下<rt>した</rt></ruby>",
+    "meaning": "phía dưới"
+   },
+   {
+    "jp": "<ruby>地下鉄<rt>ちかてつ</rt></ruby>",
+    "meaning": "tàu điện ngầm"
+   },
+   {
+    "jp": "<ruby>下手<rt>へた</rt></ruby>",
+    "meaning": "kém, vụng về"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một vạch thòng xuống dưới mặt đất.",
+   "Cách viết": "Nét ngang dài trên cùng trước, nét sổ đứng từ giữa xuống, rồi nét chấm ngắn ở góc phải bên dưới."
+  }
+ },
+ {
+  "char": "校",
+  "strokes": "10 nét",
+  "hanviet": "HIỆU",
+  "meaning": "trường",
+  "on": [
+   "コウ"
+  ],
+  "kun": [],
+  "words": [
+   {
+    "jp": "<ruby>学校<rt>がっこう</rt></ruby>",
+    "meaning": "trường học"
+   },
+   {
+    "jp": "<ruby>高校<rt>こうこう</rt></ruby>",
+    "meaning": "trường cấp 3"
+   },
+   {
+    "jp": "<ruby>校長<rt>こうちょう</rt></ruby>",
+    "meaning": "hiệu trưởng"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "HIỆU như \"hiệu trưởng\": trường học.",
+   "Cách viết": "Viết bộ mộc 木 bên trái trước (4 nét), rồi viết chữ giao 交 bên phải (chấm, ngang, phẩy, mác)."
+  }
+ },
+ {
+  "char": "食",
+  "strokes": "9 nét",
+  "hanviet": "THỰC",
+  "meaning": "ăn",
+  "on": [
+   "ショク"
+  ],
+  "kun": [
+   "たべる"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>食<rt>た</rt></ruby>べます",
+    "meaning": "ăn"
+   },
+   {
+    "jp": "<ruby>食事<rt>しょくじ</rt></ruby>",
+    "meaning": "bữa ăn"
+   },
+   {
+    "jp": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>",
+    "meaning": "thức ăn, đồ ăn"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mái nhà che bát cơm đầy.",
+   "Cách viết": "Nét phẩy và nét mác trên đầu, nét chấm, nét ngang gập, hai nét ngang ngắn bên trong, nét sổ hất bên trái, cuối cùng nét phẩy và nét mác ở đáy."
+  }
+ },
+ {
+  "char": "日",
+  "strokes": "4 nét",
+  "hanviet": "NHẬT",
+  "meaning": "mặt trời, ngày",
+  "on": [
+   "ニチ",
+   "ジツ"
+  ],
+  "kun": [
+   "ひ",
+   "か"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>日本<rt>にほん</rt></ruby>",
+    "meaning": "Nhật Bản"
+   },
+   {
+    "jp": "<ruby>日曜日<rt>にちようび</rt></ruby>",
+    "meaning": "chủ nhật"
+   },
+   {
+    "jp": "<ruby>毎日<rt>まいにち</rt></ruby>",
+    "meaning": "mỗi ngày"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hình mặt trời vuông có một vạch ở giữa.",
+   "Cách viết": "Nét sổ trái, nét ngang gập bên phải, nét ngang giữa rồi đóng đáy bằng nét ngang."
+  }
+ },
+ {
+  "char": "一",
+  "strokes": "1 nét",
+  "hanviet": "NHẤT",
+  "meaning": "một",
+  "on": [
+   "イチ",
+   "イツ"
+  ],
+  "kun": [
+   "ひとつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>一<rt>ひと</rt></ruby>つ",
+    "meaning": "một cái"
+   },
+   {
+    "jp": "<ruby>一月<rt>いちがつ</rt></ruby>",
+    "meaning": "tháng 1"
+   },
+   {
+    "jp": "<ruby>一人<rt>ひとり</rt></ruby>",
+    "meaning": "một người, một mình"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một nét ngang là số một.",
+   "Cách viết": "Một nét ngang, viết từ trái sang phải."
+  }
+ },
+ {
+  "char": "月",
+  "strokes": "4 nét",
+  "hanviet": "NGUYỆT",
+  "meaning": "mặt trăng, tháng",
+  "on": [
+   "ゲツ",
+   "ガツ"
+  ],
+  "kun": [
+   "つき"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>月曜日<rt>げつようび</rt></ruby>",
+    "meaning": "thứ hai"
+   },
+   {
+    "jp": "<ruby>一月<rt>いちがつ</rt></ruby>",
+    "meaning": "tháng 1"
+   },
+   {
+    "jp": "<ruby>今月<rt>こんげつ</rt></ruby>",
+    "meaning": "tháng này"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Vầng trăng khuyết có hai vệt mây.",
+   "Cách viết": "Nét phẩy sổ bên trái, nét ngang gập móc bên phải, rồi viết hai nét ngang ngắn bên trong."
+  }
+ },
+ {
+  "char": "後",
+  "strokes": "9 nét",
+  "hanviet": "HẬU",
+  "meaning": "sau",
+  "on": [
+   "ゴ",
+   "コウ"
+  ],
+  "kun": [
+   "うしろ",
+   "あと"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>午後<rt>ごご</rt></ruby>",
+    "meaning": "buổi chiều"
+   },
+   {
+    "jp": "<ruby>後<rt>うし</rt></ruby>ろ",
+    "meaning": "phía sau"
+   },
+   {
+    "jp": "<ruby>後<rt>あと</rt></ruby>で",
+    "meaning": "sau đó"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "HẬU như \"hậu quả\", \"hậu trường\": phía sau.",
+   "Cách viết": "Viết bộ xích 彳 bên trái (hai phẩy, một sổ), rồi bên phải viết bộ yêu 幺 ở trên và bộ trĩ 夂 ở dưới."
+  }
+ },
+ {
+  "char": "間",
+  "strokes": "12 nét",
+  "hanviet": "GIAN",
+  "meaning": "khoảng giữa",
+  "on": [
+   "カン",
+   "ケン"
+  ],
+  "kun": [
+   "あいだ",
+   "ま"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>時間<rt>じかん</rt></ruby>",
+    "meaning": "thời gian"
+   },
+   {
+    "jp": "<ruby>間<rt>あいだ</rt></ruby>",
+    "meaning": "khoảng giữa"
+   },
+   {
+    "jp": "<ruby>人間<rt>にんげん</rt></ruby>",
+    "meaning": "con người"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Ánh mặt trời 日 lọt qua khe cửa 門: khoảng giữa.",
+   "Cách viết": "Viết bộ môn 門 bao ngoài trước (khung trái rồi khung phải), sau đó viết chữ nhật 日 ở chính giữa bên trong."
+  }
+ },
+ {
+  "char": "今",
+  "strokes": "4 nét",
+  "hanviet": "KIM",
+  "meaning": "bây giờ",
+  "on": [
+   "コン",
+   "キン"
+  ],
+  "kun": [
+   "いま"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>今<rt>いま</rt></ruby>",
+    "meaning": "bây giờ"
+   },
+   {
+    "jp": "<ruby>今週<rt>こんしゅう</rt></ruby>",
+    "meaning": "tuần này"
+   },
+   {
+    "jp": "<ruby>今日<rt>きょう</rt></ruby>",
+    "meaning": "hôm nay"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "KIM như \"hiện kim\", \"cổ kim\": thời nay.",
+   "Cách viết": "Nét phẩy và nét mác trên đầu (bộ Nhân), nét ngang ngắn ở giữa, cuối cùng nét ngang gập phẩy."
+  }
+ },
+ {
+  "char": "午",
+  "strokes": "4 nét",
+  "hanviet": "NGỌ",
+  "meaning": "giữa trưa",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [],
+  "words": [
+   {
+    "jp": "<ruby>午前<rt>ごぜん</rt></ruby>",
+    "meaning": "buổi sáng (AM)"
+   },
+   {
+    "jp": "<ruby>午後<rt>ごご</rt></ruby>",
+    "meaning": "buổi chiều (PM)"
+   },
+   {
+    "jp": "<ruby>正午<rt>しょうご</rt></ruby>",
+    "meaning": "chính ngọ, 12 giờ trưa"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Giờ Ngọ là giữa trưa, giống tiếng Việt.",
+   "Cách viết": "Nét phẩy ngắn trên đầu, nét ngang ngắn, nét ngang dài bên dưới, rồi nét sổ thẳng từ nét ngang trên xuống.",
+   "Hay nhầm": "Khác với chữ 牛 (Ngưu - con bò): chữ Ngọ có nét sổ không đâm thủng nét ngang trên cùng."
+  }
+ },
+ {
+  "char": "水",
+  "strokes": "4 nét",
+  "hanviet": "THỦY",
+  "meaning": "nước",
+  "on": [
+   "スイ"
+  ],
+  "kun": [
+   "みず"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>水曜日<rt>すいようび</rt></ruby>",
+    "meaning": "thứ tư"
+   },
+   {
+    "jp": "<ruby>水<rt>みず</rt></ruby>",
+    "meaning": "nước"
+   },
+   {
+    "jp": "<ruby>水泳<rt>すいえい</rt></ruby>",
+    "meaning": "bơi lội"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Dòng nước chảy ở giữa, bọt nước bắn hai bên.",
+   "Cách viết": "Nét sổ móc ở giữa trước, nét ngang gập hất bên trái, rồi nét phẩy ngắn và nét mác bên phải."
+  }
+ },
+ {
+  "char": "半",
+  "strokes": "5 nét",
+  "hanviet": "BÁN",
+  "meaning": "một nửa",
+  "on": [
+   "ハン"
+  ],
+  "kun": [
+   "なかば"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>三時半<rt>さんじはん</rt></ruby>",
+    "meaning": "3 giờ rưỡi"
+   },
+   {
+    "jp": "<ruby>半分<rt>はんぶん</rt></ruby>",
+    "meaning": "một nửa"
+   },
+   {
+    "jp": "<ruby>半年<rt>はんとし</rt></ruby>",
+    "meaning": "nửa năm"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một nét dọc chia đôi hình ở giữa.",
+   "Cách viết": "Chấm trái và phẩy phải trên đầu, nét ngang ngắn, nét ngang dài bên dưới, cuối cùng nét sổ cắt thẳng qua giữa."
+  }
+ },
+ {
+  "char": "土",
+  "strokes": "3 nét",
+  "hanviet": "THỔ",
+  "meaning": "đất",
+  "on": [
+   "ド",
+   "ト"
+  ],
+  "kun": [
+   "つち"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>土曜日<rt>どようび</rt></ruby>",
+    "meaning": "thứ bảy"
+   },
+   {
+    "jp": "<ruby>土<rt>つち</rt></ruby>",
+    "meaning": "đất"
+   },
+   {
+    "jp": "<ruby>土地<rt>とち</rt></ruby>",
+    "meaning": "đất đai"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mầm cây nhú lên trên mặt đất.",
+   "Cách viết": "Nét ngang trên ngắn, nét sổ cắt giữa, nét ngang dưới dài nhất (nét đáy dài hơn nét trên).",
+   "Hay nhầm": "Dễ nhầm với chữ 士 (Sĩ): chữ Thổ có nét ngang dưới dài hơn nét trên, chữ Sĩ có nét ngang trên dài hơn."
+  }
+ },
+ {
+  "char": "木",
+  "strokes": "4 nét",
+  "hanviet": "MỘC",
+  "meaning": "cây, gỗ",
+  "on": [
+   "モク",
+   "ボク"
+  ],
+  "kun": [
+   "き"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>木曜日<rt>もくようび</rt></ruby>",
+    "meaning": "thứ năm"
+   },
+   {
+    "jp": "<ruby>木<rt>き</rt></ruby>",
+    "meaning": "cái cây"
+   },
+   {
+    "jp": "<ruby>大木<rt>たいぼく</rt></ruby>",
+    "meaning": "cây lớn"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Thân cây, cành ngang và rễ tỏa xuống.",
+   "Cách viết": "Nét ngang trước, nét sổ cắt qua giữa, rồi nét phẩy bên trái và nét mác bên phải."
+  }
+ },
+ {
+  "char": "毎",
+  "strokes": "6 nét",
+  "hanviet": "MỖI",
+  "meaning": "mỗi",
+  "on": [
+   "マイ"
+  ],
+  "kun": [],
+  "words": [
+   {
+    "jp": "<ruby>毎日<rt>まいにち</rt></ruby>",
+    "meaning": "mỗi ngày"
+   },
+   {
+    "jp": "<ruby>毎朝<rt>まいあさ</rt></ruby>",
+    "meaning": "mỗi sáng"
+   },
+   {
+    "jp": "<ruby>毎週<rt>まいしゅう</rt></ruby>",
+    "meaning": "mỗi tuần"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Có chữ 母 (mẹ) bên dưới: mẹ chăm con mỗi ngày.",
+   "Cách viết": "Nét phẩy và nét ngang ở phần đầu viết trước, rồi đến phần khung bên dưới; nét ngang dài cắt qua khung."
+  }
+ },
+ {
+  "char": "火",
+  "strokes": "4 nét",
+  "hanviet": "HỎA",
+  "meaning": "lửa",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "ひ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>火曜日<rt>かようび</rt></ruby>",
+    "meaning": "thứ ba"
+   },
+   {
+    "jp": "<ruby>火<rt>ひ</rt></ruby>",
+    "meaning": "lửa"
+   },
+   {
+    "jp": "<ruby>火山<rt>かざん</rt></ruby>",
+    "meaning": "núi lửa"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Ngọn lửa bùng lên, hai tia lửa bắn ra hai bên.",
+   "Cách viết": "Chấm trái trước, phẩy phải sau, rồi nét phẩy dài ở giữa và nét mác bên phải."
+  }
+ },
+ {
+  "char": "休",
+  "strokes": "6 nét",
+  "hanviet": "HƯU",
+  "meaning": "nghỉ",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "やすむ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>休<rt>やす</rt></ruby>みます",
+    "meaning": "nghỉ"
+   },
+   {
+    "jp": "<ruby>休日<rt>きゅうじつ</rt></ruby>",
+    "meaning": "ngày nghỉ"
+   },
+   {
+    "jp": "<ruby>夏休<rt>なつやす</rt></ruby>み",
+    "meaning": "kỳ nghỉ hè"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người 亻 dựa vào gốc cây 木 nghỉ ngơi.",
+   "Cách viết": "Viết bộ nhân đứng 亻 bên trái trước (phẩy, sổ), rồi viết chữ mộc 木 bên phải (ngang, sổ, phẩy, mác)."
+  }
+ },
+ {
+  "char": "来",
+  "strokes": "7 nét",
+  "hanviet": "LAI",
+  "meaning": "đến",
+  "on": [
+   "ライ"
+  ],
+  "kun": [
+   "くる",
+   "きます"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>来<rt>き</rt></ruby>ます",
+    "meaning": "đến"
+   },
+   {
+    "jp": "<ruby>来年<rt>らいねん</rt></ruby>",
+    "meaning": "năm sau"
+   },
+   {
+    "jp": "<ruby>未来<rt>みらい</rt></ruby>",
+    "meaning": "tương lai"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "LAI như \"tương lai\": năm tới là 来年.",
+   "Cách viết": "Nét ngang trên ngắn, hai nét chấm phẩy hai bên, nét ngang dài giữa, nét sổ thẳng, rồi nét phẩy trái và nét mác phải."
+  }
+ },
+ {
+  "char": "電",
+  "strokes": "13 nét",
+  "hanviet": "ĐIỆN",
+  "meaning": "điện",
+  "on": [
+   "デン"
+  ],
+  "kun": [],
+  "words": [
+   {
+    "jp": "<ruby>電車<rt>でんしゃ</rt></ruby>",
+    "meaning": "tàu điện"
+   },
+   {
+    "jp": "<ruby>電話<rt>でんわ</rt></ruby>",
+    "meaning": "điện thoại"
+   },
+   {
+    "jp": "<ruby>電力<rt>でんりょく</rt></ruby>",
+    "meaning": "điện lực"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mưa 雨 kèm tia sét bên dưới: điện.",
+   "Cách viết": "Viết bộ vũ 雨 ở trên trước (8 nét), bên dưới viết chữ nhật 日 (4 nét), cuối cùng nét sổ xuyên qua giữa và cong móc sang phải."
+  }
+ },
+ {
+  "char": "車",
+  "strokes": "7 nét",
+  "hanviet": "XA",
+  "meaning": "xe",
+  "on": [
+   "シャ"
+  ],
+  "kun": [
+   "くるま"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>車<rt>くるま</rt></ruby>",
+    "meaning": "ô tô"
+   },
+   {
+    "jp": "<ruby>電車<rt>でんしゃ</rt></ruby>",
+    "meaning": "tàu điện"
+   },
+   {
+    "jp": "<ruby>自転車<rt>じてんしゃ</rt></ruby>",
+    "meaning": "xe đạp"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Nhìn từ trên xuống: thùng xe và trục bánh.",
+   "Cách viết": "Nét ngang trên, khung chữ nhật ở giữa có hai nét ngang bên trong, nét ngang dài đáy, cuối cùng nét sổ cắt thẳng qua trục giữa."
+  }
+ },
+ {
+  "char": "友",
+  "strokes": "4 nét",
+  "hanviet": "HỮU",
+  "meaning": "bạn",
+  "on": [
+   "ユウ"
+  ],
+  "kun": [
+   "とも"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>友達<rt>ともだち</rt></ruby>",
+    "meaning": "bạn bè"
+   },
+   {
+    "jp": "<ruby>友人<rt>ゆうじん</rt></ruby>",
+    "meaning": "bạn (trang trọng)"
+   },
+   {
+    "jp": "<ruby>親友<rt>しんゆう</rt></ruby>",
+    "meaning": "bạn thân"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hai bàn tay nắm lấy nhau.",
+   "Cách viết": "Nét ngang trên trước, nét phẩy dài từ giữa quét sang trái, bên dưới viết bộ hựu 又 (ngang gập, mác)."
+  }
+ },
+ {
+  "char": "見",
+  "strokes": "7 nét",
+  "hanviet": "KIẾN",
+  "meaning": "nhìn, xem",
+  "on": [
+   "ケン"
+  ],
+  "kun": [
+   "みる"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>見<rt>み</rt></ruby>ます",
+    "meaning": "xem"
+   },
+   {
+    "jp": "<ruby>見学<rt>けんがく</rt></ruby>",
+    "meaning": "tham quan học tập"
+   },
+   {
+    "jp": "<ruby>意見<rt>いけん</rt></ruby>",
+    "meaning": "ý kiến"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Con mắt 目 trên đôi chân: người đi xem.",
+   "Cách viết": "Viết chữ mục 目 ở trên trước (sổ trái, ngang gập, hai ngang trong, đóng đáy), bên dưới viết nét phẩy và nét cong móc sang phải."
+  }
+ },
+ {
+  "char": "読",
+  "strokes": "14 nét",
+  "hanviet": "ĐỘC",
+  "meaning": "đọc",
+  "on": [
+   "ドク"
+  ],
+  "kun": [
+   "よむ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>読<rt>よ</rt></ruby>みます",
+    "meaning": "đọc"
+   },
+   {
+    "jp": "<ruby>読書<rt>どくしょ</rt></ruby>",
+    "meaning": "việc đọc sách"
+   },
+   {
+    "jp": "<ruby>読<rt>よ</rt></ruby>み<ruby>方<rt>かた</rt></ruby>",
+    "meaning": "cách đọc"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Bộ ngôn 言 và 売 (bán): người bán hàng đọc to giá.",
+   "Cách viết": "Viết bộ ngôn 言 bên trái trước (7 nét), bên phải viết chữ mại 売 (chữ sĩ 士 trên bộ mịch 冖 và hai chân đi)."
+  }
+ },
+ {
+  "char": "母",
+  "strokes": "5 nét",
+  "hanviet": "MẪU",
+  "meaning": "mẹ",
+  "on": [
+   "ボ"
+  ],
+  "kun": [
+   "はは"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>母<rt>はは</rt></ruby>",
+    "meaning": "mẹ (của mình)"
+   },
+   {
+    "jp": "お<ruby>母<rt>かあ</rt></ruby>さん",
+    "meaning": "mẹ (người khác, hoặc gọi mẹ)"
+   },
+   {
+    "jp": "<ruby>祖母<rt>そぼ</rt></ruby>",
+    "meaning": "bà (nội, ngoại)"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hình người mẹ với hai chấm là bầu sữa nuôi con.",
+   "Cách viết": "Nét sổ gập bên trái, nét ngang gập móc bên phải, nét chấm phía trên, nét ngang dài xuyên qua, cuối cùng nét chấm phía dưới."
+  }
+ },
+ {
+  "char": "父",
+  "strokes": "4 nét",
+  "hanviet": "PHỤ",
+  "meaning": "bố",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "ちち"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>父<rt>ちち</rt></ruby>",
+    "meaning": "bố (của mình)"
+   },
+   {
+    "jp": "お<ruby>父<rt>とう</rt></ruby>さん",
+    "meaning": "bố (người khác, hoặc gọi bố)"
+   },
+   {
+    "jp": "<ruby>祖父<rt>そふ</rt></ruby>",
+    "meaning": "ông (nội, ngoại)"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hai cây gậy bắt chéo: người cha cầm roi dạy con.",
+   "Cách viết": "Nét phẩy ngắn và nét chấm ngắn ở trên, rồi nét phẩy dài bên trái và nét mác dài bên phải cắt nhau."
+  }
+ },
+ {
+  "char": "高",
+  "strokes": "10 nét",
+  "hanviet": "CAO",
+  "meaning": "cao, đắt",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "たかい"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>高<rt>たか</rt></ruby>い",
+    "meaning": "cao, đắt"
+   },
+   {
+    "jp": "<ruby>高校<rt>こうこう</rt></ruby>",
+    "meaning": "trường cấp 3"
+   },
+   {
+    "jp": "<ruby>最高<rt>さいこう</rt></ruby>",
+    "meaning": "cao nhất, tuyệt vời nhất"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hình tòa tháp cao nhiều tầng.",
+   "Cách viết": "Chấm và ngang trên đầu, chữ khẩu 口 ở giữa, bộ quynh 冂 bao quanh, cuối cùng chữ khẩu 口 nhỏ bên trong."
+  }
+ },
+ {
+  "char": "気",
+  "strokes": "6 nét",
+  "hanviet": "KHÍ",
+  "meaning": "khí, tinh thần",
+  "on": [
+   "キ",
+   "ケ"
+  ],
+  "kun": [],
+  "words": [
+   {
+    "jp": "<ruby>元気<rt>げんき</rt></ruby>",
+    "meaning": "khỏe"
+   },
+   {
+    "jp": "<ruby>天気<rt>てんき</rt></ruby>",
+    "meaning": "thời tiết"
+   },
+   {
+    "jp": "<ruby>気<rt>き</rt></ruby>をつけて",
+    "meaning": "cẩn thận, bảo trọng"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hơi nước bốc lên thành mây.",
+   "Cách viết": "Nét phẩy ngắn trên, nét ngang, nét ngang dài hơn, nét phẩy sổ cong móc sang phải, rồi hai nét nhỏ bên trong."
+  }
+ },
+ {
+  "char": "小",
+  "strokes": "3 nét",
+  "hanviet": "TIỂU",
+  "meaning": "nhỏ",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "ちいさい",
+   "こ",
+   "お"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>小<rt>ちい</rt></ruby>さい",
+    "meaning": "nhỏ"
+   },
+   {
+    "jp": "<ruby>小学校<rt>しょうがっこう</rt></ruby>",
+    "meaning": "trường tiểu học"
+   },
+   {
+    "jp": "<ruby>小川<rt>おがわ</rt></ruby>",
+    "meaning": "con suối, dòng sông nhỏ"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một vật bị chia thành những mảnh nhỏ.",
+   "Cách viết": "Nét sổ móc ở giữa trước, nét phẩy ngắn bên trái sau, cuối cùng nét chấm bên phải."
+  }
+ },
+ {
+  "char": "山",
+  "strokes": "3 nét",
+  "hanviet": "SƠN",
+  "meaning": "núi",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "やま"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>山<rt>やま</rt></ruby>",
+    "meaning": "núi"
+   },
+   {
+    "jp": "<ruby>富士山<rt>ふじさん</rt></ruby>",
+    "meaning": "núi Phú Sĩ"
+   },
+   {
+    "jp": "<ruby>火山<rt>かざん</rt></ruby>",
+    "meaning": "núi lửa"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Ba đỉnh núi, đỉnh giữa cao nhất.",
+   "Cách viết": "Nét sổ giữa cao nhất viết trước, nét sổ gập ngang bên trái, cuối cùng nét sổ ngắn bên phải."
+  }
+ },
+ {
+  "char": "白",
+  "strokes": "5 nét",
+  "hanviet": "BẠCH",
+  "meaning": "trắng",
+  "on": [
+   "ハク"
+  ],
+  "kun": [
+   "しろ",
+   "しろい"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>白<rt>しろ</rt></ruby>い",
+    "meaning": "trắng"
+   },
+   {
+    "jp": "<ruby>白紙<rt>はくし</rt></ruby>",
+    "meaning": "giấy trắng"
+   },
+   {
+    "jp": "<ruby>白鳥<rt>はくちょう</rt></ruby>",
+    "meaning": "thiên nga"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mặt trời 日 có một tia sáng ở trên: ánh sáng trắng.",
+   "Cách viết": "Nét phẩy ngắn trên đầu trước, rồi viết chữ nhật 日 bên dưới (sổ trái, ngang gập, ngang giữa, đóng đáy)."
+  }
+ },
+ {
+  "char": "丈",
+  "strokes": "3 nét",
+  "hanviet": "TRƯỢNG",
+  "meaning": "chiều cao; chắc chắn",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [
+   "たけ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>丈夫<rt>じょうぶ</rt></ruby>",
+    "meaning": "bền, khỏe"
+   },
+   {
+    "jp": "<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>",
+    "meaning": "không sao"
+   }
+  ],
+  "notes": {}
+ },
+ {
+  "char": "分",
+  "strokes": "4 nét",
+  "hanviet": "PHÂN",
+  "meaning": "phút, phần, hiểu",
+  "on": [
+   "ブン",
+   "フン",
+   "ブ"
+  ],
+  "kun": [
+   "わかる",
+   "わける"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>五分<rt>ごふん</rt></ruby>",
+    "meaning": "5 phút"
+   },
+   {
+    "jp": "<ruby>分<rt>わ</rt></ruby>かります",
+    "meaning": "hiểu"
+   },
+   {
+    "jp": "<ruby>自分<rt>じぶん</rt></ruby>",
+    "meaning": "bản thân"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Con dao 刀 chia đôi một vật 八: chia ra thì hiểu.",
+   "Cách viết": "Bộ bát 八 ở trên (phẩy trái trước, mác phải sau), rồi bộ đao 刀 ở dưới (ngang gập móc, phẩy)."
+  }
+ },
+ {
+  "char": "上",
+  "strokes": "3 nét",
+  "hanviet": "THƯỢNG",
+  "meaning": "trên",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [
+   "うえ",
+   "あがる",
+   "のぼる"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>上<rt>うえ</rt></ruby>",
+    "meaning": "phía trên"
+   },
+   {
+    "jp": "<ruby>上手<rt>じょうず</rt></ruby>",
+    "meaning": "giỏi"
+   },
+   {
+    "jp": "<ruby>屋上<rt>おくじょう</rt></ruby>",
+    "meaning": "sân thượng"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một vạch nhô lên trên mặt đất.",
+   "Cách viết": "Nét sổ đứng trước, nét ngang ngắn bên phải sau, cuối cùng nét ngang dài ở đáy."
+  }
+ },
+ {
+  "char": "中",
+  "strokes": "4 nét",
+  "hanviet": "TRUNG",
+  "meaning": "giữa, trong",
+  "on": [
+   "チュウ"
+  ],
+  "kun": [
+   "なか"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>中<rt>なか</rt></ruby>",
+    "meaning": "bên trong"
+   },
+   {
+    "jp": "<ruby>中国<rt>ちゅうごく</rt></ruby>",
+    "meaning": "Trung Quốc"
+   },
+   {
+    "jp": "<ruby>一日中<rt>いちにちじゅう</rt></ruby>",
+    "meaning": "suốt cả ngày"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một nét xuyên qua chính giữa ô vuông.",
+   "Cách viết": "Viết khung vuông chữ khẩu 口 trước (sổ trái, ngang gập, đóng đáy), rồi nét sổ thẳng cắt dọc chính giữa."
+  }
+ },
+ {
+  "char": "右",
+  "strokes": "5 nét",
+  "hanviet": "HỮU",
+  "meaning": "phải",
+  "on": [
+   "ウ",
+   "ユウ"
+  ],
+  "kun": [
+   "みぎ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>右<rt>みぎ</rt></ruby>",
+    "meaning": "bên phải"
+   },
+   {
+    "jp": "<ruby>右手<rt>みぎて</rt></ruby>",
+    "meaning": "tay phải"
+   },
+   {
+    "jp": "<ruby>右側<rt>みぎがわ</rt></ruby>",
+    "meaning": "phía bên phải"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Tay đưa lên miệng 口: tay phải dùng để ăn.",
+   "Cách viết": "Nét phẩy dài trước, nét ngang sau (ngược với chữ 左), rồi viết chữ khẩu 口 ở dưới.",
+   "Hay nhầm": "Khác với chữ 左 (viết nét ngang trước), chữ 右 phải viết nét phẩy dài trước rồi mới viết nét ngang."
+  }
+ },
+ {
+  "char": "左",
+  "strokes": "5 nét",
+  "hanviet": "TẢ",
+  "meaning": "trái",
+  "on": [
+   "サ"
+  ],
+  "kun": [
+   "ひだり"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>左<rt>ひだり</rt></ruby>",
+    "meaning": "bên trái"
+   },
+   {
+    "jp": "<ruby>左手<rt>ひだりて</rt></ruby>",
+    "meaning": "tay trái"
+   },
+   {
+    "jp": "<ruby>左側<rt>ひだりがわ</rt></ruby>",
+    "meaning": "phía bên trái"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Tay cầm thước thợ 工: tay trái giữ thước.",
+   "Cách viết": "Nét ngang trước, nét phẩy dài sang trái sau, rồi viết chữ công 工 ở dưới (ngang, sổ, ngang đáy dài)."
+  }
+ },
+ {
+  "char": "十",
+  "strokes": "2 nét",
+  "hanviet": "THẬP",
+  "meaning": "mười",
+  "on": [
+   "ジュウ",
+   "ジッ"
+  ],
+  "kun": [
+   "とお",
+   "と"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>十<rt>とお</rt></ruby>",
+    "meaning": "mười cái"
+   },
+   {
+    "jp": "<ruby>十分<rt>じゅっぷん</rt></ruby>",
+    "meaning": "10 phút"
+   },
+   {
+    "jp": "<ruby>十日<rt>とおか</rt></ruby>",
+    "meaning": "ngày mùng 10, mười ngày"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Dấu cộng: mười ngón tay đan chéo.",
+   "Cách viết": "Nét ngang trước, nét sổ cắt qua chính giữa sau."
+  }
+ },
+ {
+  "char": "二",
+  "strokes": "2 nét",
+  "hanviet": "NHỊ",
+  "meaning": "hai",
+  "on": [
+   "ニ"
+  ],
+  "kun": [
+   "ふたつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>二<rt>ふた</rt></ruby>つ",
+    "meaning": "hai cái"
+   },
+   {
+    "jp": "<ruby>二人<rt>ふたり</rt></ruby>",
+    "meaning": "hai người"
+   },
+   {
+    "jp": "<ruby>二月<rt>にがつ</rt></ruby>",
+    "meaning": "tháng 2"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hai nét ngang là số hai.",
+   "Cách viết": "Nét ngang trên ngắn trước, nét ngang dưới dài sau."
+  }
+ },
+ {
+  "char": "三",
+  "strokes": "3 nét",
+  "hanviet": "TAM",
+  "meaning": "ba",
+  "on": [
+   "サン"
+  ],
+  "kun": [
+   "み",
+   "みっつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>三<rt>みっ</rt></ruby>つ",
+    "meaning": "ba cái"
+   },
+   {
+    "jp": "<ruby>三月<rt>さんがつ</rt></ruby>",
+    "meaning": "tháng 3"
+   },
+   {
+    "jp": "<ruby>三日<rt>みっか</rt></ruby>",
+    "meaning": "ngày mùng 3, ba ngày"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Ba nét ngang là số ba.",
+   "Cách viết": "Ba nét ngang từ trên xuống: nét giữa ngắn nhất, nét dưới dài nhất."
+  }
+ },
+ {
+  "char": "五",
+  "strokes": "4 nét",
+  "hanviet": "NGŨ",
+  "meaning": "năm",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [
+   "いつつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>五<rt>いつ</rt></ruby>つ",
+    "meaning": "năm cái"
+   },
+   {
+    "jp": "<ruby>五百<rt>ごひゃく</rt></ruby>",
+    "meaning": "năm trăm"
+   },
+   {
+    "jp": "<ruby>五月<rt>ごがつ</rt></ruby>",
+    "meaning": "tháng 5"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Trông như số 5 viết kiểu khối vuông.",
+   "Cách viết": "Nét ngang trên, nét sổ, nét ngang gập xuống, cuối cùng nét ngang dài ở đáy."
+  }
+ },
+ {
+  "char": "四",
+  "strokes": "5 nét",
+  "hanviet": "TỨ",
+  "meaning": "bốn",
+  "on": [
+   "シ"
+  ],
+  "kun": [
+   "よ",
+   "よん",
+   "よっつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>四<rt>よっ</rt></ruby>つ",
+    "meaning": "bốn cái"
+   },
+   {
+    "jp": "<ruby>四月<rt>しがつ</rt></ruby>",
+    "meaning": "tháng 4"
+   },
+   {
+    "jp": "<ruby>四人<rt>よにん</rt></ruby>",
+    "meaning": "bốn người"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một khung vuông có bốn góc. Người Nhật hay đọc よん thay vì し vì し đồng âm với \"chết\".",
+   "Cách viết": "Nét sổ trái, nét ngang gập xuống bên phải, hai nét nhỏ bên trong, cuối cùng đóng đáy bằng nét ngang."
+  }
+ },
+ {
+  "char": "九",
+  "strokes": "2 nét",
+  "hanviet": "CỬU",
+  "meaning": "chín",
+  "on": [
+   "キュウ",
+   "ク"
+  ],
+  "kun": [
+   "ここのつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>九<rt>ここの</rt></ruby>つ",
+    "meaning": "chín cái"
+   },
+   {
+    "jp": "<ruby>九時<rt>くじ</rt></ruby>",
+    "meaning": "9 giờ"
+   },
+   {
+    "jp": "<ruby>九月<rt>くがつ</rt></ruby>",
+    "meaning": "tháng 9"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Giống chữ 力 (sức) có thêm một móc.",
+   "Cách viết": "Nét phẩy dài trước, sau đó nét ngang gập xuống thành móc cong sang phải."
+  }
+ },
+ {
+  "char": "八",
+  "strokes": "2 nét",
+  "hanviet": "BÁT",
+  "meaning": "tám",
+  "on": [
+   "ハチ"
+  ],
+  "kun": [
+   "や",
+   "やっつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>八<rt>やっ</rt></ruby>つ",
+    "meaning": "tám cái"
+   },
+   {
+    "jp": "<ruby>八百<rt>はっぴゃく</rt></ruby>",
+    "meaning": "tám trăm"
+   },
+   {
+    "jp": "<ruby>八日<rt>ようか</rt></ruby>",
+    "meaning": "ngày mùng 8, tám ngày"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hai nét tách ra như số 8 bị chẻ đôi.",
+   "Cách viết": "Nét phẩy bên trái trước, nét mác bên phải sau; hai nét không chạm nhau."
+  }
+ },
+ {
+  "char": "六",
+  "strokes": "4 nét",
+  "hanviet": "LỤC",
+  "meaning": "sáu",
+  "on": [
+   "ロク"
+  ],
+  "kun": [
+   "む",
+   "むっつ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>六<rt>むっ</rt></ruby>つ",
+    "meaning": "sáu cái"
+   },
+   {
+    "jp": "<ruby>六百<rt>ろっぴゃく</rt></ruby>",
+    "meaning": "sáu trăm"
+   },
+   {
+    "jp": "<ruby>六日<rt>むいか</rt></ruby>",
+    "meaning": "ngày mùng 6, sáu ngày"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một người đội mũ, dang hai chân.",
+   "Cách viết": "Nét chấm trên đầu, nét ngang, rồi nét phẩy bên trái và nét chấm bên phải."
+  }
+ },
+ {
+  "char": "七",
+  "strokes": "2 nét",
+  "hanviet": "THẤT",
+  "meaning": "bảy",
+  "on": [
+   "シチ"
+  ],
+  "kun": [
+   "なな",
+   "なの"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>七<rt>なな</rt></ruby>つ",
+    "meaning": "bảy cái"
+   },
+   {
+    "jp": "<ruby>七時<rt>しちじ</rt></ruby>",
+    "meaning": "7 giờ"
+   },
+   {
+    "jp": "<ruby>七日<rt>なのか</rt></ruby>",
+    "meaning": "ngày mùng 7, bảy ngày"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Giống số 7 lộn ngược.",
+   "Cách viết": "Nét ngang hơi xếch lên trước, sau đó nét sổ cong móc sang phải."
+  }
+ },
+ {
+  "char": "百",
+  "strokes": "6 nét",
+  "hanviet": "BÁCH",
+  "meaning": "trăm",
+  "on": [
+   "ヒャク"
+  ],
+  "kun": [],
+  "words": [
+   {
+    "jp": "<ruby>百円<rt>ひゃくえん</rt></ruby>",
+    "meaning": "100 yên"
+   },
+   {
+    "jp": "<ruby>三百<rt>さんびゃく</rt></ruby>",
+    "meaning": "300"
+   },
+   {
+    "jp": "<ruby>八百屋<rt>やおや</rt></ruby>",
+    "meaning": "cửa hàng rau quả"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Chữ 一 đặt trên chữ 白 (trắng).",
+   "Cách viết": "Nét ngang trên cùng trước, rồi viết chữ 白 bên dưới (nét phẩy nhỏ, khung, nét ngang giữa, đóng đáy)."
+  }
+ },
+ {
+  "char": "千",
+  "strokes": "3 nét",
+  "hanviet": "THIÊN",
+  "meaning": "nghìn",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "ち"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>千円<rt>せんえん</rt></ruby>",
+    "meaning": "1.000 yên"
+   },
+   {
+    "jp": "<ruby>三千<rt>さんぜん</rt></ruby>",
+    "meaning": "3.000"
+   },
+   {
+    "jp": "<ruby>八千<rt>はっせん</rt></ruby>",
+    "meaning": "8.000"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Chữ 十 có thêm một nét phẩy trên đầu.",
+   "Cách viết": "Nét phẩy ngắn trên đầu, nét ngang, cuối cùng nét sổ cắt qua."
+  }
+ },
+ {
+  "char": "川",
+  "strokes": "3 nét",
+  "hanviet": "XUYÊN",
+  "meaning": "sông",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "かわ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>川<rt>かわ</rt></ruby>",
+    "meaning": "sông"
+   },
+   {
+    "jp": "<ruby>小川<rt>おがわ</rt></ruby>",
+    "meaning": "suối nhỏ"
+   },
+   {
+    "jp": "<ruby>川岸<rt>かわぎし</rt></ruby>",
+    "meaning": "bờ sông"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Ba dòng nước chảy song song.",
+   "Cách viết": "Nét phẩy sổ ngắn bên trái, nét sổ ngắn ở giữa, nét sổ thẳng dài nhất bên phải."
+  }
+ },
+ {
+  "char": "天",
+  "strokes": "4 nét",
+  "hanviet": "THIÊN",
+  "meaning": "trời",
+  "on": [
+   "テン"
+  ],
+  "kun": [
+   "あま",
+   "あめ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>天気<rt>てんき</rt></ruby>",
+    "meaning": "thời tiết"
+   },
+   {
+    "jp": "<ruby>天国<rt>てんごく</rt></ruby>",
+    "meaning": "thiên đường"
+   },
+   {
+    "jp": "<ruby>天<rt>てん</rt></ruby>ぷら",
+    "meaning": "món tẩm bột chiên tempura"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người 大 đội bầu trời (nét ngang trên đầu).",
+   "Cách viết": "Nét ngang trên ngắn, nét ngang dưới dài, rồi nét phẩy dài bên trái và nét mác bên phải.",
+   "Hay nhầm": "Dễ nhầm với chữ 夫 (Phu): chữ Thiên có nét sổ phẩy không đâm thủng nét ngang trên cùng."
+  }
+ },
+ {
+  "char": "雨",
+  "strokes": "8 nét",
+  "hanviet": "VŨ",
+  "meaning": "mưa",
+  "on": [
+   "ウ"
+  ],
+  "kun": [
+   "あめ",
+   "あま"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>雨<rt>あめ</rt></ruby>",
+    "meaning": "mưa"
+   },
+   {
+    "jp": "<ruby>大雨<rt>おおあめ</rt></ruby>",
+    "meaning": "mưa to"
+   },
+   {
+    "jp": "<ruby>雨期<rt>うき</rt></ruby>",
+    "meaning": "mùa mưa"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Những giọt mưa rơi từ đám mây dưới bầu trời.",
+   "Cách viết": "Nét ngang trên cùng, nét sổ đứng ngắn bên trái, nét ngang gập có móc bên phải, nét sổ giữa, rồi bốn nét chấm hạt mưa."
+  }
+ },
+ {
+  "char": "出",
+  "strokes": "5 nét",
+  "hanviet": "XUẤT",
+  "meaning": "ra",
+  "on": [
+   "シュツ"
+  ],
+  "kun": [
+   "でる",
+   "だす"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>出<rt>で</rt></ruby>ます",
+    "meaning": "đi ra"
+   },
+   {
+    "jp": "<ruby>出口<rt>でぐち</rt></ruby>",
+    "meaning": "lối ra"
+   },
+   {
+    "jp": "<ruby>出発<rt>しゅっぱつ</rt></ruby>",
+    "meaning": "xuất phát, khởi hành"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hai ngọn núi chồng lên nhau: đi ra khỏi núi.",
+   "Cách viết": "Nét sổ dài ở giữa viết trước, rồi nét sổ gập và nét sổ ở tầng trên, cuối cùng nét sổ gập và nét sổ ở tầng dưới."
+  }
+ },
+ {
+  "char": "入",
+  "strokes": "2 nét",
+  "hanviet": "NHẬP",
+  "meaning": "vào",
+  "on": [
+   "ニュウ"
+  ],
+  "kun": [
+   "はいる",
+   "いれる"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>入<rt>はい</rt></ruby>ります",
+    "meaning": "đi vào"
+   },
+   {
+    "jp": "<ruby>入口<rt>いりぐち</rt></ruby>",
+    "meaning": "lối vào"
+   },
+   {
+    "jp": "<ruby>入場<rt>にゅうじょう</rt></ruby>",
+    "meaning": "vào cổng, vào hội trường"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mũi tên đi vào trong.",
+   "Cách viết": "Nét phẩy ngắn bên trái trước, nét mác dài hơn đè lên đỉnh nét phẩy và kéo nghiêng sang phải (ngược với chữ 人).",
+   "Hay nhầm": "Dễ nhầm với chữ 人 (Nhân): chữ Nhập có nét mác phải đè lên đỉnh nét phẩy trái và nhô lên cao hơn."
+  }
+ },
+ {
+  "char": "話",
+  "strokes": "13 nét",
+  "hanviet": "THOẠI",
+  "meaning": "nói chuyện",
+  "on": [
+   "ワ"
+  ],
+  "kun": [
+   "はなす",
+   "はなし"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>話<rt>はな</rt></ruby>します",
+    "meaning": "nói"
+   },
+   {
+    "jp": "<ruby>電話<rt>でんわ</rt></ruby>",
+    "meaning": "điện thoại"
+   },
+   {
+    "jp": "<ruby>世話<rt>せわ</rt></ruby>",
+    "meaning": "chăm sóc, giúp đỡ"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Lời 言 phát ra từ lưỡi 舌.",
+   "Cách viết": "Viết bộ ngôn 言 bên trái trước (7 nét), rồi viết chữ thiệt 舌 bên phải (phẩy, ngang, chữ thập 十 trên miệng 口)."
+  }
+ },
+ {
+  "char": "長",
+  "strokes": "8 nét",
+  "hanviet": "TRƯỜNG",
+  "meaning": "dài, trưởng",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "ながい"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>長<rt>なが</rt></ruby>い",
+    "meaning": "dài"
+   },
+   {
+    "jp": "<ruby>社長<rt>しゃちょう</rt></ruby>",
+    "meaning": "giám đốc"
+   },
+   {
+    "jp": "<ruby>校長<rt>こうちょう</rt></ruby>",
+    "meaning": "hiệu trưởng"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Người già tóc dài: bậc trưởng bối.",
+   "Cách viết": "Nét sổ bên trái trước, ba nét ngang ngắn, nét ngang dài, rồi nét hất, nét phẩy và nét mác ở phần dưới."
+  }
+ },
+ {
+  "char": "無",
+  "strokes": "12 nét",
+  "hanviet": "VÔ",
+  "meaning": "không, không có",
+  "on": [
+   "ム",
+   "ブ"
+  ],
+  "kun": [
+   "な.い"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>無<rt>な</rt></ruby>くす",
+    "meaning": "làm mất"
+   },
+   {
+    "jp": "<ruby>無理<rt>むり</rt></ruby>",
+    "meaning": "quá sức"
+   }
+  ],
+  "notes": {}
+ },
+ {
+  "char": "貼",
+  "strokes": "12 nét",
+  "hanviet": "THIẾP",
+  "meaning": "dán",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "は.る"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>貼<rt>は</rt></ruby>る",
+    "meaning": "dán"
+   }
+  ],
+  "notes": {}
+ },
+ {
+  "char": "東",
+  "strokes": "8 nét",
+  "hanviet": "ĐÔNG",
+  "meaning": "phía đông",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ひがし"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>東京<rt>とうきょう</rt></ruby>",
+    "meaning": "Tokyo"
+   },
+   {
+    "jp": "<ruby>東口<rt>ひがしぐち</rt></ruby>",
+    "meaning": "cửa Đông"
+   },
+   {
+    "jp": "<ruby>東<rt>ひがし</rt></ruby>",
+    "meaning": "phía đông"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Mặt trời 日 mọc sau rặng cây 木 ở phía đông.",
+   "Cách viết": "Nét ngang trên, viết chữ nhật 日 ở giữa, rồi nét sổ dài cắt qua tâm, cuối cùng nét phẩy trái và nét mác phải."
+  }
+ },
+ {
+  "char": "北",
+  "strokes": "5 nét",
+  "hanviet": "BẮC",
+  "meaning": "phía bắc",
+  "on": [
+   "ホク"
+  ],
+  "kun": [
+   "きた"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>北口<rt>きたぐち</rt></ruby>",
+    "meaning": "cửa Bắc"
+   },
+   {
+    "jp": "<ruby>北海道<rt>ほっかいどう</rt></ruby>",
+    "meaning": "Hokkaido"
+   },
+   {
+    "jp": "<ruby>東北<rt>とうほく</rt></ruby>",
+    "meaning": "vùng Đông Bắc"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Hai người quay lưng vào nhau tránh gió lạnh phương bắc.",
+   "Cách viết": "Phần bên trái viết trước (nét ngang ngắn, nét sổ, nét hất chéo lên), rồi phần bên phải (nét phẩy, nét sổ cong móc sang phải)."
+  }
+ },
+ {
+  "char": "西",
+  "strokes": "6 nét",
+  "hanviet": "TÂY",
+  "meaning": "phía tây",
+  "on": [
+   "セイ",
+   "サイ"
+  ],
+  "kun": [
+   "にし"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>西口<rt>にしぐち</rt></ruby>",
+    "meaning": "cửa Tây"
+   },
+   {
+    "jp": "<ruby>関西<rt>かんさい</rt></ruby>",
+    "meaning": "vùng Kansai"
+   },
+   {
+    "jp": "<ruby>西洋<rt>せいよう</rt></ruby>",
+    "meaning": "phương Tây"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Chim về tổ khi mặt trời lặn ở phía tây.",
+   "Cách viết": "Nét ngang trên cùng, nét sổ trái, nét ngang gập bên phải, hai nét sổ phẩy uốn bên trong, đóng đáy bằng nét ngang."
+  }
+ },
+ {
+  "char": "南",
+  "strokes": "9 nét",
+  "hanviet": "NAM",
+  "meaning": "phía nam",
+  "on": [
+   "ナン"
+  ],
+  "kun": [
+   "みなみ"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>南口<rt>みなみぐち</rt></ruby>",
+    "meaning": "cửa Nam"
+   },
+   {
+    "jp": "<ruby>南米<rt>なんべい</rt></ruby>",
+    "meaning": "Nam Mỹ"
+   },
+   {
+    "jp": "<ruby>東南<rt>とうなん</rt></ruby>",
+    "meaning": "đông nam"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Cùng âm NAM với 男 (đàn ông) nhưng là phương hướng.",
+   "Cách viết": "Chữ thập 十 trên đầu (ngang, sổ), khung quynh 冂 (sổ trái, ngang gập móc), nét chấm và nét phẩy bên trong, rồi hai nét ngang và cuối cùng nét sổ ở giữa."
+  }
+ },
+ {
+  "char": "円",
+  "strokes": "4 nét",
+  "hanviet": "VIÊN",
+  "meaning": "yên (tiền Nhật), tròn",
+  "on": [
+   "エン"
+  ],
+  "kun": [
+   "まるい"
+  ],
+  "words": [
+   {
+    "jp": "<ruby>百円<rt>ひゃくえん</rt></ruby>",
+    "meaning": "100 yên"
+   },
+   {
+    "jp": "<ruby>円<rt>まる</rt></ruby>い",
+    "meaning": "tròn"
+   },
+   {
+    "jp": "<ruby>千円<rt>せんえん</rt></ruby>",
+    "meaning": "1.000 yên"
+   }
+  ],
+  "notes": {
+   "Mẹo nhớ": "Một ô cửa có quầy thu tiền bên trong.",
+   "Cách viết": "Nét sổ trái, nét ngang gập có móc bên phải, nét sổ ngắn ở giữa, cuối cùng nét ngang bên trong."
+  }
+ }
+]

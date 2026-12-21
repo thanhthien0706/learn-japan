@@ -31,6 +31,8 @@ const read = <T>(...parts: string[]): T => JSON.parse(fs.readFileSync(path.join(
 const source = <T>(kind: RefKind, level: string) => read<T[]>('openjlpt', 'json', kind, `${level}.json`);
 const english = (e: Ex): Example => ({ ja: e.ja, furigana: e.furigana, tr: e.en, vi: false });
 
+type CourseGrammar = { id: string; meaning: string; formation: string; example: string; exampleVi: string };
+const plain = (s: string) => s.replace(/\[[^\]]*\]/g, '');
 type CourseWord = { word: string; reading: string; hanviet: string; meaning: string; example: string; exampleVi: string };
 
 /** Từ đã dạy trong các khoá; bản ghi có âm Hán Việt và ví dụ được ưu tiên */
@@ -75,11 +77,16 @@ function kanji(level: string): RefItem[] {
 }
 
 function grammar(level: string): RefItem[] {
-  return source<Grammar>('grammar', level).map((g) => ({
-    id: g.id, head: g.pattern, reading: g.reading ?? '', hanviet: '', meaning: g.meaning, vi: false,
-    details: [`Cách ghép: ${g.formation}`, ...(g.notes ? [g.notes] : [])],
-    examples: g.examples.map(english),
-  }));
+  const file = path.join(process.cwd(), 'src/data', level, 'grammar.json');
+  const course = new Map((fs.existsSync(file) ? read<CourseGrammar[]>(level, 'grammar.json') : []).map((g) => [g.id, g]));
+  return source<Grammar>('grammar', level).map((g) => {
+    const hit = course.get(g.id);
+    return {
+      id: g.id, head: g.pattern, reading: g.reading ?? '', hanviet: '', meaning: hit?.meaning ?? g.meaning, vi: !!hit,
+      details: hit ? [`Cách ghép: ${plain(hit.formation)}`] : [`Cách ghép: ${g.formation}`, ...(g.notes ? [g.notes] : [])],
+      examples: hit ? [{ ja: plainJa(hit.example), tr: hit.exampleVi, vi: true }] : g.examples.map(english),
+    };
+  });
 }
 
 export const getRef = (level: string, kind: RefKind): RefItem[] => ({ vocab, kanji, grammar })[kind](level);

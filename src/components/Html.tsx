@@ -10,7 +10,7 @@ function onClick(e: MouseEvent) {
   else speak(say);
 }
 
-/** HTML đã được lọc sạch lúc build bởi scripts/build_data.py */
+/** HTML trong src/data đã được lọc sạch khi tạo dữ liệu; sửa tay thì không thêm script */
 function Html({ html, className = '', inline = false }: { html: string; className?: string; inline?: boolean }) {
   const Tag = inline ? 'span' : 'div';
   return <Tag className={`${inline ? '' : 'prose-jp '}${className}`} onClick={onClick} dangerouslySetInnerHTML={{ __html: html }} />;

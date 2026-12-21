@@ -50,7 +50,7 @@ export default function AudioPlayer({ src }: { src: string }) {
         onEnded={(e) => { if (a !== null && b !== null) { e.currentTarget.currentTime = a; void e.currentTarget.play(); } }}
         onError={() => setError(true)} />
       {error ? (
-        <p className="text-sm text-bad">Không phát được file âm thanh. Hãy chạy <code>npm run data</code> để chép lại file, rồi tải lại trang.</p>
+        <p className="text-sm text-bad">Không phát được file âm thanh. Hãy khôi phục thư mục <code>public/</code> từ git, rồi tải lại trang.</p>
       ) : (
         <>
           <div className="flex items-center gap-3">
