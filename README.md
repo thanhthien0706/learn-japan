@@ -21,12 +21,12 @@ Tài liệu gốc `nihongofree-*/` và các script build đã được xoá; b�
 `git checkout 48a8778 -- nihongofree-n3 nihongofree-n4 nihongofree-n5 scripts package.json`, rồi `npm run data -- n5` (tiếp đến n4, n3).
 Build lại sẽ ghi đè mọi chỉnh sửa tay trong `src/data/`.
 
-## Khoá N5
+## Khoá N5 và N4
 
-Từ vựng, kanji, ngữ pháp và lộ trình N5 được dựng từ `src/data/openjlpt/` và phần tiếng Việt trong `scripts/n5/`:
-`units.txt` (từ nào học ở bài Minna nào), `words.tsv`, `kanji.json`, `grammar.tsv`.
-Sửa các file đó rồi chạy `python3 scripts/build_n5.py`; đừng sửa tay các file do script sinh ra.
-Sửa câu ví dụ xong thì chạy `python3 scripts/check_n5_examples.py` để dò câu dùng ngữ pháp chưa học tới.
+Từ vựng, kanji, ngữ pháp và lộ trình N5, N4 được dựng từ `src/data/openjlpt/` và phần tiếng Việt trong `scripts/n5/`, `scripts/n4/`:
+`units.txt` (dòng thứ n là các từ của bài Minna thứ n trong cấp), `words.tsv`, `kanji.json`, `grammar.tsv`.
+Sửa các file đó rồi chạy `python3 scripts/build_course.py n5` (hoặc `n4`); đừng sửa tay các file do script sinh ra.
+Sửa câu ví dụ xong thì chạy `python3 scripts/check_n5_examples.py` hoặc `check_n4_examples.py` để dò câu dùng ngữ pháp chưa học tới.
 
 ## Tra cứu N5–N1
 

@@ -3,7 +3,7 @@
 import json
 import re
 
-from build_n5 import SRC, UNITS, rows, vocabulary
+from build_course import UNITS, vocabulary
 
 # (bài Minna dạy mẫu, mẫu cần dò trong câu đã bỏ furigana)
 RULES = [
