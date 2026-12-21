@@ -19,8 +19,10 @@ export const GAPS: Record<string, string[]> = {
     'Bài đọc, bài nghe và đề thi thử chưa được chỉnh theo danh sách từ mới.',
   ],
   n3: [
-    'Kanji: khoá có 165 chữ N3 (cộng N5, N4 là khoảng 430 chữ có bài học), trong khi ước tính không chính thức cho N3 là khoảng 650 chữ.',
-    'Từ vựng: cả ba cấp có khoảng 1.560 từ (đã bỏ các từ không có trong OpenJLPT), trong khi ước tính không chính thức cho N3 là khoảng 3.700 từ.',
+    'Từ vựng, Kanji và ngữ pháp N3 theo đúng danh sách OpenJLPT (1.659 từ, 387 chữ, 101 mẫu); đây là ước lượng của cộng đồng, không phải danh sách chính thức của JLPT.',
+    'Cả ba cấp cộng lại khoảng 2.960 từ và 640 chữ, trong khi ước tính không chính thức cho N3 là khoảng 3.700 từ và 650 chữ, nên cần đọc thêm ngoài khoá.',
+    'Nghĩa và ví dụ tiếng Việt, âm Hán Việt do trợ lý soạn, chưa có giáo viên soát. Câu ví dụ có thể dùng từ hoặc mẫu câu chưa học tới.',
+    'Bài đọc, bài nghe và đề thi thử chưa được chỉnh theo danh sách từ mới.',
     'Đề thi: 3 đề đầy đủ và các bài công việc do trợ lý soạn, chưa có người bản ngữ hay giáo viên soát. Đoạn đọc ngắn hơn đề thật.',
     'Nên làm thêm đề chính thức mẫu trên jlpt.jp trước khi đăng ký thi.',
   ],

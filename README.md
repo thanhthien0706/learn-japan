@@ -28,6 +28,13 @@ Từ vựng, kanji, ngữ pháp và lộ trình N5, N4 được dựng từ `src
 Sửa các file đó rồi chạy `python3 scripts/build_course.py n5` (hoặc `n4`); đừng sửa tay các file do script sinh ra.
 Sửa câu ví dụ xong thì chạy `python3 scripts/check_n5_examples.py` hoặc `check_n4_examples.py` để dò câu dùng ngữ pháp chưa học tới.
 
+## Khoá N3
+
+N3 không theo số bài Minna nên có script riêng. Phần tiếng Việt nằm trong `scripts/n3/`: `words.tsv` (`từ|chủ đề|nghĩa|ví dụ|dịch`),
+`grammar.tsv` (`id|chặng 1–16|nghĩa|cấu trúc|ví dụ|dịch`), `kanji.tsv`, `hanviet.txt`; `plan.goc.json` và `kanji.goc.json`
+là bản trước khi thiết kế lại (đừng xoá). Sửa rồi chạy `python3 scripts/build_n3.py`; đổi âm Hán Việt của một từ ở bảng `HANVIET` trong script.
+N3 chưa có script dò thứ tự ngữ pháp của câu ví dụ.
+
 ## Tra cứu N5–N1
 
 `src/data/openjlpt/` là bản sao dữ liệu của [OpenJLPT](https://github.com/evanclan/OpenJLPT) (commit `0d1d341`, CC BY-SA 4.0),
