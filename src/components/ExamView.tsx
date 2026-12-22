@@ -20,7 +20,7 @@ const NEW: Attempt = { stage: 0, phase: 'ready', deadline: 0, answers: {}, playe
 const LISTEN = { key: 'listen' as ScoreKey, label: 'Nghe hiểu', max: 60, min: 19 };
 const BASIC = [{ key: 'lang' as ScoreKey, label: 'Kiến thức ngôn ngữ và Đọc hiểu', max: 120, min: 38 }, LISTEN];
 const SPLIT = [{ key: 'lang' as ScoreKey, label: 'Kiến thức ngôn ngữ', max: 60, min: 19 }, { key: 'read' as ScoreKey, label: 'Đọc hiểu', max: 60, min: 19 }, LISTEN];
-const EXAM: Record<string, { pass: number; scores: typeof BASIC }> = { n5: { pass: 80, scores: BASIC }, n4: { pass: 90, scores: BASIC }, n3: { pass: 95, scores: SPLIT } };
+const EXAM: Record<string, { pass: number; scores: typeof BASIC }> = { n5: { pass: 80, scores: BASIC }, n4: { pass: 90, scores: BASIC }, n3: { pass: 95, scores: SPLIT }, n2: { pass: 90, scores: SPLIT } };
 
 type Section = { title: string; minutes: number; score: ScoreKey; items: { b: Block; i: number }[] };
 

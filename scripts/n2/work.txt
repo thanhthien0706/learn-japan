@@ -1,0 +1,141 @@
+@ cong-viec-n2__meishi|Tiếp khách: đón khách và trao danh thiếp|Đón khách đến công ty, dẫn vào phòng tiếp khách, trao danh thiếp.
+P: いらっしゃいませ。お待[ま]ちして おりました。|Kính chào quý khách, chúng tôi đang chờ.
+P: ご案内[あんない]いたします。こちらへ どうぞ。|Xin mời đi lối này.
+P: 頂戴[ちょうだい]いたします。|Tôi xin nhận (danh thiếp).
+P: まもなく 担当[たんとう]の 者[もの]が 参[まい]ります。|Người phụ trách sẽ đến ngay.
+N: Đưa và nhận danh thiếp bằng hai tay, đứng dậy; không gọi người công ty mình kèm さん trước mặt khách.
+L: 受付での対応|
+M: 東京[とうきょう]商事[しょうじ]の 高橋[たかはし]と 申[もう]します。営業部[えいぎょうぶ]の 田村[たむら]様[さま]と 三時[さんじ]に お約束[やくそく]しています。|Tôi là Takahashi của Tokyo Shoji, hẹn anh Tamura lúc 3 giờ.
+F: 高橋[たかはし]様[さま]、お待[ま]ちして おりました。応接室[おうせつしつ]へ ご案内[あんない]いたします。|Chúng tôi đang chờ anh. Xin dẫn anh vào phòng tiếp khách.
+M: ありがとうございます。|Cảm ơn chị.
+F: 田村[たむら]は まもなく 参[まい]ります。こちらに おかけに なって お待[ま]ちください。|Tamura sẽ đến ngay. Mời anh ngồi đợi.
+Q: 女[おんな]の 人[ひと]が 「田村[たむら]は」と さんを つけないのは なぜですか。
++ 客[きゃく]に 自分[じぶん]の 会社[かいしゃ]の 人[ひと]の ことを 話[はな]して いるから
+- 田村[たむら]さんが 後輩[こうはい]だから
+- 田村[たむら]さんが いないから
+- 急[いそ]いで いるから
+E: Nói với khách về người công ty mình thì không thêm kính xưng.
+R: Bạn là lễ tân. Chào khách, xác nhận tên và lịch hẹn, dẫn vào phòng và mời ngồi chờ.|東京[とうきょう]商事[しょうじ]の 高橋[たかはし]と 申[もう]します。三時[さんじ]に お約束[やくそく]して おります。|Tôi là Takahashi, có hẹn lúc 3 giờ.|高橋[たかはし]様[さま]、お待[ま]ちして おりました。ご案内[あんない]いたします。こちらに おかけに なって お待[ま]ちください。|Chúng tôi đang chờ anh. Xin mời ngồi đợi.
+@ cong-viec-n2__denwa|Điện thoại với đối tác|Nhận cuộc gọi khi người cần gặp vắng mặt: ghi lời nhắn và nhắc lại.
+P: いつも お世話[せわ]に なって おります。|Cảm ơn quý công ty luôn ủng hộ.
+P: あいにく 佐藤[さとう]は 外出[がいしゅつ]して おります。|Rất tiếc Sato đang ra ngoài.
+P: よろしければ ご伝言[でんごん]を 承[うけたまわ]ります。|Nếu được, tôi xin ghi lời nhắn.
+P: 復唱[ふくしょう]いたします。|Tôi xin đọc lại.
+L: 伝言を受ける|
+M: いつも お世話[せわ]に なって おります。大和[やまと]工業[こうぎょう]の 中村[なかむら]ですが、佐藤[さとう]様[さま]は いらっしゃいますか。|Tôi là Nakamura của Yamato Kogyo, có anh Sato không ạ?
+F: あいにく 佐藤[さとう]は 外出[がいしゅつ]して おりまして、四時[よじ]に 戻[もど]る 予定[よてい]です。|Rất tiếc Sato ra ngoài, dự kiến 4 giờ về.
+M: では、納品[のうひん]の 日[ひ]を 金曜日[きんようび]に 変[か]えて いただきたいと お伝[つた]え ください。|Nhờ nhắn giúp xin đổi ngày giao hàng sang thứ Sáu.
+F: かしこまりました。納品[のうひん]日[び]を 金曜日[きんようび]に 変更[へんこう]ですね。佐藤[さとう]に 申[もう]し伝[つた]えます。|Vâng, đổi giao hàng sang thứ Sáu. Tôi sẽ chuyển lời.
+Q: 中村[なかむら]さんの 用件[ようけん]は 何[なん]ですか。
++ 納品[のうひん]の 日[ひ]を 変[か]えたい
+- 注文[ちゅうもん]を 取[と]り消[け]したい
+- 四時[よじ]に 会[あ]いたい
+- 値段[ねだん]を 下[さ]げてほしい
+E: 納品[のうひん]の 日[ひ]を 金曜日[きんようび]に.
+R: Người bạn được hỏi đang họp. Xin lỗi, báo giờ xong họp, ghi và đọc lại lời nhắn.|大和[やまと]工業[こうぎょう]の 中村[なかむら]ですが、佐藤[さとう]様[さま]は いらっしゃいますか。|Có anh Sato không ạ?|あいにく 佐藤[さとう]は 会議中[かいぎちゅう]でございます。三時[さんじ]に 終[お]わる 予定[よてい]です。よろしければ ご伝言[でんごん]を 承[うけたまわ]ります。|Anh Sato đang họp, dự kiến 3 giờ xong. Tôi xin ghi lời nhắn.
+@ cong-viec-n2__homon|Đến thăm công ty đối tác|Chào khi đến thăm, mở đầu câu chuyện và xin phép ra về.
+P: 本日[ほんじつ]は お忙[いそが]しい ところ、お時間[じかん]を いただき ありがとうございます。|Cảm ơn quý vị đã dành thời gian.
+P: さっそくですが、本題[ほんだい]に 入[はい]らせて いただきます。|Xin phép vào việc chính ngay.
+P: そろそろ 失礼[しつれい]いたします。|Đến lúc tôi xin phép về.
+P: 今後[こんご]とも よろしく お願[ねが]いいたします。|Mong tiếp tục được hợp tác.
+L: 訪問の始まりと終わり|
+F: 本日[ほんじつ]は お時間[じかん]を いただき ありがとうございます。こちら、当社[とうしゃ]の 新[あたら]しい 製品[せいひん]の 資料[しりょう]です。|Cảm ơn anh đã dành thời gian. Đây là tài liệu sản phẩm mới.
+M: わざわざ ありがとうございます。さっそく 拝見[はいけん]します。|Cảm ơn chị. Tôi xem ngay.
+F: ご不明[ふめい]な 点[てん]が ございましたら、いつでも お申[もう]し付[つ]けください。では、そろそろ 失礼[しつれい]いたします。|Có gì chưa rõ xin cứ bảo. Tôi xin phép.
+M: ええ、社内[しゃない]で 検討[けんとう]して、来週[らいしゅう] ご連絡[れんらく]します。|Vâng, chúng tôi bàn nội bộ rồi tuần sau liên lạc.
+Q: 男[おとこ]の 人[ひと]は このあと どうしますか。
++ 社内[しゃない]で 検討[けんとう]して 来週[らいしゅう] 連絡[れんらく]する
+- すぐに 注文[ちゅうもん]する
+- 資料[しりょう]を 返[かえ]す
+- 女[おんな]の 人[ひと]の 会社[かいしゃ]へ 行[い]く
+E: 社内[しゃない]で 検討[けんとう]して、来週[らいしゅう].
+R: Bạn đến chào đối tác: cảm ơn, giới thiệu tài liệu, hẹn liên lạc lại và xin phép về.|わざわざ お越[こ]しいただき ありがとうございます。|Cảm ơn chị đã cất công đến.|こちらこそ、お時間[じかん]を いただき ありがとうございます。さっそくですが、新[あたら]しい 製品[せいひん]の 資料[しりょう]を ご覧[らん]ください。|Chính tôi phải cảm ơn. Xin mời xem tài liệu sản phẩm mới.
+@ cong-viec-n2__koushou|Thương lượng giá|Đề nghị giảm giá, đưa điều kiện đổi lại, không trả lời vội.
+P: もう 少[すこ]し ご検討[けんとう]いただけないでしょうか。|Quý công ty có thể cân nhắc thêm không?
+P: 数量[すうりょう]を 増[ふ]やして いただけるのであれば、お値引[ねび]きが 可能[かのう]です。|Nếu tăng số lượng thì chúng tôi giảm được.
+P: 一度[いちど] 持[も]ち帰[かえ]らせて いただけますか。|Cho tôi mang về bàn lại được không?
+P: ぎりぎりの 価格[かかく]で ございます。|Đây đã là giá sát nhất.
+L: 値段の交渉|
+F: この 見積[みつ]もりですが、予算[よさん]を 少[すこ]し 超[こ]えて おりまして。五[ご]パーセントほど 下[さ]げて いただけないでしょうか。|Báo giá hơi vượt ngân sách. Giảm khoảng 5% được không?
+M: 正直[しょうじき]なところ、厳[きび]しいですね。ただ、ご注文[ちゅうもん]を 三百個[さんびゃっこ]に して いただければ、何[なん]とか いたします。|Thật tình là khó. Nhưng nếu đặt 300 cái thì chúng tôi thu xếp được.
+F: 三百個[さんびゃっこ]ですか。社内[しゃない]で 相談[そうだん]して、木曜日[もくようび]までに お返事[へんじ]いたします。|300 ạ. Tôi bàn nội bộ rồi trả lời trước thứ Năm.
+Q: 値引[ねび]きの 条件[じょうけん]は 何[なん]ですか。
++ 注文[ちゅうもん]の 数[かず]を 三百個[さんびゃっこ]に すること
+- 木曜日[もくようび]までに 支払[しはら]うこと
+- 見積[みつ]もりを 五[ご]パーセント 上[あ]げること
+- 納期[のうき]を 延[の]ばすこと
+E: 三百個[さんびゃっこ]に して いただければ.
+R: Khách xin giảm 10%. Từ chối mềm, đưa một điều kiện đổi lại và hẹn ngày trả lời.|十[じゅっ]パーセント 下[さ]げて いただけませんか。|Giảm 10% được không?|正直[しょうじき]なところ、厳[きび]しい 状況[じょうきょう]です。数量[すうりょう]を 増[ふ]やして いただけるのであれば、検討[けんとう]いたします。金曜日[きんようび]までに お返事[へんじ]いたします。|Thật tình là khó. Nếu tăng số lượng chúng tôi sẽ cân nhắc, trả lời trước thứ Sáu.
+@ cong-viec-n2__nouki|Xin lùi hạn giao và xin lỗi|Báo sớm việc trễ, nêu nguyên nhân và phương án thay thế.
+P: 大変[たいへん] 申[もう]し上[あ]げにくいのですが。|Điều này thật khó nói…
+P: 納期[のうき]を 三日[みっか] 延[の]ばして いただけないでしょうか。|Xin lùi hạn giao 3 ngày được không?
+P: 半分[はんぶん]だけでも 先[さき]に お届[とど]けすることは 可能[かのう]です。|Chúng tôi có thể giao trước một nửa.
+P: 二度[にど]と このような ことが ないよう 注意[ちゅうい]いたします。|Chúng tôi sẽ chú ý không tái diễn.
+L: 納期の相談|
+M: 大変[たいへん] 申[もう]し上[あ]げにくいのですが、部品[ぶひん]の 到着[とうちゃく]が 遅[おく]れておりまして、納品[のうひん]が 三日[みっか]ほど 遅[おく]れそうです。|Do linh kiện về trễ, giao hàng có thể muộn chừng 3 ngày.
+F: それは 困[こま]りましたね。月曜日[げつようび]の 展示会[てんじかい]に 使[つか]う 予定[よてい]なんです。|Gay quá, chúng tôi định dùng ở triển lãm thứ Hai.
+M: でしたら、展示会[てんじかい]で 必要[ひつよう]な 二十台[にじゅうだい]だけ、金曜日[きんようび]に 直接[ちょくせつ] お持[も]ちします。|Vậy riêng 20 máy cần cho triển lãm, thứ Sáu chúng tôi mang tới tận nơi.
+F: それなら 何[なん]とか なります。|Thế thì được.
+Q: 男[おとこ]の 人[ひと]が 出[だ]した 案[あん]は どれですか。
++ 必要[ひつよう]な 分[ぶん]だけ 先[さき]に 届[とど]ける
+- 全部[ぜんぶ]を 月曜日[げつようび]に 届[とど]ける
+- 代金[だいきん]を 安[やす]くする
+- 展示会[てんじかい]を 延期[えんき]してもらう
+E: 二十台[にじゅうだい]だけ 金曜日[きんようび]に.
+R: Báo đối tác hàng trễ 2 ngày: mở lời, nêu nguyên nhân, đưa phương án, xin lỗi.|商品[しょうひん]は 予定[よてい]通[どお]り 届[とど]きますか。|Hàng có đến đúng hẹn không?|大変[たいへん] 申[もう]し上[あ]げにくいのですが、工場[こうじょう]の 機械[きかい]の 故障[こしょう]で、二日[ふつか] 遅[おく]れる 見込[みこ]みです。半分[はんぶん]は 予定[よてい]通[どお]り お届[とど]けします。ご迷惑[めいわく]を おかけして 申[もう]し訳[わけ]ございません。|Do máy ở xưởng hỏng, dự kiến trễ 2 ngày. Một nửa vẫn giao đúng hẹn. Thành thật xin lỗi.
+@ cong-viec-n2__claim|Xử lý khiếu nại|Nghe hết, xin lỗi vì gây bất tiện, xác nhận sự việc và hẹn xử lý.
+P: ご不便[ふべん]を おかけして、誠[まこと]に 申[もう]し訳[わけ]ございません。|Thành thật xin lỗi vì sự bất tiện.
+P: 恐[おそ]れ入[い]りますが、状況[じょうきょう]を 詳[くわ]しく お聞[き]かせ いただけますか。|Xin cho biết rõ tình hình.
+P: すぐに 確認[かくにん]いたしまして、折[お]り返[かえ]し ご連絡[れんらく]いたします。|Tôi kiểm tra ngay rồi gọi lại.
+L: 不良品の連絡|
+F: 昨日[きのう] 届[とど]いた 商品[しょうひん]なんですが、三個[さんこ] 壊[こわ]れていました。|Hàng nhận hôm qua có 3 cái bị vỡ.
+M: ご迷惑[めいわく]を おかけして 申[もう]し訳[わけ]ございません。箱[はこ]の 状態[じょうたい]は いかがでしたか。|Thành thật xin lỗi. Thùng hàng thế nào ạ?
+F: 角[かど]が つぶれて いました。|Góc thùng bị bẹp.
+M: 承知[しょうち]しました。代[か]わりの 品[しな]を 本日[ほんじつ] 発送[はっそう]いたします。壊[こわ]れた 品[しな]は 着払[ちゃくばら]いで お送[おく]りください。|Chúng tôi gửi hàng thay thế hôm nay. Hàng vỡ xin gửi lại, cước chúng tôi trả.
+Q: 壊[こわ]れた 品[しな]を 返[かえ]す 送料[そうりょう]は 誰[だれ]が 払[はら]いますか。
++ 男[おとこ]の 人[ひと]の 会社[かいしゃ]
+- 女[おんな]の 人[ひと]
+- 半分[はんぶん]ずつ
+- 運送[うんそう]会社[がいしゃ]
+E: 着払[ちゃくばら]い = người nhận trả cước.
+R: Khách báo giao nhầm màu. Xin lỗi, hỏi số đơn, đề xuất đổi hàng và hẹn thời gian.|注文[ちゅうもん]したのと 違[ちが]う 色[いろ]が 届[とど]いたんですが。|Hàng đến khác màu tôi đặt.|ご迷惑[めいわく]を おかけして 申[もう]し訳[わけ]ございません。ご注文[ちゅうもん]番号[ばんごう]を お教[おし]えいただけますか。正[ただ]しい 品[しな]を 明日[あした]までに お届[とど]けいたします。|Xin lỗi quý khách. Cho tôi mã đơn. Chúng tôi giao đúng hàng trước ngày mai.
+@ cong-viec-n2__houkoku|Viết và trình bày báo cáo|Cấu trúc báo cáo: mục đích, kết quả, vấn đề, đề xuất. Trình bày bằng lời theo đúng thứ tự.
+P: 結論[けつろん]から 申[もう]し上[あ]げます。|Xin nói kết luận trước.
+P: 調査[ちょうさ]の 結果[けっか]、次[つぎ]の 二点[にてん]が わかりました。|Kết quả điều tra cho thấy hai điểm.
+P: 今後[こんご]の 対応[たいおう]として、〜を 提案[ていあん]します。|Về hướng xử lý, tôi đề xuất…
+P: 書面[しょめん]：〜について 下記[かき]の とおり ご報告[ほうこく]いたします。|Văn bản: Xin báo cáo về … như dưới đây.
+L: 上司への報告|
+M: 課長[かちょう]、先週[せんしゅう]の アンケートの 件[けん]で ご報告[ほうこく]が あります。|Trưởng phòng, tôi xin báo cáo về khảo sát tuần trước.
+F: はい、どうぞ。|Vâng, anh nói đi.
+M: 結論[けつろん]から 申[もう]し上[あ]げますと、価格[かかく]より 使[つか]いやすさを 重視[じゅうし]する 客[きゃく]が 七割[ななわり]でした。そこで、次[つぎ]の 製品[せいひん]では 操作[そうさ]ボタンを 減[へ]らすことを 提案[ていあん]します。|Kết luận: 70% khách coi trọng dễ dùng hơn giá. Tôi đề xuất bớt nút bấm ở sản phẩm sau.
+Q: 男[おとこ]の 人[ひと]の 提案[ていあん]は 何[なん]ですか。
++ 次[つぎ]の 製品[せいひん]の ボタンを 減[へ]らす
+- 価格[かかく]を 下[さ]げる
+- アンケートを もう 一度[いちど] する
+- 客[きゃく]を 七割[ななわり] 増[ふ]やす
+E: 操作[そうさ]ボタンを 減[へ]らす.
+R: Báo cáo miệng một việc bạn vừa làm: kết luận, lý do, đề xuất. Sau đó viết 5 dòng theo mẫu 下記のとおり.|先日[せんじつ]の お客様[きゃくさま]への 訪問[ほうもん]、どうだった？|Chuyến thăm khách hôm trước thế nào?|結論[けつろん]から 申[もう]し上[あ]げますと、前向[まえむ]きに ご検討[けんとう]いただけるそうです。価格[かかく]より 納期[のうき]を 重視[じゅうし]されているので、早[はや]い 納品[のうひん]を 提案[ていあん]したいと 思[おも]います。|Kết luận: họ sẽ cân nhắc tích cực. Họ coi trọng hạn giao hơn giá nên tôi muốn đề xuất giao sớm.
+@ cong-viec-n2__kitei|Đọc quy định công ty|Đọc nội quy về nghỉ phép và thanh toán chi phí: chú ý thời hạn, điều kiện, ngoại lệ.
+P: 有給[ゆうきゅう]休暇[きゅうか]は、原則[げんそく]として 一週間前[いっしゅうかんまえ]までに 申請[しんせい]すること。|Nghỉ phép năm, về nguyên tắc xin trước 1 tuần.
+P: ただし、やむを得[え]ない 場合[ばあい]は この 限[かぎ]りではない。|Trường hợp bất khả kháng thì không áp dụng.
+P: 経費[けいひ]は 領収書[りょうしゅうしょ]を 添付[てんぷ]の 上[うえ]、翌月[よくげつ] 五日[いつか]までに 精算[せいさん]すること。|Chi phí kèm hóa đơn, quyết toán trước ngày 5 tháng sau.
+L: 総務への質問|
+M: すみません、急[きゅう]に 熱[ねつ]が 出[で]て 休[やす]んだ 日[ひ]も、有給[ゆうきゅう]に できますか。|Hôm nghỉ đột xuất vì sốt có tính vào phép năm được không?
+F: ええ、やむを得[え]ない 場合[ばあい]は 後[あと]からでも 申請[しんせい]できます。出社[しゅっしゃ]した 日[ひ]に 申請書[しんせいしょ]を 出[だ]して ください。|Được, bất khả kháng thì xin sau cũng được. Ngày đi làm lại nộp đơn nhé.
+Q: 男[おとこ]の 人[ひと]は いつ 申請書[しんせいしょ]を 出[だ]しますか。
++ 会社[かいしゃ]に 出[で]た 日[ひ]
+- 休[やす]む 一週間前[いっしゅうかんまえ]
+- 翌月[よくげつ]の 五日[いつか]
+- 出[だ]さなくて いい
+E: 出社[しゅっしゃ]した 日[ひ]に.
+R: Giải thích lại bằng tiếng Nhật quy định xin nghỉ cho một đồng nghiệp mới.|有給[ゆうきゅう]を 取[と]りたい 時[とき]は、どうすれば いいですか。|Muốn xin nghỉ phép thì làm sao?|原則[げんそく]として 一週間前[いっしゅうかんまえ]までに 申請[しんせい]して ください。ただし、急[きゅう]な 病気[びょうき]の 場合[ばあい]は 後[あと]からでも 大丈夫[だいじょうぶ]です。|Về nguyên tắc xin trước 1 tuần. Ốm đột xuất thì xin sau cũng được.
+@ cong-viec-n2__danh-gia|Đánh giá giao tiếp công việc N2|Tự ghi âm 4 tình huống, nghe lại và tự chấm theo tiêu chí bên dưới. Đạt khi mỗi tình huống được ít nhất 3/4 tiêu chí.
+N: Tiêu chí: (1) mở lời và kết thúc đúng phép; (2) dùng kính ngữ đúng phía mình và phía khách; (3) nói đủ ý: việc gì, lý do, đề xuất hoặc bước tiếp; (4) nói liền mạch, không dừng quá 5 giây.
+P: 例[れい]（来客[らいきゃく]）：お待[ま]ちして おりました。ただいま ご案内[あんない]いたします。|Câu mẫu đón khách.
+P: 例[れい]（交渉[こうしょう]）：ご事情[じじょう]は よく 分[わ]かりますが、この 価格[かかく]が 限度[げんど]で ございます。|Câu mẫu giữ giá.
+P: 例[れい]（謝罪[しゃざい]）：私[わたし]どもの 確認[かくにん]不足[ぶそく]で、ご迷惑[めいわく]を おかけしました。|Câu mẫu xin lỗi.
+P: 例[れい]（報告[ほうこく]）：結論[けつろん]から 申[もう]し上[あ]げますと、予定[よてい]通[どお]り 進[すす]んで おります。|Câu mẫu báo cáo.
+R: Tình huống 1: khách đến sớm 15 phút trong khi người phụ trách còn họp. Tiếp khách.|（受付[うけつけ]で）早[はや]く 着[つ]いてしまいました。山田[やまだ]様[さま]を お願[ねが]いします。|Tình huống 1: khách đến sớm 15 phút trong khi người phụ trách còn họp.|お待[ま]ちして おりました。申[もう]し訳[わけ]ございません、山田[やまだ]は ただいま 会議中[かいぎちゅう]でございます。応接室[おうせつしつ]で お待[ま]ちいただけますか。|Xin lỗi, Yamada đang họp. Xin mời đợi ở phòng tiếp khách.
+R: Tình huống 2: đối tác đòi giảm 10%. Thương lượng và hẹn trả lời.|もう 一声[ひとこえ]、十[じゅっ]パーセント お願[ねが]いできませんか。|Tình huống 2: đối tác đòi giảm 10%.|ご事情[じじょう]は よく 分[わ]かりますが、この 価格[かかく]が 限度[げんど]でございます。一度[いちど] 持[も]ち帰[かえ]り、来週[らいしゅう] お返事[へんじ]いたします。|Chúng tôi hiểu, nhưng đây là giới hạn. Xin mang về và trả lời tuần sau.
+R: Tình huống 3: công ty bạn giao thiếu hàng. Gọi điện xin lỗi và đưa phương án.|注文[ちゅうもん]した 百個[ひゃっこ]の うち、八十個[はちじゅっこ]しか 届[とど]いていません。|Tình huống 3: công ty bạn giao thiếu hàng.|私[わたし]どもの 確認[かくにん]不足[ぶそく]で、ご迷惑[めいわく]を おかけしました。不足分[ふそくぶん]の 二十個[にじゅっこ]は 本日[ほんじつ] 発送[はっそう]いたします。|Do chúng tôi kiểm tra chưa kỹ. 20 cái thiếu sẽ gửi hôm nay.
+R: Tình huống 4: báo cáo sếp kết quả một chuyến thăm khách trong 1 phút.|例[れい]の お客様[きゃくさま]の 件[けん]、一分[いっぷん]で 教[おし]えて。|Tình huống 4: báo cáo sếp kết quả thăm khách trong 1 phút.|結論[けつろん]から 申[もう]し上[あ]げますと、契約[けいやく]は 来月[らいげつ]に なりそうです。先方[せんぽう]の 予算[よさん]の 決定[けってい]が 遅[おく]れている ためです。来週[らいしゅう] もう 一度[いちど] 伺[うかが]います。|Kết luận: hợp đồng có thể sang tháng sau do bên họ chậm duyệt ngân sách. Tuần sau tôi đến lại.

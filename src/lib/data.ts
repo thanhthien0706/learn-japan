@@ -5,7 +5,7 @@ import type { Day, Lesson, LessonMeta, Kanji } from './types';
 
 export const LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1'] as const;
 /** Cấp độ đã có tài liệu */
-export const READY = ['n5', 'n4', 'n3'];
+export const READY = ['n5', 'n4', 'n3', 'n2'];
 
 /** Phần còn thiếu của từng cấp, hiện trên trang lộ trình để người học tự bổ sung */
 export const GAPS: Record<string, string[]> = {
@@ -25,6 +25,15 @@ export const GAPS: Record<string, string[]> = {
     'Bài đọc, bài nghe và đề thi thử chưa được chỉnh theo danh sách từ mới.',
     'Đề thi: 3 đề đầy đủ và các bài công việc do trợ lý soạn, chưa có người bản ngữ hay giáo viên soát. Đoạn đọc ngắn hơn đề thật.',
     'Nên làm thêm đề chính thức mẫu trên jlpt.jp trước khi đăng ký thi.',
+  ],
+  n2: [
+    'Từ vựng, Kanji và ngữ pháp N2 theo đúng danh sách OpenJLPT (1.778 từ, 398 chữ, 123 mẫu); đây là ước lượng của cộng đồng, không phải danh sách chính thức của JLPT.',
+    'Bốn cấp cộng lại khoảng 4.740 từ và 1.040 chữ, trong khi ước tính không chính thức cho N2 là khoảng 6.000 từ và 1.000 chữ, nên cần đọc thêm ngoài khoá.',
+    'Nghĩa và ví dụ tiếng Việt, âm Hán Việt do trợ lý soạn, chưa có giáo viên soát. Câu ví dụ có thể dùng từ hoặc mẫu câu chưa học tới.',
+    'Mới có 1 đề thi thử đầy đủ (các khoá trước có 3 đề). Bài đọc chỉ 10 đoạn ngắn, bài nghe 6 bài luyện, công việc 8 bài, đều do trợ lý soạn, ngắn và dễ hơn đề thật.',
+    'Âm thanh là giọng máy (macOS), giọng và nhịp chưa tự nhiên như người thật; chưa có file nghe của đề chính thức.',
+    'Đề thật gộp chữ - từ vựng - ngữ pháp - đọc hiểu trong 105 phút; ở đây chia 35 + 70 phút để chấm điểm từng phần.',
+    'Cần làm thêm đề chính thức mẫu trên jlpt.jp và đề N2 của sách luyện thi, vì kỳ thi N2 dài và dùng nhiều văn bản dài hơn trong khoá.',
   ],
 };
 

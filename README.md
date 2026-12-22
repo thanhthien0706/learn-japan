@@ -35,6 +35,14 @@ N3 không theo số bài Minna nên có script riêng. Phần tiếng Việt n�
 là bản trước khi thiết kế lại (đừng xoá). Sửa rồi chạy `python3 scripts/build_n3.py`; đổi âm Hán Việt của một từ ở bảng `HANVIET` trong script.
 N3 chưa có script dò thứ tự ngữ pháp của câu ví dụ.
 
+## Khoá N2
+
+N2 dựng từ đầu bằng `python3 scripts/build_n2.py` (cần macOS `say` và `ffmpeg`). Trong `scripts/n2/`: `words.tsv`, `grammar.tsv`
+(`id|chặng 1–15|nghĩa|cấu trúc|ví dụ|dịch`), `kanji.tsv`, `hanviet.txt` giống N3; bài đọc, nghe, công việc, đề thi và hướng dẫn
+viết trong `reading.txt`, `listening.txt`, `work.txt`, `mock.txt`, `guides.txt` (dòng `@` mở bài, `L:/N:/F:/M:` lời thoại,
+`Q:` với `+`/`-` đáp án và `E:` giải thích, `T:` đoạn văn, `V:` bản dịch, `P:` mẫu câu, `R:` luyện nói). Audio là giọng máy,
+lưu ở `public/n2/audio/` theo mã băm nội dung nên build lại không tạo lại file không đổi. Chữ Hán mới thì thêm nét vào `public/strokes.json`.
+
 ## Tra cứu N5–N1
 
 `src/data/openjlpt/` là bản sao dữ liệu của [OpenJLPT](https://github.com/evanclan/OpenJLPT) (commit `0d1d341`, CC BY-SA 4.0),

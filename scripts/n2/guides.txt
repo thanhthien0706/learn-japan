@@ -1,0 +1,14 @@
+@ jlpt-n2__cach-lam-phan-chu-tu-vung|Cách làm phần chữ và từ vựng N2|Mẹo cho 6 dạng 問題1–6.
+O: Cấu trúc
+N: 漢字読み, 表記, 語形成, 文脈規定, 言い換え, 用法: khoảng 32 câu. Nên làm trong 20–25 phút để dành giờ cho đọc.
+O: Cách làm
+N: Đọc âm: chú ý trường âm, âm ngắt, âm đục. Viết chữ: so bộ thủ từng lựa chọn. Cách dùng từ: đặt từ vào cả bốn câu, loại câu sai về đối tượng đi kèm.
+@ jlpt-n2__cach-lam-phan-ngu-phap|Cách làm phần ngữ pháp N2|問題7–9: chọn mẫu, sắp xếp câu, ngữ pháp trong đoạn văn.
+O: Cách làm
+N: Nhìn dạng đứng trước chỗ trống (る, た, ます, N+の) để loại đáp án. Câu sắp xếp: ghép cặp chắc chắn trước, rồi mới xác định ô ★. Đoạn văn: chú ý từ nối và quan hệ đối lập, nguyên nhân.
+@ jlpt-n2__cach-lam-phan-doc-hieu|Cách làm phần đọc hiểu N2|Phân bổ thời gian và cách tìm ý.
+O: Cách làm
+N: Đọc câu hỏi trước. Ý chính thường nằm sau しかし, つまり, のではないか. Tìm thông tin (問題14): chỉ đọc phần khớp điều kiện, để ý ※ và ただし. Mỗi đoạn ngắn không quá 2 phút.
+@ jlpt-n2__cach-lam-phan-nghe|Cách làm phần nghe N2|Ghi chú và cách xử lý từng dạng.
+O: Cách làm
+N: 課題理解: để ý まず, その前に, あとで. ポイント理解: đọc câu hỏi và lựa chọn trong lúc chờ. 概要理解: không có câu hỏi trước, ghi chủ đề và kết luận. 即時応答: nghe ý định (nhờ, từ chối, trách, mời). Lỡ một câu thì bỏ, đừng nghĩ tiếp.
