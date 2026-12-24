@@ -19,8 +19,8 @@ export const GAPS: Record<string, string[]> = {
     'Bài đọc, bài nghe và đề thi thử chưa được chỉnh theo danh sách từ mới.',
   ],
   n3: [
-    'Từ vựng, Kanji và ngữ pháp N3 theo đúng danh sách OpenJLPT (1.659 từ, 387 chữ, 101 mẫu); đây là ước lượng của cộng đồng, không phải danh sách chính thức của JLPT.',
-    'Cả ba cấp cộng lại khoảng 2.960 từ và 640 chữ, trong khi ước tính không chính thức cho N3 là khoảng 3.700 từ và 650 chữ, nên cần đọc thêm ngoài khoá.',
+    'Từ vựng, Kanji và ngữ pháp N3 theo danh sách OpenJLPT (1.659 từ, 387 chữ, 101 mẫu); đây là ước lượng của cộng đồng, không phải danh sách chính thức của JLPT.',
+    'Đã thêm 740 từ ngoài danh sách OpenJLPT (gắn thẻ "Từ bổ sung") để cả ba cấp đạt khoảng 3.700 từ, ngang ước tính không chính thức cho N3. Số từ này do trợ lý chọn trong JMdict theo độ thông dụng, chỉ dùng chữ Hán đã học, chưa có giáo viên soát. Chữ Kanji còn 640 so với ước tính khoảng 650 (thiếu khoảng 10 chữ), nên đọc thêm khi gặp chữ lạ.',
     'Nghĩa và ví dụ tiếng Việt, âm Hán Việt do trợ lý soạn, chưa có giáo viên soát. Câu ví dụ có thể dùng từ hoặc mẫu câu chưa học tới.',
     'Bài đọc, bài nghe và đề thi thử chưa được chỉnh theo danh sách từ mới.',
     'Đề thi: 3 đề đầy đủ và các bài công việc do trợ lý soạn, chưa có người bản ngữ hay giáo viên soát. Đoạn đọc ngắn hơn đề thật.',
@@ -28,7 +28,7 @@ export const GAPS: Record<string, string[]> = {
   ],
   n2: [
     'Từ vựng, Kanji và ngữ pháp N2 theo đúng danh sách OpenJLPT (1.778 từ, 398 chữ, 123 mẫu); đây là ước lượng của cộng đồng, không phải danh sách chính thức của JLPT.',
-    'Bốn cấp cộng lại khoảng 4.740 từ và 1.040 chữ, trong khi ước tính không chính thức cho N2 là khoảng 6.000 từ và 1.000 chữ, nên cần đọc thêm ngoài khoá.',
+    'Bốn cấp cộng lại khoảng 5.480 từ và 1.040 chữ, trong khi ước tính không chính thức cho N2 là khoảng 6.000 từ và 1.000 chữ, nên còn thiếu khoảng 520 từ cần đọc thêm ngoài khoá.',
     'Nghĩa và ví dụ tiếng Việt, âm Hán Việt do trợ lý soạn, chưa có giáo viên soát. Câu ví dụ có thể dùng từ hoặc mẫu câu chưa học tới.',
     'Mới có 1 đề thi thử đầy đủ (các khoá trước có 3 đề). Bài đọc chỉ 10 đoạn ngắn, bài nghe 6 bài luyện, công việc 8 bài, đều do trợ lý soạn, ngắn và dễ hơn đề thật.',
     'Âm thanh là giọng máy (macOS), giọng và nhịp chưa tự nhiên như người thật; chưa có file nghe của đề chính thức.',

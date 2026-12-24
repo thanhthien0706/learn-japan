@@ -18,6 +18,7 @@ SRC, OUT = bc.SRC, bc.OUT
 JLPT = ROOT + '/src/data/openjlpt/json/'
 
 PER_LESSON = 25
+EXTRA_TAG = 'Từ bổ sung (ngoài danh sách OpenJLPT)'
 # thứ tự xoay vòng chủ đề: đời sống và công việc trước, xã hội - chính trị sau
 THEMES = {
     'I': 'thời gian, tần suất', 'C': 'con người, quan hệ', 'A': 'công việc, công ty', 'F': 'nhà cửa, sinh hoạt',
@@ -82,6 +83,13 @@ def vocabulary(table):
         theme, meaning, example, vi = mine[word]
         themes[theme].append({'jp': word_ruby(word, reading), 'word': word, 'reading': reading,
                               'hanviet': hanviet_of(word, table, missing), 'tags': [], 'meaning': meaning,
+                              'example': ruby(example), 'exampleVi': vi, 'note': ''})
+    # từ bổ sung ngoài danh sách OpenJLPT (scripts/n3/extra_words.tsv, chọn bằng scripts/select_n3_extra.py)
+    listed = {v['word'] for v in source}
+    for word, reading, theme, meaning, example, vi in bc.rows('extra_words.tsv'):
+        assert word not in listed, ('từ bổ sung trùng danh sách OpenJLPT', word)
+        themes[theme].append({'jp': word_ruby(word, reading), 'word': word, 'reading': reading,
+                              'hanviet': hanviet_of(word, table, missing), 'tags': [EXTRA_TAG], 'meaning': meaning,
                               'example': ruby(example), 'exampleVi': vi, 'note': ''})
     assert not missing, ('thiếu Hán Việt', ''.join(sorted(missing)))
     return themes

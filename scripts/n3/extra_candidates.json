@@ -1,0 +1,10227 @@
+[
+{
+"theme": "A",
+"word": "本社",
+"reading": "ほんしゃ",
+"gloss": [
+"head office",
+"main office",
+"headquarters",
+"parent company",
+"main shrine"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "支社",
+"reading": "ししゃ",
+"gloss": [
+"branch office"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "支店長",
+"reading": "してんちょう",
+"gloss": [
+"branch manager",
+"manager of a branch office"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "子会社",
+"reading": "こがいしゃ",
+"gloss": [
+"subsidiary (company)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "親会社",
+"reading": "おやがいしゃ",
+"gloss": [
+"parent company"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "他社",
+"reading": "たしゃ",
+"gloss": [
+"another company",
+"other company"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "自社",
+"reading": "じしゃ",
+"gloss": [
+"one's company",
+"company one works for",
+"in-house",
+"belonging to the company"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or verb acting prenominally"
+]
+},
+{
+"theme": "A",
+"word": "当社",
+"reading": "とうしゃ",
+"gloss": [
+"this company",
+"this firm",
+"this shrine"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "業界",
+"reading": "ぎょうかい",
+"gloss": [
+"business world",
+"business circles",
+"(the) industry"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "業種",
+"reading": "ぎょうしゅ",
+"gloss": [
+"type of industry"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "職種",
+"reading": "しょくしゅ",
+"gloss": [
+"type of occupation",
+"occupational category"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "職場",
+"reading": "しょくば",
+"gloss": [
+"one's post",
+"place of work",
+"workplace"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "社会人",
+"reading": "しゃかいじん",
+"gloss": [
+"working adult",
+"full-fledged member of society"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "求人",
+"reading": "きゅうじん",
+"gloss": [
+"recruiting",
+"job offer",
+"job vacancy"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "転職",
+"reading": "てんしょく",
+"gloss": [
+"change of job",
+"change of occupation",
+"career change"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "残業",
+"reading": "ざんぎょう",
+"gloss": [
+"overtime (work)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "経理",
+"reading": "けいり",
+"gloss": [
+"accounting",
+"administration (of money)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "人事",
+"reading": "じんじ",
+"gloss": [
+"human affairs",
+"mundane matters",
+"things human",
+"personnel affairs",
+"human resources"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "役員",
+"reading": "やくいん",
+"gloss": [
+"director",
+"executive",
+"officer",
+"official",
+"person in charge"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "局長",
+"reading": "きょくちょう",
+"gloss": [
+"bureau director",
+"office chief"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "所長",
+"reading": "しょちょう",
+"gloss": [
+"head (of an office, laboratory, etc.)",
+"chief"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "院長",
+"reading": "いんちょう",
+"gloss": [
+"director (of a hospital, institution, academy, etc.)",
+"superintendent",
+"rector"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "係長",
+"reading": "かかりちょう",
+"gloss": [
+"subsection head",
+"assistant manager",
+"chief clerk"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "次長",
+"reading": "じちょう",
+"gloss": [
+"vice-chief",
+"vice-director",
+"assistant director",
+"deputy manager"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "室長",
+"reading": "しつちょう",
+"gloss": [
+"section chief",
+"laboratory manager",
+"office head",
+"room monitor"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "店長",
+"reading": "てんちょう",
+"gloss": [
+"shop manager"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "支配人",
+"reading": "しはいにん",
+"gloss": [
+"manager",
+"executive"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "労働者",
+"reading": "ろうどうしゃ",
+"gloss": [
+"worker",
+"(manual) laborer",
+"labourer",
+"blue-collar worker"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "労働組合",
+"reading": "ろうどうくみあい",
+"gloss": [
+"labor union",
+"labour union",
+"trade union"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "報告書",
+"reading": "ほうこくしょ",
+"gloss": [
+"(written) report"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "日報",
+"reading": "にっぽう",
+"gloss": [
+"daily report"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "実務",
+"reading": "じつむ",
+"gloss": [
+"(practical) business",
+"business practice",
+"business affairs",
+"(actual) work"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "人員",
+"reading": "じんいん",
+"gloss": [
+"number of persons",
+"personnel"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "人数",
+"reading": "にんずう",
+"gloss": [
+"the number of people",
+"many people",
+"a large number of people"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "出向",
+"reading": "しゅっこう",
+"gloss": [
+"temporary transfer (of an employee)",
+"secondment",
+"relocation",
+"loan",
+"proceeding to"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "受注",
+"reading": "じゅちゅう",
+"gloss": [
+"accepting an order",
+"receiving an order",
+"orders received",
+"closed won"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "発注",
+"reading": "はっちゅう",
+"gloss": [
+"ordering (materials)",
+"placing an order",
+"order"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "手数料",
+"reading": "てすうりょう",
+"gloss": [
+"(handling) fee",
+"charge (e.g. for a cancellation)",
+"commission",
+"brokerage"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "口座",
+"reading": "こうざ",
+"gloss": [
+"account (e.g. bank)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "取得",
+"reading": "しゅとく",
+"gloss": [
+"obtaining (a qualification, right, object, etc.)",
+"acquisition (of land, property, etc.)",
+"gaining possession (of)",
+"getting",
+"purchase"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "見積書",
+"reading": "みつもりしょ",
+"gloss": [
+"written estimate",
+"quotation",
+"quote"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "返品",
+"reading": "へんぴん",
+"gloss": [
+"returned goods",
+"returning purchased goods"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "責任者",
+"reading": "せきにんしゃ",
+"gloss": [
+"person in charge (including a supervisory role for other staff)",
+"person responsible for ...",
+"responsible party",
+"supervisor",
+"manager"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "正社員",
+"reading": "せいしゃいん",
+"gloss": [
+"regular employee",
+"permanent employee",
+"full-time employee"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "新入社員",
+"reading": "しんにゅうしゃいん",
+"gloss": [
+"new employee",
+"freshman employee",
+"new hire"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "退社",
+"reading": "たいしゃ",
+"gloss": [
+"resignation",
+"leaving office",
+"leaving work (e.g. at the end of the day)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "欠勤",
+"reading": "けっきん",
+"gloss": [
+"absence (from work)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "早退",
+"reading": "そうたい",
+"gloss": [
+"leaving early"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "給料日",
+"reading": "きゅうりょうび",
+"gloss": [
+"payday",
+"pay day"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "宅配",
+"reading": "たくはい",
+"gloss": [
+"home delivery"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "事業所",
+"reading": "じぎょうしょ",
+"gloss": [
+"establishment",
+"place of business",
+"business site",
+"office",
+"(production) facility"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "支払い",
+"reading": "しはらい",
+"gloss": [
+"payment"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "段取り",
+"reading": "だんどり",
+"gloss": [
+"programme",
+"program",
+"plans",
+"arrangements"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "見直し",
+"reading": "みなおし",
+"gloss": [
+"review",
+"reconsideration",
+"revision"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "取り組み",
+"reading": "とりくみ",
+"gloss": [
+"effort",
+"initiative",
+"dealing with",
+"grappling with",
+"wrestling with"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "有限会社",
+"reading": "ゆうげんがいしゃ",
+"gloss": [
+"limited company (company structure for small businesses; abolished in 2006)",
+"YK"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "本店",
+"reading": "ほんてん",
+"gloss": [
+"head office",
+"main office",
+"main store",
+"flagship store",
+"this store"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "開業",
+"reading": "かいぎょう",
+"gloss": [
+"opening a business",
+"opening a practice"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "閉店",
+"reading": "へいてん",
+"gloss": [
+"closing up shop (for the day)",
+"stopping business",
+"going out of business"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "開店",
+"reading": "かいてん",
+"gloss": [
+"opening a new shop",
+"opening a shop (for the day)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "割高",
+"reading": "わりだか",
+"gloss": [
+"comparatively high",
+"fairly expensive"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "割安",
+"reading": "わりやす",
+"gloss": [
+"economical",
+"comparatively cheap"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "品目",
+"reading": "ひんもく",
+"gloss": [
+"item",
+"commodity",
+"list of articles"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "機種",
+"reading": "きしゅ",
+"gloss": [
+"model (of machine, device)",
+"model of aircraft",
+"type of aircraft"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "新作",
+"reading": "しんさく",
+"gloss": [
+"new work",
+"new production",
+"new composition",
+"new creation",
+"new title"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "新車",
+"reading": "しんしゃ",
+"gloss": [
+"new car"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "中古車",
+"reading": "ちゅうこしゃ",
+"gloss": [
+"used car",
+"secondhand car"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "家電",
+"reading": "かでん",
+"gloss": [
+"household (electrical) appliances",
+"home appliances",
+"consumer electronics"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "医薬品",
+"reading": "いやくひん",
+"gloss": [
+"medical and pharmaceutical products",
+"medicinal supplies",
+"drugs",
+"pharmaceuticals",
+"medicine"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "生産性",
+"reading": "せいさんせい",
+"gloss": [
+"productivity"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "物流",
+"reading": "ぶつりゅう",
+"gloss": [
+"physical distribution",
+"distribution of goods",
+"logistics"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "金利",
+"reading": "きんり",
+"gloss": [
+"interest rate",
+"interest"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "円高",
+"reading": "えんだか",
+"gloss": [
+"appreciation of the yen",
+"strong yen"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "円安",
+"reading": "えんやす",
+"gloss": [
+"depreciation of the yen",
+"weak yen"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "円相場",
+"reading": "えんそうば",
+"gloss": [
+"yen exchange rate"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "指数",
+"reading": "しすう",
+"gloss": [
+"index",
+"index number",
+"indicator",
+"exponent"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "数値",
+"reading": "すうち",
+"gloss": [
+"numerical value",
+"figure",
+"result",
+"reading (on a meter, etc.)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "配当",
+"reading": "はいとう",
+"gloss": [
+"allotment",
+"apportionment",
+"share",
+"dividend"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "出資",
+"reading": "しゅっし",
+"gloss": [
+"investment",
+"contribution",
+"financing"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "貸付",
+"reading": "かしつけ",
+"gloss": [
+"loan"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "借入金",
+"reading": "かりいれきん",
+"gloss": [
+"loan",
+"loan payable",
+"debt"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "利上げ",
+"reading": "りあげ",
+"gloss": [
+"increase in interest rates"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "利下げ",
+"reading": "りさげ",
+"gloss": [
+"decrease in interest rates"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "年金",
+"reading": "ねんきん",
+"gloss": [
+"annuity",
+"pension"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "B",
+"word": "増産",
+"reading": "ぞうさん",
+"gloss": [
+"increase in production",
+"production increase"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "増収",
+"reading": "ぞうしゅう",
+"gloss": [
+"increase in yield"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "急増",
+"reading": "きゅうぞう",
+"gloss": [
+"rapid increase",
+"sharp rise",
+"proliferation",
+"surge",
+"explosion"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "急落",
+"reading": "きゅうらく",
+"gloss": [
+"sudden fall",
+"sharp fall",
+"sudden drop",
+"sharp drop"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "下落",
+"reading": "げらく",
+"gloss": [
+"depreciation",
+"decline",
+"fall",
+"slump"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "値上がり",
+"reading": "ねあがり",
+"gloss": [
+"price increase",
+"rise in price"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "値上げ",
+"reading": "ねあげ",
+"gloss": [
+"price increase",
+"rise in price",
+"wage increase"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "値下げ",
+"reading": "ねさげ",
+"gloss": [
+"price reduction",
+"price cut",
+"reduction in price",
+"markdown"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "安売り",
+"reading": "やすうり",
+"gloss": [
+"bargain sale",
+"selling cheaply",
+"selling at a low price",
+"giving out (too) readily",
+"handing out freely"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "景品",
+"reading": "けいひん",
+"gloss": [
+"gift",
+"premium",
+"freebie",
+"giveaway",
+"something additional"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "売上高",
+"reading": "うりあげだか",
+"gloss": [
+"sales",
+"amount sold",
+"proceeds"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "人件費",
+"reading": "じんけんひ",
+"gloss": [
+"personnel expenses",
+"labor cost",
+"labour cost",
+"indirect labour costs",
+"indirect labor costs"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "交通費",
+"reading": "こうつうひ",
+"gloss": [
+"traveling expenses",
+"travelling expenses",
+"carfare"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "旅費",
+"reading": "りょひ",
+"gloss": [
+"travel expenses"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "会費",
+"reading": "かいひ",
+"gloss": [
+"membership fee"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "使用料",
+"reading": "しようりょう",
+"gloss": [
+"use fee",
+"rent"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "月収",
+"reading": "げっしゅう",
+"gloss": [
+"monthly income"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "年収",
+"reading": "ねんしゅう",
+"gloss": [
+"annual income"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "買収",
+"reading": "ばいしゅう",
+"gloss": [
+"acquisition (esp. corporate)",
+"buy-out",
+"takeover",
+"purchase",
+"bribery"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "参入",
+"reading": "さんにゅう",
+"gloss": [
+"entering (the marketplace)",
+"introducing (something) to the market",
+"access",
+"visiting a high-class or noble individual"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "出店",
+"reading": "しゅってん",
+"gloss": [
+"opening a new store",
+"opening a new branch",
+"setting up a stall (at a festival, trade fair, etc.)",
+"setting up a booth",
+"exhibiting"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "B",
+"word": "先行き",
+"reading": "さきゆき",
+"gloss": [
+"the future",
+"future prospects"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "前日",
+"reading": "ぜんじつ",
+"gloss": [
+"previous day",
+"day before",
+"eve",
+"prior day",
+"preceding day"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "同日",
+"reading": "どうじつ",
+"gloss": [
+"the same day"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "前年",
+"reading": "ぜんねん",
+"gloss": [
+"the preceding year",
+"the previous year",
+"last year"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "昨年",
+"reading": "さくねん",
+"gloss": [
+"last year"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "前年度",
+"reading": "ぜんねんど",
+"gloss": [
+"preceding fiscal year"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "今年度",
+"reading": "こんねんど",
+"gloss": [
+"this year",
+"this fiscal year",
+"this school year"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "昨年度",
+"reading": "さくねんど",
+"gloss": [
+"previous year (fiscal, academic, etc.)"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "年内",
+"reading": "ねんない",
+"gloss": [
+"remainder of the year",
+"rest of the year"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "年末",
+"reading": "ねんまつ",
+"gloss": [
+"end-of-year",
+"year-end"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "年始",
+"reading": "ねんし",
+"gloss": [
+"beginning of the year",
+"new year",
+"New Year's call",
+"New Year's greetings"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "年明け",
+"reading": "としあけ",
+"gloss": [
+"beginning of the year",
+"early in the New Year"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "週明け",
+"reading": "しゅうあけ",
+"gloss": [
+"beginning of next week (usu. Monday)",
+"early next week"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "週末",
+"reading": "しゅうまつ",
+"gloss": [
+"weekend"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "早朝",
+"reading": "そうちょう",
+"gloss": [
+"early morning"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "未明",
+"reading": "みめい",
+"gloss": [
+"early dawn",
+"grey of morning",
+"gray of morning"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "近年",
+"reading": "きんねん",
+"gloss": [
+"recent years"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "例年",
+"reading": "れいねん",
+"gloss": [
+"average (normal, ordinary) year",
+"every year",
+"annually"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "長年",
+"reading": "ながねん",
+"gloss": [
+"many years",
+"a long time"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "毎回",
+"reading": "まいかい",
+"gloss": [
+"every time",
+"each round"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "次回",
+"reading": "じかい",
+"gloss": [
+"next time (occasion)"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "今春",
+"reading": "こんしゅん",
+"gloss": [
+"this spring",
+"spring this year"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "来春",
+"reading": "らいしゅん",
+"gloss": [
+"next spring"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "昨春",
+"reading": "さくしゅん",
+"gloss": [
+"last spring",
+"the spring of last year"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "今夏",
+"reading": "こんか",
+"gloss": [
+"this summer",
+"next summer",
+"last summer"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "真夏",
+"reading": "まなつ",
+"gloss": [
+"middle of summer",
+"height of summer",
+"midsummer"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "初夏",
+"reading": "しょか",
+"gloss": [
+"early summer",
+"fourth month of the lunar calendar"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "新年",
+"reading": "しんねん",
+"gloss": [
+"New Year"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "正月",
+"reading": "しょうがつ",
+"gloss": [
+"New Year (esp. first three days)",
+"first month of the year",
+"January"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "元日",
+"reading": "がんじつ",
+"gloss": [
+"New Year's Day"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "日数",
+"reading": "にっすう",
+"gloss": [
+"number of days"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "年数",
+"reading": "ねんすう",
+"gloss": [
+"number of years"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "半年",
+"reading": "はんとし",
+"gloss": [
+"half a year",
+"six months"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "上半期",
+"reading": "かみはんき",
+"gloss": [
+"first half of the year",
+"first half of the fiscal year"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "下半期",
+"reading": "しもはんき",
+"gloss": [
+"second half of the year",
+"second half of the fiscal year"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "四半期",
+"reading": "しはんき",
+"gloss": [
+"quarter (of a year)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "一時期",
+"reading": "いちじき",
+"gloss": [
+"a period (of time)"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "前夜",
+"reading": "ぜんや",
+"gloss": [
+"last night",
+"the previous night",
+"night before (Christmas, etc.)",
+"eve (of festival, major event, etc.)"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "数日",
+"reading": "すうじつ",
+"gloss": [
+"few days"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "数百",
+"reading": "すうひゃく",
+"gloss": [
+"several hundred",
+"hundreds (of)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "数年",
+"reading": "すうねん",
+"gloss": [
+"several years",
+"a few years"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "数回",
+"reading": "すうかい",
+"gloss": [
+"several times",
+"a few times"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "何度",
+"reading": "なんど",
+"gloss": [
+"how many times",
+"how many degrees (temperature, angle, etc.)"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "何回",
+"reading": "なんかい",
+"gloss": [
+"how many times"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "二度",
+"reading": "にど",
+"gloss": [
+"two times",
+"twice",
+"two degrees"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "三度",
+"reading": "さんど",
+"gloss": [
+"three times",
+"thrice",
+"third (interval)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "一週間",
+"reading": "いっしゅうかん",
+"gloss": [
+"one week"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "一刻",
+"reading": "いっこく",
+"gloss": [
+"a moment",
+"a minute",
+"an instant",
+"stubborn",
+"obstinate"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "夕食",
+"reading": "ゆうしょく",
+"gloss": [
+"evening meal",
+"dinner"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "朝食",
+"reading": "ちょうしょく",
+"gloss": [
+"breakfast"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "夏場",
+"reading": "なつば",
+"gloss": [
+"summertime",
+"summer season"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "現時点",
+"reading": "げんじてん",
+"gloss": [
+"present point (i.e. in history)",
+"at the present time"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "昨今",
+"reading": "さっこん",
+"gloss": [
+"these days",
+"nowadays",
+"recently",
+"lately"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "晩年",
+"reading": "ばんねん",
+"gloss": [
+"one's later years",
+"final years (in life)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "老後",
+"reading": "ろうご",
+"gloss": [
+"old age"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "生後",
+"reading": "せいご",
+"gloss": [
+"post-natal",
+"since birth"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "年初",
+"reading": "ねんしょ",
+"gloss": [
+"beginning of the year"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "初頭",
+"reading": "しょとう",
+"gloss": [
+"beginning (of a century, etc.)"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "初日",
+"reading": "しょにち",
+"gloss": [
+"first day",
+"opening day"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "週休",
+"reading": "しゅうきゅう",
+"gloss": [
+"weekly holiday"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "休日",
+"reading": "きゅうじつ",
+"gloss": [
+"holiday",
+"day off"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "平年",
+"reading": "へいねん",
+"gloss": [
+"non-leap year",
+"average year (for rainfall, temperature, etc.)",
+"normal year"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "若者",
+"reading": "わかもの",
+"gloss": [
+"young person",
+"youngster",
+"young people",
+"(the) youth"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "主人",
+"reading": "しゅじん",
+"gloss": [
+"head (of a household)",
+"proprietor (of a store)",
+"proprietress",
+"landlord",
+"landlady"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "親族",
+"reading": "しんぞく",
+"gloss": [
+"relative",
+"relation",
+"kin"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "身内",
+"reading": "みうち",
+"gloss": [
+"relatives",
+"one's family",
+"friends",
+"members of the same organization",
+"followers"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "母国",
+"reading": "ぼこく",
+"gloss": [
+"one's home country",
+"one's homeland"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "祖国",
+"reading": "そこく",
+"gloss": [
+"homeland",
+"motherland",
+"fatherland",
+"native country"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "本国",
+"reading": "ほんごく",
+"gloss": [
+"home country",
+"one's own country",
+"country of origin",
+"suzerain country (from the perspective of the vassal state)",
+"colonizing country"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "教え子",
+"reading": "おしえご",
+"gloss": [
+"one's student (esp. a former one)",
+"one's pupil",
+"one's disciple"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "持ち主",
+"reading": "もちぬし",
+"gloss": [
+"owner",
+"proprietor",
+"possessor (e.g. of talent, beauty, etc.)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "住人",
+"reading": "じゅうにん",
+"gloss": [
+"dweller",
+"inhabitant",
+"resident",
+"user (of a website)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "居住者",
+"reading": "きょじゅうしゃ",
+"gloss": [
+"resident",
+"inhabitant"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "利用者",
+"reading": "りようしゃ",
+"gloss": [
+"user",
+"end-user",
+"consumer",
+"patron",
+"customer"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "参加者",
+"reading": "さんかしゃ",
+"gloss": [
+"participant",
+"entrant",
+"player",
+"competitor"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "出席者",
+"reading": "しゅっせきしゃ",
+"gloss": [
+"attendee",
+"participant",
+"person present"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "関係者",
+"reading": "かんけいしゃ",
+"gloss": [
+"person concerned",
+"people involved (in an event)",
+"those concerned",
+"staff"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "経験者",
+"reading": "けいけんしゃ",
+"gloss": [
+"experienced person",
+"person who has had a particular experience"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "研究者",
+"reading": "けんきゅうしゃ",
+"gloss": [
+"researcher"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "科学者",
+"reading": "かがくしゃ",
+"gloss": [
+"scientist"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "消費者",
+"reading": "しょうひしゃ",
+"gloss": [
+"consumer (of a product, service, etc.)",
+"customer",
+"(end) user",
+"buyer",
+"consumer (in a food chain)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "加害者",
+"reading": "かがいしゃ",
+"gloss": [
+"perpetrator",
+"wrong-doer",
+"aggressor",
+"assailant",
+"offender"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "初心者",
+"reading": "しょしんしゃ",
+"gloss": [
+"beginner"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "代表者",
+"reading": "だいひょうしゃ",
+"gloss": [
+"representative",
+"delegate"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "当事者",
+"reading": "とうじしゃ",
+"gloss": [
+"person concerned",
+"interested party",
+"related party"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "研究家",
+"reading": "けんきゅうか",
+"gloss": [
+"researcher",
+"student (of)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "演出家",
+"reading": "えんしゅつか",
+"gloss": [
+"director (of a film, play, etc.)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "政治家",
+"reading": "せいじか",
+"gloss": [
+"politician",
+"statesman"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "活動家",
+"reading": "かつどうか",
+"gloss": [
+"activist"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "小説家",
+"reading": "しょうせつか",
+"gloss": [
+"novelist",
+"fiction writer"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "歌人",
+"reading": "かじん",
+"gloss": [
+"poet (of tanka poems)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "人気者",
+"reading": "にんきもの",
+"gloss": [
+"popular person",
+"favorite",
+"favourite"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "知識人",
+"reading": "ちしきじん",
+"gloss": [
+"intellectual"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "文化人",
+"reading": "ぶんかじん",
+"gloss": [
+"person of culture",
+"cultured person"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "日本人",
+"reading": "にほんじん",
+"gloss": [
+"Japanese person"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "中国人",
+"reading": "ちゅうごくじん",
+"gloss": [
+"Chinese person"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "男女",
+"reading": "だんじょ",
+"gloss": [
+"men and women",
+"man and woman",
+"both sexes",
+"both genders"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "両者",
+"reading": "りょうしゃ",
+"gloss": [
+"pair",
+"the two",
+"both persons",
+"both things"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "別人",
+"reading": "べつじん",
+"gloss": [
+"different person",
+"another person",
+"someone else",
+"changed man"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "親子",
+"reading": "おやこ",
+"gloss": [
+"parent and child"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "次男",
+"reading": "じなん",
+"gloss": [
+"second son"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "三男",
+"reading": "さんなん",
+"gloss": [
+"three sons",
+"third son"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "来客",
+"reading": "らいきゃく",
+"gloss": [
+"visitor",
+"caller"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "店主",
+"reading": "てんしゅ",
+"gloss": [
+"shopkeeper",
+"storekeeper",
+"proprietor of a shop"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "市長",
+"reading": "しちょう",
+"gloss": [
+"mayor"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "会長",
+"reading": "かいちょう",
+"gloss": [
+"president (of a society)",
+"chairman"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "一員",
+"reading": "いちいん",
+"gloss": [
+"one person",
+"one member"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "世話人",
+"reading": "せわにん",
+"gloss": [
+"sponsor",
+"manager",
+"caretaker",
+"go-between",
+"mediator"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "代理店",
+"reading": "だいりてん",
+"gloss": [
+"agency",
+"agent"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "一人暮らし",
+"reading": "ひとりぐらし",
+"gloss": [
+"living by oneself",
+"living alone"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "D",
+"word": "愛着",
+"reading": "あいちゃく",
+"gloss": [
+"attachment (esp. to things)",
+"love",
+"affection",
+"fondness"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "愛好",
+"reading": "あいこう",
+"gloss": [
+"love",
+"adoration",
+"being fond of",
+"having a passion for"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "D",
+"word": "悲しみ",
+"reading": "かなしみ",
+"gloss": [
+"sadness",
+"sorrow",
+"grief",
+"affection",
+"love"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "苦しみ",
+"reading": "くるしみ",
+"gloss": [
+"pain",
+"anguish",
+"distress",
+"suffering",
+"hardship"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "迷い",
+"reading": "まよい",
+"gloss": [
+"hesitation",
+"bewilderment",
+"perplexity",
+"doubt",
+"indecision"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "疑い",
+"reading": "うたがい",
+"gloss": [
+"doubt",
+"question",
+"uncertainty",
+"skepticism",
+"scepticism"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "疑念",
+"reading": "ぎねん",
+"gloss": [
+"doubt",
+"suspicion",
+"misgivings",
+"scruples"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "願望",
+"reading": "がんぼう",
+"gloss": [
+"desire",
+"wish",
+"aspiration"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "D",
+"word": "欲求",
+"reading": "よっきゅう",
+"gloss": [
+"desire",
+"want",
+"will",
+"wish",
+"urge"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "D",
+"word": "信念",
+"reading": "しんねん",
+"gloss": [
+"belief",
+"faith",
+"conviction"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "理念",
+"reading": "りねん",
+"gloss": [
+"(Platonic) ideal (of how things ought to be, e.g. human rights)",
+"foundational principle",
+"idea",
+"conception (e.g. of the university)",
+"doctrine"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "意気込み",
+"reading": "いきごみ",
+"gloss": [
+"ardor",
+"enthusiasm"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "気力",
+"reading": "きりょく",
+"gloss": [
+"willpower",
+"energy",
+"vitality"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "気合",
+"reading": "きあい",
+"gloss": [
+"(fighting) spirit",
+"motivation",
+"effort",
+"shout (for getting in the right mood to deal with something, etc.)",
+"cheer"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "熱気",
+"reading": "ねっき",
+"gloss": [
+"heat",
+"hot air",
+"enthusiasm",
+"excitement",
+"fervour"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "違和感",
+"reading": "いわかん",
+"gloss": [
+"uncomfortable feeling",
+"feeling out of place",
+"sense of discomfort",
+"malaise",
+"physical unease"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "好感",
+"reading": "こうかん",
+"gloss": [
+"good feeling",
+"good will",
+"favourable impression",
+"favorable impression"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "思いやり",
+"reading": "おもいやり",
+"gloss": [
+"consideration",
+"thoughtfulness",
+"sympathy",
+"compassion",
+"feeling"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "気配り",
+"reading": "きくばり",
+"gloss": [
+"care",
+"attentiveness",
+"attention",
+"consideration (for others)",
+"solicitude"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "責任感",
+"reading": "せきにんかん",
+"gloss": [
+"sense of responsibility"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "不気味",
+"reading": "ぶきみ",
+"gloss": [
+"weird",
+"eerie",
+"ominous",
+"creepy",
+"uncanny"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "D",
+"word": "冷ややか",
+"reading": "ひややか",
+"gloss": [
+"cold",
+"chilly",
+"cool",
+"cold (attitude, stare, etc.)",
+"frigid"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "D",
+"word": "喜んで",
+"reading": "よろこんで",
+"gloss": [
+"with pleasure",
+"gladly",
+"willingly",
+"certainly"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "D",
+"word": "心から",
+"reading": "こころから",
+"gloss": [
+"from the bottom of one's heart",
+"heartily",
+"sincerely"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "D",
+"word": "思い切って",
+"reading": "おもいきって",
+"gloss": [
+"resolutely",
+"boldly",
+"decisively",
+"daringly"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "D",
+"word": "不信",
+"reading": "ふしん",
+"gloss": [
+"distrust",
+"mistrust",
+"disbelief",
+"discredit",
+"insincerity"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "強み",
+"reading": "つよみ",
+"gloss": [
+"forte",
+"strong point"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "体質",
+"reading": "たいしつ",
+"gloss": [
+"constitution (physical)",
+"physical make-up",
+"predisposition (to disease)",
+"disposition",
+"tendency"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "体調",
+"reading": "たいちょう",
+"gloss": [
+"physical condition",
+"state of health",
+"shape"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "体重",
+"reading": "たいじゅう",
+"gloss": [
+"(body) weight"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "病状",
+"reading": "びょうじょう",
+"gloss": [
+"condition of a patient",
+"state of a disease",
+"pathology"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "難病",
+"reading": "なんびょう",
+"gloss": [
+"serious disease",
+"intractable disease",
+"difficult-to-recover-from illness"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "主治医",
+"reading": "しゅじい",
+"gloss": [
+"doctor chiefly responsible for a patient's care",
+"doctor in charge (of a patient)",
+"attending physician",
+"(one's) primary care physician",
+"family doctor"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "薬物",
+"reading": "やくぶつ",
+"gloss": [
+"drug",
+"medicine"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "新薬",
+"reading": "しんやく",
+"gloss": [
+"new medicine",
+"new drug"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "手足",
+"reading": "てあし",
+"gloss": [
+"hands and feet",
+"limbs",
+"person at one's beck and call",
+"person at hand",
+"reliable worker"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "両手",
+"reading": "りょうて",
+"gloss": [
+"both hands",
+"both arms",
+"ten"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "両足",
+"reading": "りょうあし",
+"gloss": [
+"both feet",
+"both legs"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "下半身",
+"reading": "かはんしん",
+"gloss": [
+"lower half of the body",
+"nether parts"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "頭部",
+"reading": "とうぶ",
+"gloss": [
+"head"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "顔",
+"reading": "かお",
+"gloss": [
+"face",
+"visage",
+"looks",
+"(facial) features",
+"look"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "似顔",
+"reading": "にがお",
+"gloss": [
+"portrait",
+"likeness"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "寝不足",
+"reading": "ねぶそく",
+"gloss": [
+"lack of sleep",
+"insufficient sleep"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "運動不足",
+"reading": "うんどうぶそく",
+"gloss": [
+"lack of physical exercise",
+"insufficient exercise",
+"inactivity"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "E",
+"word": "通院",
+"reading": "つういん",
+"gloss": [
+"going to the hospital regularly for treatment",
+"attending hospital as an outpatient"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "腹痛",
+"reading": "ふくつう",
+"gloss": [
+"stomach ache",
+"abdominal pain"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "住み心地",
+"reading": "すみごこち",
+"gloss": [
+"(level of) comfort (in the place one lives)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "持ち家",
+"reading": "もちいえ",
+"gloss": [
+"one's (own) house"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "住宅地",
+"reading": "じゅうたくち",
+"gloss": [
+"housing district",
+"residential district"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "民家",
+"reading": "みんか",
+"gloss": [
+"private house"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "実家",
+"reading": "じっか",
+"gloss": [
+"(one's parents') home"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "寝室",
+"reading": "しんしつ",
+"gloss": [
+"bedroom"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "客室",
+"reading": "きゃくしつ",
+"gloss": [
+"guest room (at a hotel)",
+"guest cabin (on a boat)",
+"passenger cabin (on a plane)",
+"drawing room"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "自室",
+"reading": "じしつ",
+"gloss": [
+"one's own room"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "屋台",
+"reading": "やたい",
+"gloss": [
+"cart (esp. a food cart)",
+"stall",
+"stand",
+"festival float",
+"portable shrine dedicated to a god and shaped like a house"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "庭園",
+"reading": "ていえん",
+"gloss": [
+"garden",
+"park"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "花園",
+"reading": "はなぞの",
+"gloss": [
+"flower garden"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "花束",
+"reading": "はなたば",
+"gloss": [
+"bunch of flowers",
+"bouquet"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "青空",
+"reading": "あおぞら",
+"gloss": [
+"blue sky"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "地面",
+"reading": "じめん",
+"gloss": [
+"ground",
+"earth's surface",
+"land",
+"lot",
+"plot"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "水道水",
+"reading": "すいどうすい",
+"gloss": [
+"tap water"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "下水道",
+"reading": "げすいどう",
+"gloss": [
+"sewer",
+"sewer system",
+"sewerage",
+"drain"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "洗面所",
+"reading": "せんめんじょ",
+"gloss": [
+"washroom",
+"bathroom"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "引っ越し",
+"reading": "ひっこし",
+"gloss": [
+"moving (dwelling, office, etc.)",
+"changing residence"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "町内会",
+"reading": "ちょうないかい",
+"gloss": [
+"neighborhood association",
+"neighbourhood association"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "分別",
+"reading": "ふんべつ",
+"gloss": [
+"discretion",
+"prudence",
+"good sense",
+"judgement",
+"judgment"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "F",
+"word": "歯ブラシ",
+"reading": "はブラシ",
+"gloss": [
+"toothbrush"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "水着",
+"reading": "みずぎ",
+"gloss": [
+"bathing suit",
+"swimsuit",
+"swimmers"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "持ち込み",
+"reading": "もちこみ",
+"gloss": [
+"bring-your-own (e.g. food and drink)",
+"carry-on (e.g. luggage)",
+"unsolicited (e.g. submission of one's work)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "手助け",
+"reading": "てだすけ",
+"gloss": [
+"a help",
+"assistance"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "F",
+"word": "電気代",
+"reading": "でんきだい",
+"gloss": [
+"electricity bill",
+"electric bill"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "生活費",
+"reading": "せいかつひ",
+"gloss": [
+"living expenses"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "飲料",
+"reading": "いんりょう",
+"gloss": [
+"beverage",
+"drink"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "飲食",
+"reading": "いんしょく",
+"gloss": [
+"food and drink",
+"eating and drinking"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "外食",
+"reading": "がいしょく",
+"gloss": [
+"eating out",
+"dining out"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "日本酒",
+"reading": "にほんしゅ",
+"gloss": [
+"sake (rice wine)",
+"saké"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "大さじ",
+"reading": "おおさじ",
+"gloss": [
+"tablespoon"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "小さじ",
+"reading": "こさじ",
+"gloss": [
+"teaspoon"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "天ぷら",
+"reading": "てんぷら",
+"gloss": [
+"tempura",
+"deep-fried fish and vegetables in a light batter",
+"deep-fried fish cake (in parts of western Japan)",
+"gilding (esp. in imitation)",
+"silver plating"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "食感",
+"reading": "しょっかん",
+"gloss": [
+"food texture",
+"mouthfeel"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "料理屋",
+"reading": "りょうりや",
+"gloss": [
+"restaurant"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "居酒屋",
+"reading": "いざかや",
+"gloss": [
+"izakaya",
+"tavern, bar, etc. that also serves various dishes and snacks"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "満腹",
+"reading": "まんぷく",
+"gloss": [
+"full stomach",
+"filling one's stomach",
+"eating one's fill",
+"complete",
+"total"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "食べ放題",
+"reading": "たべほうだい",
+"gloss": [
+"all-you-can-eat",
+"eating as much as one likes"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "飲み放題",
+"reading": "のみほうだい",
+"gloss": [
+"all you can drink",
+"bottomless cup"
+],
+"pos": [
+"expressions (phrases, clauses, etc.)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "G",
+"word": "持ち味",
+"reading": "もちあじ",
+"gloss": [
+"inherent flavor",
+"inherent flavour",
+"natural taste",
+"distinctive characteristic (of a person, work, etc.)",
+"peculiar quality"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "手料理",
+"reading": "てりょうり",
+"gloss": [
+"home cooking"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "好物",
+"reading": "こうぶつ",
+"gloss": [
+"favourite dish",
+"favorite dish",
+"favourite food",
+"favorite food"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "味見",
+"reading": "あじみ",
+"gloss": [
+"tasting",
+"sampling"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "G",
+"word": "味付け",
+"reading": "あじつけ",
+"gloss": [
+"seasoning",
+"flavour",
+"flavor"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "国道",
+"reading": "こくどう",
+"gloss": [
+"national road",
+"national highway"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "高速道路",
+"reading": "こうそくどうろ",
+"gloss": [
+"highway",
+"freeway",
+"expressway",
+"motorway"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "路上",
+"reading": "ろじょう",
+"gloss": [
+"on the road",
+"on the street",
+"in the street",
+"on the way"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "駅前",
+"reading": "えきまえ",
+"gloss": [
+"in front of a station"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "西口",
+"reading": "にしぐち",
+"gloss": [
+"west entrance",
+"west exit"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "東口",
+"reading": "ひがしぐち",
+"gloss": [
+"east entrance",
+"east exit"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "南口",
+"reading": "みなみぐち",
+"gloss": [
+"south entrance",
+"south exit"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "北口",
+"reading": "きたぐち",
+"gloss": [
+"north entrance",
+"north exit"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "北側",
+"reading": "きたがわ",
+"gloss": [
+"north side",
+"north bank"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "南側",
+"reading": "みなみがわ",
+"gloss": [
+"south side"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "東側",
+"reading": "ひがしがわ",
+"gloss": [
+"east side",
+"east bank"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "西側",
+"reading": "にしがわ",
+"gloss": [
+"west side",
+"west bank"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "M",
+"word": "構内",
+"reading": "こうない",
+"gloss": [
+"premises",
+"grounds",
+"campus",
+"compound",
+"precincts"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "場内",
+"reading": "じょうない",
+"gloss": [
+"in-house",
+"(on) the grounds",
+"(in) the premises",
+"hall",
+"theatre"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "国外",
+"reading": "こくがい",
+"gloss": [
+"outside the country",
+"abroad"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "国内",
+"reading": "こくない",
+"gloss": [
+"within the country",
+"inside the county",
+"domestic",
+"home",
+"internal"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "M",
+"word": "入国",
+"reading": "にゅうこく",
+"gloss": [
+"entry into a country"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "出国",
+"reading": "しゅっこく",
+"gloss": [
+"departure from a country",
+"leaving a country"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "帰国",
+"reading": "きこく",
+"gloss": [
+"return to one's country",
+"return to one's hometown"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "発着",
+"reading": "はっちゃく",
+"gloss": [
+"arrival and departure"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "運行",
+"reading": "うんこう",
+"gloss": [
+"operation (of a bus or train service)",
+"service",
+"running",
+"movement (of a heavenly body)",
+"motion"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "乗用車",
+"reading": "じょうようしゃ",
+"gloss": [
+"(passenger) car",
+"automobile"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "旅客機",
+"reading": "りょかくき",
+"gloss": [
+"passenger plane"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "車体",
+"reading": "しゃたい",
+"gloss": [
+"body (of car)",
+"frame"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "車種",
+"reading": "しゃしゅ",
+"gloss": [
+"car model",
+"type of (wheeled) vehicle",
+"vehicle classification"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "終電",
+"reading": "しゅうでん",
+"gloss": [
+"last train (of the day)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "横断歩道",
+"reading": "おうだんほどう",
+"gloss": [
+"pedestrian crossing",
+"crosswalk"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "車道",
+"reading": "しゃどう",
+"gloss": [
+"roadway",
+"road",
+"carriageway"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "非常口",
+"reading": "ひじょうぐち",
+"gloss": [
+"emergency exit"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "観光地",
+"reading": "かんこうち",
+"gloss": [
+"tourist attraction",
+"sight-seeing area"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "行き先",
+"reading": "いきさき",
+"gloss": [
+"destination",
+"whereabouts",
+"future",
+"prospects"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "行方",
+"reading": "ゆくえ",
+"gloss": [
+"(one's) whereabouts",
+"destination",
+"where one is headed",
+"outcome",
+"course (of events)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "近道",
+"reading": "ちかみち",
+"gloss": [
+"shorter way",
+"shortcut"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "北上",
+"reading": "ほくじょう",
+"gloss": [
+"going north"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "南部",
+"reading": "なんぶ",
+"gloss": [
+"southern part",
+"the south (of a region)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "東部",
+"reading": "とうぶ",
+"gloss": [
+"eastern part",
+"the east (of a region)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "西部",
+"reading": "せいぶ",
+"gloss": [
+"western part",
+"the west (of a region)",
+"the West (United States)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "北部",
+"reading": "ほくぶ",
+"gloss": [
+"northern part",
+"the north (of a region)"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "M",
+"word": "中心地",
+"reading": "ちゅうしんち",
+"gloss": [
+"center",
+"centre",
+"metropolis"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "集落",
+"reading": "しゅうらく",
+"gloss": [
+"settlement",
+"village",
+"community",
+"town",
+"(bacterial) colony"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "言い方",
+"reading": "いいかた",
+"gloss": [
+"way of saying (something)",
+"way of putting it",
+"wording",
+"phrasing",
+"language"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "言い分",
+"reading": "いいぶん",
+"gloss": [
+"one's say",
+"one's point",
+"one's case",
+"one's claim",
+"complaint"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "言動",
+"reading": "げんどう",
+"gloss": [
+"speech and conduct",
+"words and actions",
+"words and deeds",
+"behavior",
+"behaviour"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "口調",
+"reading": "くちょう",
+"gloss": [
+"tone (of voice)",
+"manner of talking"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "談話",
+"reading": "だんわ",
+"gloss": [
+"talk",
+"conversation",
+"dialogue",
+"informal expression of opinion",
+"off-the-cuff remarks"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "発信",
+"reading": "はっしん",
+"gloss": [
+"transmitting (a signal, message)",
+"sending (a telegram)",
+"dispatching",
+"informing (e.g. of opinion)",
+"sharing (thoughts, etc.)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "受信",
+"reading": "じゅしん",
+"gloss": [
+"receiving (a message, letter, email, etc.)",
+"reception (radio, TV, etc.)"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "通報",
+"reading": "つうほう",
+"gloss": [
+"report",
+"notification",
+"tip",
+"bulletin",
+"message (in information and communication theory)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "通告",
+"reading": "つうこく",
+"gloss": [
+"announcement",
+"notice"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "通達",
+"reading": "つうたつ",
+"gloss": [
+"notification",
+"official notice",
+"directive (e.g. from higher to lower levels of the administration)",
+"being well versed (in)",
+"being proficient (in)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "告知",
+"reading": "こくち",
+"gloss": [
+"notice",
+"notification",
+"announcement",
+"disclosure",
+"declaration"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "表明",
+"reading": "ひょうめい",
+"gloss": [
+"declaration",
+"indication",
+"representation",
+"manifestation",
+"demonstration"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "表記",
+"reading": "ひょうき",
+"gloss": [
+"expression in writing",
+"written representation",
+"notation",
+"transcription",
+"orthography"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "表示",
+"reading": "ひょうじ",
+"gloss": [
+"indication",
+"expression",
+"showing",
+"manifestation",
+"demonstration"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "書面",
+"reading": "しょめん",
+"gloss": [
+"document",
+"letter",
+"writing",
+"contents (e.g. of a letter)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "名乗り",
+"reading": "なのり",
+"gloss": [
+"giving one's name",
+"self-introduction",
+"announcing one's name, rank, lineage, etc. (of a samurai on the battlefield)",
+"name given to male members of the nobility and samurai class upon coming of age"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "取り決め",
+"reading": "とりきめ",
+"gloss": [
+"decision",
+"agreement"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "取り消し",
+"reading": "とりけし",
+"gloss": [
+"cancellation",
+"withdrawal",
+"abolition",
+"revocation",
+"cancel"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "反論",
+"reading": "はんろん",
+"gloss": [
+"objection",
+"refutation",
+"rebuttal",
+"counterargument"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "賛否",
+"reading": "さんぴ",
+"gloss": [
+"yes and no",
+"for and against"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "皆様",
+"reading": "みなさま",
+"gloss": [
+"everyone"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "相談役",
+"reading": "そうだんやく",
+"gloss": [
+"counselor",
+"counsellor",
+"adviser",
+"advisor"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "手話",
+"reading": "しゅわ",
+"gloss": [
+"sign language"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "音声",
+"reading": "おんせい",
+"gloss": [
+"voice",
+"speech",
+"phone (as opposed to a phoneme)",
+"speech sound",
+"audio"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "画面",
+"reading": "がめん",
+"gloss": [
+"screen (of a TV, computer, etc.)",
+"image (on a screen)",
+"picture",
+"scene",
+"surface of a painting (picture, drawing, etc.)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "放映",
+"reading": "ほうえい",
+"gloss": [
+"televising",
+"broadcasting",
+"airing"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "上映",
+"reading": "じょうえい",
+"gloss": [
+"screening (a movie)",
+"showing"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "配信",
+"reading": "はいしん",
+"gloss": [
+"distribution (of information, news, etc.)",
+"broadcast",
+"delivery",
+"transmission",
+"streaming (over the Internet)"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "共演",
+"reading": "きょうえん",
+"gloss": [
+"appearing together (in a film, play, etc.)",
+"performing together (at a concert, etc.)",
+"acting together",
+"co-starring",
+"playing together (in a sports match)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "絵本",
+"reading": "えほん",
+"gloss": [
+"picture book"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "単行本",
+"reading": "たんこうぼん",
+"gloss": [
+"standalone book (i.e. not part of an anthology, series, etc.)",
+"(book published as a) single volume",
+"tankōbon",
+"individual volume of a manga series"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "合宿",
+"reading": "がっしゅく",
+"gloss": [
+"lodging together",
+"training camp",
+"boarding house"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "選手権",
+"reading": "せんしゅけん",
+"gloss": [
+"championship",
+"title (of champion)",
+"championship game",
+"championship tournament"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "予選",
+"reading": "よせん",
+"gloss": [
+"preliminary contest",
+"qualifying round",
+"trial",
+"heat",
+"preliminary selection"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "本番",
+"reading": "ほんばん",
+"gloss": [
+"performance (as opposed to practice)",
+"going before an audience or on-air",
+"take",
+"game",
+"match"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "出番",
+"reading": "でばん",
+"gloss": [
+"one's turn",
+"one's shift",
+"one's turn on stage",
+"screen time",
+"one's time (to act)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "習い事",
+"reading": "ならいごと",
+"gloss": [
+"accomplishment",
+"lessons (in an art, skill, etc.)",
+"practice"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "返信",
+"reading": "へんしん",
+"gloss": [
+"reply (e.g. email, fax, letter)",
+"answer"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "転送",
+"reading": "てんそう",
+"gloss": [
+"transfer (of a call, patient, etc.)",
+"forwarding (a letter, email, etc.)",
+"redirection",
+"transfer (of data)",
+"transmission"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "件名",
+"reading": "けんめい",
+"gloss": [
+"subject",
+"title",
+"subject (of an email)",
+"subject line"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "差出人",
+"reading": "さしだしにん",
+"gloss": [
+"sender (e.g. of mail)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "外国語",
+"reading": "がいこくご",
+"gloss": [
+"foreign language"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "母語",
+"reading": "ぼご",
+"gloss": [
+"mother tongue",
+"native language",
+"protolanguage",
+"parent language"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "話し方",
+"reading": "はなしかた",
+"gloss": [
+"way of talking",
+"speaking style"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "聞き方",
+"reading": "ききかた",
+"gloss": [
+"way of asking",
+"way of listening",
+"listener"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "J",
+"word": "決まって",
+"reading": "きまって",
+"gloss": [
+"always",
+"without fail",
+"invariably",
+"usually",
+"regularly"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "自ら",
+"reading": "みずから",
+"gloss": [
+"oneself",
+"oneself",
+"for oneself",
+"personally",
+"in person"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "J",
+"word": "互いに",
+"reading": "たがいに",
+"gloss": [
+"mutually",
+"with each other",
+"reciprocally",
+"together"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "一向に",
+"reading": "いっこうに",
+"gloss": [
+"completely",
+"absolutely",
+"totally",
+"(not) at all",
+"(not) a bit"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "危うく",
+"reading": "あやうく",
+"gloss": [
+"barely",
+"narrowly",
+"almost",
+"nearly"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "暗に",
+"reading": "あんに",
+"gloss": [
+"implicitly",
+"indirectly",
+"tacitly",
+"by implication",
+"obscurely"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "今や",
+"reading": "いまや",
+"gloss": [
+"now (esp. in contrast to the past)",
+"now at last",
+"at present",
+"right now",
+"any moment now"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "今まで",
+"reading": "いままで",
+"gloss": [
+"until now",
+"till now",
+"up to now",
+"up to the present",
+"so far"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "引き続き",
+"reading": "ひきつづき",
+"gloss": [
+"continuously",
+"continually",
+"without a break",
+"next",
+"then"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "J",
+"word": "速やか",
+"reading": "すみやか",
+"gloss": [
+"quick",
+"speedy",
+"prompt",
+"rapid",
+"swift"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "J",
+"word": "間近",
+"reading": "まぢか",
+"gloss": [
+"near",
+"close (to)",
+"nearby",
+"(drawing) near",
+"approaching"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "J",
+"word": "何事",
+"reading": "なにごと",
+"gloss": [
+"what",
+"what sort of thing",
+"everything",
+"anything",
+"what (on earth)?"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "J",
+"word": "何者",
+"reading": "なにもの",
+"gloss": [
+"who",
+"what kind of person"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "J",
+"word": "当面",
+"reading": "とうめん",
+"gloss": [
+"current",
+"urgent",
+"pressing",
+"impending",
+"to confront (an issue)"
+],
+"pos": [
+"adverb (fukushi)",
+"intransitive verb"
+]
+},
+{
+"theme": "J",
+"word": "当然",
+"reading": "とうぜん",
+"gloss": [
+"natural",
+"right",
+"proper",
+"just",
+"reasonable"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "少なからず",
+"reading": "すくなからず",
+"gloss": [
+"considerably",
+"not a little",
+"in no small numbers"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "一気に",
+"reading": "いっきに",
+"gloss": [
+"in one go",
+"in one gulp",
+"in one breath",
+"without stopping",
+"without pausing"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "主として",
+"reading": "しゅとして",
+"gloss": [
+"mainly",
+"chiefly",
+"primarily",
+"for the most part"
+],
+"pos": [
+"adverb (fukushi)",
+"expressions (phrases, clauses, etc.)"
+]
+},
+{
+"theme": "K",
+"word": "不自然",
+"reading": "ふしぜん",
+"gloss": [
+"unnatural",
+"artificial",
+"affected",
+"strained"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "不安定",
+"reading": "ふあんてい",
+"gloss": [
+"instability",
+"insecurity",
+"crankiness"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "不十分",
+"reading": "ふじゅうぶん",
+"gloss": [
+"insufficient",
+"inadequate",
+"imperfect"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "不可能",
+"reading": "ふかのう",
+"gloss": [
+"impossible"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "不公平",
+"reading": "ふこうへい",
+"gloss": [
+"unfairness",
+"injustice",
+"partiality"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "不必要",
+"reading": "ふひつよう",
+"gloss": [
+"unnecessary",
+"needless"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "無責任",
+"reading": "むせきにん",
+"gloss": [
+"irresponsibility"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "無差別",
+"reading": "むさべつ",
+"gloss": [
+"indiscrimination",
+"without discrimination",
+"indiscriminate"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "合理的",
+"reading": "ごうりてき",
+"gloss": [
+"rational",
+"reasonable",
+"logical"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "客観的",
+"reading": "きゃっかんてき",
+"gloss": [
+"objective"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "主観的",
+"reading": "しゅかんてき",
+"gloss": [
+"subjective"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "具体的",
+"reading": "ぐたいてき",
+"gloss": [
+"concrete",
+"definite",
+"specific",
+"material",
+"substantial"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "一時的",
+"reading": "いちじてき",
+"gloss": [
+"temporary",
+"transitory",
+"short-lived"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "一方的",
+"reading": "いっぽうてき",
+"gloss": [
+"one-sided",
+"unilateral",
+"arbitrary"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "計画的",
+"reading": "けいかくてき",
+"gloss": [
+"planned",
+"scheduled",
+"systematic"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "意図的",
+"reading": "いとてき",
+"gloss": [
+"intentional",
+"on purpose"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "自主的",
+"reading": "じしゅてき",
+"gloss": [
+"independent",
+"autonomous",
+"voluntary",
+"of one's own initiative"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "自発的",
+"reading": "じはつてき",
+"gloss": [
+"spontaneous",
+"voluntary"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "自動的",
+"reading": "じどうてき",
+"gloss": [
+"automatic"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "定期的",
+"reading": "ていきてき",
+"gloss": [
+"periodic",
+"regular",
+"routine"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "精神的",
+"reading": "せいしんてき",
+"gloss": [
+"mental",
+"spiritual",
+"emotional"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "社会的",
+"reading": "しゃかいてき",
+"gloss": [
+"social",
+"societal",
+"societary"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "経済的",
+"reading": "けいざいてき",
+"gloss": [
+"economic",
+"financial",
+"economical",
+"thrifty",
+"frugal"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "国際的",
+"reading": "こくさいてき",
+"gloss": [
+"international",
+"worldwide",
+"cross-border",
+"cosmopolitan"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "世界的",
+"reading": "せかいてき",
+"gloss": [
+"worldwide",
+"global",
+"international",
+"universal",
+"world-famous"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "長期的",
+"reading": "ちょうきてき",
+"gloss": [
+"long-term"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "全面的",
+"reading": "ぜんめんてき",
+"gloss": [
+"total",
+"complete",
+"all-out",
+"general",
+"extensive"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "部分的",
+"reading": "ぶぶんてき",
+"gloss": [
+"partial"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "相対的",
+"reading": "そうたいてき",
+"gloss": [
+"relative"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "絶対的",
+"reading": "ぜったいてき",
+"gloss": [
+"absolute"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "楽観的",
+"reading": "らっかんてき",
+"gloss": [
+"optimistic",
+"hopeful"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "悲観的",
+"reading": "ひかんてき",
+"gloss": [
+"pessimistic",
+"gloomy"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "現実的",
+"reading": "げんじつてき",
+"gloss": [
+"realistic",
+"pragmatic"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "理想的",
+"reading": "りそうてき",
+"gloss": [
+"ideal"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "常識的",
+"reading": "じょうしきてき",
+"gloss": [
+"ordinary",
+"sensible",
+"commonplace"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "感情的",
+"reading": "かんじょうてき",
+"gloss": [
+"emotional",
+"sentimental"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "論理的",
+"reading": "ろんりてき",
+"gloss": [
+"logical"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "決定的",
+"reading": "けっていてき",
+"gloss": [
+"definite",
+"final",
+"decisive",
+"conclusive"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "画期的",
+"reading": "かっきてき",
+"gloss": [
+"ground-breaking",
+"revolutionary",
+"unprecedented",
+"epoch-making"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "本格的",
+"reading": "ほんかくてき",
+"gloss": [
+"genuine",
+"real",
+"authentic",
+"standard",
+"orthodox"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "最終的",
+"reading": "さいしゅうてき",
+"gloss": [
+"final",
+"eventual",
+"ultimate"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "代表的",
+"reading": "だいひょうてき",
+"gloss": [
+"representative",
+"exemplary",
+"model"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "人間的",
+"reading": "にんげんてき",
+"gloss": [
+"human",
+"human-like",
+"as a person"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "人道的",
+"reading": "じんどうてき",
+"gloss": [
+"humane"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "文化的",
+"reading": "ぶんかてき",
+"gloss": [
+"cultural"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "民主的",
+"reading": "みんしゅてき",
+"gloss": [
+"democratic"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "政治的",
+"reading": "せいじてき",
+"gloss": [
+"political",
+"pragmatic",
+"practical",
+"realistic",
+"shrewd (e.g. in negotiations)"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "法的",
+"reading": "ほうてき",
+"gloss": [
+"legal"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "公的",
+"reading": "こうてき",
+"gloss": [
+"public",
+"official"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "私的",
+"reading": "してき",
+"gloss": [
+"private",
+"personal"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "質的",
+"reading": "しつてき",
+"gloss": [
+"qualitative"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "K",
+"word": "広大",
+"reading": "こうだい",
+"gloss": [
+"vast",
+"extensive",
+"immense",
+"huge",
+"large"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "有害",
+"reading": "ゆうがい",
+"gloss": [
+"harmful",
+"hazardous"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "悪質",
+"reading": "あくしつ",
+"gloss": [
+"malicious",
+"vicious",
+"malignant",
+"underhanded",
+"shoddy"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "着実",
+"reading": "ちゃくじつ",
+"gloss": [
+"steady",
+"sound",
+"solid",
+"reliable",
+"trustworthy"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "強さ",
+"reading": "つよさ",
+"gloss": [
+"strength",
+"power"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "高さ",
+"reading": "たかさ",
+"gloss": [
+"height",
+"altitude",
+"elevation",
+"level",
+"altitude"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "長さ",
+"reading": "ながさ",
+"gloss": [
+"length"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "重さ",
+"reading": "おもさ",
+"gloss": [
+"weight",
+"seriousness",
+"gravity",
+"importance"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "重み",
+"reading": "おもみ",
+"gloss": [
+"weight",
+"weight (e.g. of someone's words)",
+"burden",
+"grandeur",
+"dignity"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "寒さ",
+"reading": "さむさ",
+"gloss": [
+"coldness"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "悪さ",
+"reading": "わるさ",
+"gloss": [
+"badness",
+"mean mischief"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "良さ",
+"reading": "よさ",
+"gloss": [
+"merit",
+"virtue",
+"good quality"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "若さ",
+"reading": "わかさ",
+"gloss": [
+"youth",
+"youthfulness"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "美しさ",
+"reading": "うつくしさ",
+"gloss": [
+"beauty"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "大きさ",
+"reading": "おおきさ",
+"gloss": [
+"size",
+"dimensions",
+"volume"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "持ち込む",
+"reading": "もちこむ",
+"gloss": [
+"to bring in",
+"to take in",
+"to carry in",
+"to approach (someone) with (a proposal, offer, problem, etc.)",
+"to bring"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "打ち上げる",
+"reading": "うちあげる",
+"gloss": [
+"to launch",
+"to shoot up",
+"to hit (a ball) high",
+"(of waves) to dash",
+"to wash up (ashore)"
+],
+"pos": [
+"Ichidan verb",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "見つめる",
+"reading": "みつめる",
+"gloss": [
+"to stare (at)",
+"to gaze (at)",
+"to look hard (at)",
+"to watch intently",
+"to fix one's eyes (on)"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "見込む",
+"reading": "みこむ",
+"gloss": [
+"to anticipate",
+"to expect",
+"to estimate",
+"to count on",
+"to allow for"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "取りまとめる",
+"reading": "とりまとめる",
+"gloss": [
+"to collect",
+"to gather",
+"to compile",
+"to assemble",
+"to arrange"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "取り残す",
+"reading": "とりのこす",
+"gloss": [
+"to leave behind"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "欠かす",
+"reading": "かかす",
+"gloss": [
+"to miss (doing)",
+"to fail (to do)",
+"to do without"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "打ち明ける",
+"reading": "うちあける",
+"gloss": [
+"to confide",
+"to reveal",
+"to disclose",
+"to lay bare",
+"to speak frankly"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "見抜く",
+"reading": "みぬく",
+"gloss": [
+"to see through",
+"to see into (someone's heart, mind, etc.)",
+"to perceive",
+"to find out",
+"to detect"
+],
+"pos": [
+"Godan verb with 'ku' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "見かける",
+"reading": "みかける",
+"gloss": [
+"to (happen to) see",
+"to notice",
+"to catch sight of"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "思いつく",
+"reading": "おもいつく",
+"gloss": [
+"to think of",
+"to hit upon",
+"to come into one's mind",
+"to be struck with an idea",
+"to remember"
+],
+"pos": [
+"Godan verb with 'ku' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "思い切る",
+"reading": "おもいきる",
+"gloss": [
+"to give up (all thoughts of)",
+"to abandon",
+"to despair of",
+"to make up one's mind",
+"to make a decision"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "話しかける",
+"reading": "はなしかける",
+"gloss": [
+"to address (someone)",
+"to accost a person",
+"to talk (to someone)",
+"to begin to talk",
+"to start a conversation"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "取り込む",
+"reading": "とりこむ",
+"gloss": [
+"to take in",
+"to bring in",
+"to adopt (e.g. behaviour)",
+"to introduce",
+"to capture (e.g. image)"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "取り付ける",
+"reading": "とりつける",
+"gloss": [
+"to install",
+"to fit",
+"to fix",
+"to set up",
+"to furnish"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "追いかける",
+"reading": "おいかける",
+"gloss": [
+"to chase",
+"to run after",
+"to pursue",
+"subsequently",
+"following that"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "追い払う",
+"reading": "おいはらう",
+"gloss": [
+"to drive away",
+"to clear",
+"to scatter",
+"to disperse"
+],
+"pos": [
+"Godan verb with 'u' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "切り上げる",
+"reading": "きりあげる",
+"gloss": [
+"to close (at a certain point)",
+"to cut short",
+"to stop early",
+"to finish (at a convenient spot)",
+"to round up (number)"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "切り開く",
+"reading": "きりひらく",
+"gloss": [
+"to cut open",
+"to clear (land)",
+"to cut (a path, road, etc.)",
+"to open",
+"to cut one's way through (e.g. a jungle)"
+],
+"pos": [
+"Godan verb with 'ku' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "乗り越える",
+"reading": "のりこえる",
+"gloss": [
+"to climb over",
+"to get over",
+"to cross (a mountain)",
+"to overcome (a difficulty, obstacle, etc.)",
+"to surmount"
+],
+"pos": [
+"Ichidan verb",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "乗り遅れる",
+"reading": "のりおくれる",
+"gloss": [
+"to miss (a train, bus, etc.)",
+"to fail to keep up with (e.g. the times)",
+"to be left behind by"
+],
+"pos": [
+"Ichidan verb",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "飛び散る",
+"reading": "とびちる",
+"gloss": [
+"to fly around",
+"to scatter"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "立ち直る",
+"reading": "たちなおる",
+"gloss": [
+"to regain one's footing",
+"to get back on one's feet",
+"to recover",
+"(of the market) to improve"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "立ち向かう",
+"reading": "たちむかう",
+"gloss": [
+"to fight (against)",
+"to oppose",
+"to stand up (to)",
+"to tackle (a difficulty) head-on",
+"to face (something)"
+],
+"pos": [
+"Godan verb with 'u' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "立ち去る",
+"reading": "たちさる",
+"gloss": [
+"to leave",
+"to depart",
+"to take one's leave"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "立て直す",
+"reading": "たてなおす",
+"gloss": [
+"to put back up",
+"to stand back up",
+"to restore (to former strength)",
+"to revive (e.g. the economy)",
+"to reorganize"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "積み重ねる",
+"reading": "つみかさねる",
+"gloss": [
+"to pile up",
+"to accumulate"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "積み上げる",
+"reading": "つみあげる",
+"gloss": [
+"to pile up",
+"to make a heap",
+"to lay (e.g. bricks)",
+"to acquire (e.g. experience)",
+"to build (a reputation)"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "積み込む",
+"reading": "つみこむ",
+"gloss": [
+"to load (with goods, cargo)",
+"to put on board",
+"to stow aboard"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "通り抜ける",
+"reading": "とおりぬける",
+"gloss": [
+"to go through",
+"to pass through",
+"to get through",
+"to cut across"
+],
+"pos": [
+"Ichidan verb",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "迎え入れる",
+"reading": "むかえいれる",
+"gloss": [
+"to show in",
+"to usher in"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "見守る",
+"reading": "みまもる",
+"gloss": [
+"to watch over",
+"to keep watch over",
+"to keep an eye on",
+"to watch intently",
+"to stare"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "見上げる",
+"reading": "みあげる",
+"gloss": [
+"to look up at",
+"to raise one's eyes",
+"to look up to",
+"to admire",
+"to respect"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "聞き取る",
+"reading": "ききとる",
+"gloss": [
+"to catch (someone's words)",
+"to make out",
+"to follow",
+"to understand",
+"to ask about (a situation, circumstances, etc.)"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "聞き返す",
+"reading": "ききかえす",
+"gloss": [
+"to listen repeatedly",
+"to listen again",
+"to ask a question in return",
+"to ask again",
+"to ask for a repeated explanation"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "聞き逃す",
+"reading": "ききのがす",
+"gloss": [
+"to fail to hear something",
+"to miss",
+"to act as if one didn't hear something",
+"to let a remark slide"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "聞き出す",
+"reading": "ききだす",
+"gloss": [
+"to get (information) out of someone",
+"to extract (information) from someone",
+"to find out (through questioning)",
+"to begin listening (to)"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "読み取る",
+"reading": "よみとる",
+"gloss": [
+"to read and understand",
+"to take in",
+"to sense from external cues",
+"to read (someone's) mind",
+"to read (calibration, tape, etc.)"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "読み返す",
+"reading": "よみかえす",
+"gloss": [
+"to reread",
+"to read again"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "読み違える",
+"reading": "よみちがえる",
+"gloss": [
+"to misread",
+"to read wrongly",
+"to misinterpret"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "書き込む",
+"reading": "かきこむ",
+"gloss": [
+"to fill in (field, entry, etc.)",
+"to fill out (form)",
+"to post a message (e.g. on a bulletin-board)",
+"to store"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "書き直す",
+"reading": "かきなおす",
+"gloss": [
+"to write out",
+"to make a fair copy",
+"to rewrite"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "書き留める",
+"reading": "かきとめる",
+"gloss": [
+"to write down",
+"to make a note of",
+"to put on record",
+"to chronicle"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "H",
+"word": "強風",
+"reading": "きょうふう",
+"gloss": [
+"strong wind",
+"high wind",
+"moderate gale"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "風速",
+"reading": "ふうそく",
+"gloss": [
+"wind speed"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "警報",
+"reading": "けいほう",
+"gloss": [
+"warning",
+"alarm",
+"alert"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "大雨",
+"reading": "おおあめ",
+"gloss": [
+"heavy rain",
+"torrential rainfall",
+"downpour"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "水害",
+"reading": "すいがい",
+"gloss": [
+"water damage",
+"flood disaster"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "冷夏",
+"reading": "れいか",
+"gloss": [
+"cool summer",
+"cold summer",
+"cooler-than-normal summer"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "海水",
+"reading": "かいすい",
+"gloss": [
+"seawater",
+"saltwater"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "海面",
+"reading": "かいめん",
+"gloss": [
+"sea level",
+"(surface of) sea"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "草原",
+"reading": "そうげん",
+"gloss": [
+"grassy field",
+"grassland",
+"meadow",
+"grass-covered plain",
+"savannah"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "野鳥",
+"reading": "やちょう",
+"gloss": [
+"wild bird"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "大地",
+"reading": "だいち",
+"gloss": [
+"earth",
+"ground",
+"the solid earth",
+"the (vast) land"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "若葉",
+"reading": "わかば",
+"gloss": [
+"new leaves",
+"young leaves",
+"fresh verdure"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "青葉",
+"reading": "あおば",
+"gloss": [
+"fresh leaves"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "積雪",
+"reading": "せきせつ",
+"gloss": [
+"fallen snow",
+"snow cover"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "太陽光",
+"reading": "たいようこう",
+"gloss": [
+"sunlight"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "風力",
+"reading": "ふうりょく",
+"gloss": [
+"wind power",
+"force (level on the Beaufort wind speed scale)"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"prefix"
+]
+},
+{
+"theme": "O",
+"word": "入試",
+"reading": "にゅうし",
+"gloss": [
+"entrance examination"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "教職員",
+"reading": "きょうしょくいん",
+"gloss": [
+"teaching staff",
+"faculty"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "物理学",
+"reading": "ぶつりがく",
+"gloss": [
+"physics"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "生物学",
+"reading": "せいぶつがく",
+"gloss": [
+"biology"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "心理学",
+"reading": "しんりがく",
+"gloss": [
+"psychology"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "小学",
+"reading": "しょうがく",
+"gloss": [
+"elementary school",
+"primary school",
+"grade school",
+"school for children over eight years old in ancient China",
+"traditional Chinese philology"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "中学生",
+"reading": "ちゅうがくせい",
+"gloss": [
+"junior high school student",
+"middle school pupil"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "中退",
+"reading": "ちゅうたい",
+"gloss": [
+"leaving school during a term"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "出願",
+"reading": "しゅつがん",
+"gloss": [
+"application",
+"filing an application"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "不合格",
+"reading": "ふごうかく",
+"gloss": [
+"(examination) failure",
+"rejection",
+"disqualification"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "研究所",
+"reading": "けんきゅうじょ",
+"gloss": [
+"research institute",
+"(research) laboratory"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "研究員",
+"reading": "けんきゅういん",
+"gloss": [
+"researcher",
+"lab worker"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "参考書",
+"reading": "さんこうしょ",
+"gloss": [
+"reference book",
+"study-aid book",
+"supplemental textbook",
+"student handbook"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "経済学",
+"reading": "けいざいがく",
+"gloss": [
+"economics"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "人権",
+"reading": "じんけん",
+"gloss": [
+"human rights",
+"civil liberties"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "認可",
+"reading": "にんか",
+"gloss": [
+"approval",
+"license",
+"licence",
+"permission"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "N",
+"word": "認定",
+"reading": "にんてい",
+"gloss": [
+"authorization",
+"authorisation",
+"acknowledgment",
+"acknowledgement",
+"certification"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "N",
+"word": "有権者",
+"reading": "ゆうけんしゃ",
+"gloss": [
+"(eligible) voter",
+"elector",
+"constituent",
+"the electorate",
+"holder of a right"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "落選",
+"reading": "らくせん",
+"gloss": [
+"failing to be elected",
+"election defeat",
+"losing an election",
+"not being accepted (for a prize, exhibition, etc.)",
+"rejection"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "公共料金",
+"reading": "こうきょうりょうきん",
+"gloss": [
+"public utilities charge"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "公民館",
+"reading": "こうみんかん",
+"gloss": [
+"public hall",
+"community center",
+"community centre"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "公費",
+"reading": "こうひ",
+"gloss": [
+"public expense",
+"public funds",
+"public money",
+"public expenditure"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "公文書",
+"reading": "こうぶんしょ",
+"gloss": [
+"official document",
+"archives"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "少子化",
+"reading": "しょうしか",
+"gloss": [
+"declining birth rate",
+"decline in the number of children",
+"sub-replacement fertility"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "人道",
+"reading": "じんどう",
+"gloss": [
+"humanity",
+"sidewalk",
+"footpath",
+"human realm"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "終戦",
+"reading": "しゅうせん",
+"gloss": [
+"end of war",
+"cessation of hostilities"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "国際化",
+"reading": "こくさいか",
+"gloss": [
+"internationalization",
+"internationalisation"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "多様化",
+"reading": "たようか",
+"gloss": [
+"diversification"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "新聞紙",
+"reading": "しんぶんし",
+"gloss": [
+"newsprint",
+"newspaper used for wrapping, packing, etc.",
+"newspaper"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "入力",
+"reading": "にゅうりょく",
+"gloss": [
+"power input",
+"signal input",
+"input",
+"(data) entry",
+"typing"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "N",
+"word": "出力",
+"reading": "しゅつりょく",
+"gloss": [
+"output (electrical, signal, etc.)"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "N",
+"word": "動画",
+"reading": "どうが",
+"gloss": [
+"video (esp. digital)",
+"video clip",
+"clip",
+"animation",
+"animated cartoon"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "更新",
+"reading": "こうしん",
+"gloss": [
+"renewal",
+"update",
+"replacement",
+"renovation",
+"breaking (a record)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "支部",
+"reading": "しぶ",
+"gloss": [
+"branch",
+"branch office",
+"subdivision"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "全社",
+"reading": "ぜんしゃ",
+"gloss": [
+"the whole company",
+"all the companies"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "社内",
+"reading": "しゃない",
+"gloss": [
+"within a company",
+"in-house",
+"within a shrine",
+"shrine precincts"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "社外",
+"reading": "しゃがい",
+"gloss": [
+"outside the company"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "国内外",
+"reading": "こくないがい",
+"gloss": [
+"inside and outside the country",
+"domestic and foreign"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "勤務先",
+"reading": "きんむさき",
+"gloss": [
+"place of employment"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "勤続",
+"reading": "きんぞく",
+"gloss": [
+"continuous service"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "休職",
+"reading": "きゅうしょく",
+"gloss": [
+"temporary retirement",
+"leave of absence",
+"suspension from office"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "有給",
+"reading": "ゆうきゅう",
+"gloss": [
+"salaried",
+"paid",
+"with pay",
+"paid vacation",
+"paid holiday"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "欠員",
+"reading": "けついん",
+"gloss": [
+"vacant position",
+"vacancy",
+"opening",
+"unfilled position"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "交代",
+"reading": "こうたい",
+"gloss": [
+"change",
+"alternation",
+"rotation",
+"replacement",
+"substitution"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "代行",
+"reading": "だいこう",
+"gloss": [
+"acting as agent for",
+"acting on (someone's) behalf",
+"executing business for",
+"deputy",
+"acting officeholder"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "小計",
+"reading": "しょうけい",
+"gloss": [
+"subtotal"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "B",
+"word": "取引",
+"reading": "とりひき",
+"gloss": [
+"transactions",
+"dealings",
+"business",
+"negotiation",
+"bargaining"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "常時",
+"reading": "じょうじ",
+"gloss": [
+"usually",
+"ordinarily",
+"always",
+"continuous",
+"24-hour (operation, care, etc.)"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "I",
+"word": "定時",
+"reading": "ていじ",
+"gloss": [
+"fixed time",
+"regular time",
+"scheduled time",
+"appointed hour",
+"fixed period"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "運転者",
+"reading": "うんてんしゃ",
+"gloss": [
+"driver (of a vehicle)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "歩行者",
+"reading": "ほこうしゃ",
+"gloss": [
+"pedestrian",
+"walker"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "通行人",
+"reading": "つうこうにん",
+"gloss": [
+"passerby",
+"pedestrian",
+"foot passenger"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "見物人",
+"reading": "けんぶつにん",
+"gloss": [
+"spectator",
+"sightseer",
+"onlooker"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "観光客",
+"reading": "かんこうきゃく",
+"gloss": [
+"tourist"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "旅行者",
+"reading": "りょこうしゃ",
+"gloss": [
+"traveller",
+"traveler"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "在校生",
+"reading": "ざいこうせい",
+"gloss": [
+"current student",
+"enrolled student"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "C",
+"word": "未成年",
+"reading": "みせいねん",
+"gloss": [
+"minority (i.e. being under age)",
+"minor",
+"underage person"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "D",
+"word": "本心",
+"reading": "ほんしん",
+"gloss": [
+"true feelings",
+"real intention",
+"one's heart",
+"one's right mind",
+"one's senses"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "無関心",
+"reading": "むかんしん",
+"gloss": [
+"apathetic",
+"indifferent",
+"nonchalant",
+"callous"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "向上心",
+"reading": "こうじょうしん",
+"gloss": [
+"ambition",
+"aspiration",
+"desire to improve oneself"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "達成感",
+"reading": "たっせいかん",
+"gloss": [
+"sense of accomplishment"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "満足感",
+"reading": "まんぞくかん",
+"gloss": [
+"feeling of satisfaction"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "安心感",
+"reading": "あんしんかん",
+"gloss": [
+"sense of security"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "罪悪感",
+"reading": "ざいあくかん",
+"gloss": [
+"feelings of guilt"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "情けない",
+"reading": "なさけない",
+"gloss": [
+"miserable",
+"pitiable",
+"shameful",
+"deplorable",
+"pathetic"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "E",
+"word": "眠気",
+"reading": "ねむけ",
+"gloss": [
+"sleepiness",
+"drowsiness"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "食あたり",
+"reading": "しょくあたり",
+"gloss": [
+"food poisoning"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "発熱",
+"reading": "はつねつ",
+"gloss": [
+"generation of heat",
+"(attack of) fever",
+"pyrexia"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "スマホ",
+"reading": "スマホ",
+"gloss": [
+"smartphone",
+"smart phone"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "メール",
+"reading": "メール",
+"gloss": [
+"email",
+"mail",
+"post",
+"message (in an instant messaging application)",
+"instant message"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ネット",
+"reading": "ネット",
+"gloss": [
+"network",
+"Internet",
+"net (e.g. hairnet, tennis net)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "アプリ",
+"reading": "アプリ",
+"gloss": [
+"app",
+"application"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ログイン",
+"reading": "ログイン",
+"gloss": [
+"login"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "パスワード",
+"reading": "パスワード",
+"gloss": [
+"password"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ダウンロード",
+"reading": "ダウンロード",
+"gloss": [
+"download"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "ウイルス",
+"reading": "ウイルス",
+"gloss": [
+"virus",
+"computer virus",
+"virus"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "フォルダ",
+"reading": "フォルダ",
+"gloss": [
+"folder"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "プリンター",
+"reading": "プリンター",
+"gloss": [
+"printer"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "コピー機",
+"reading": "コピーき",
+"gloss": [
+"copier",
+"copy machine",
+"photocopier"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "エアコン",
+"reading": "エアコン",
+"gloss": [
+"air conditioner",
+"air conditioning",
+"aircon"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ヒーター",
+"reading": "ヒーター",
+"gloss": [
+"heater"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "カフェ",
+"reading": "カフェ",
+"gloss": [
+"café",
+"cafe",
+"coffeehouse",
+"hostess bar (serving western alcoholic beverages; Taisho and Showa period)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "サッカー",
+"reading": "サッカー",
+"gloss": [
+"soccer",
+"(association) football"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ゴルフ",
+"reading": "ゴルフ",
+"gloss": [
+"golf"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ジョギング",
+"reading": "ジョギング",
+"gloss": [
+"jogging"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ダイエット",
+"reading": "ダイエット",
+"gloss": [
+"diet",
+"dieting",
+"losing weight (through dieting, exercise, etc.)"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "マナー",
+"reading": "マナー",
+"gloss": [
+"manners",
+"etiquette",
+"polite behaviour"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ボランティア",
+"reading": "ボランティア",
+"gloss": [
+"volunteer"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "イベント",
+"reading": "イベント",
+"gloss": [
+"event"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "キャンペーン",
+"reading": "キャンペーン",
+"gloss": [
+"(sales) promotion",
+"(sales, advertising) campaign",
+"campaign (for an election, social change, etc.)",
+"movement",
+"drive (fund-raising, recruitment, etc.)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "アドバイス",
+"reading": "アドバイス",
+"gloss": [
+"advice"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "プレゼン",
+"reading": "プレゼン",
+"gloss": [
+"presentation"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "リーダー",
+"reading": "リーダー",
+"gloss": [
+"leader",
+"leaders",
+"dotted line",
+"ellipsis"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "マネージャー",
+"reading": "マネージャー",
+"gloss": [
+"manager",
+"person in a (school or university) sports team in charge of administrative and miscellaneous duties"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "バイト",
+"reading": "バイト",
+"gloss": [
+"part-time job",
+"side job",
+"part-time worker",
+"part-timer"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "アニメ",
+"reading": "アニメ",
+"gloss": [
+"animation",
+"animated film",
+"animated cartoon",
+"anime"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ブログ",
+"reading": "ブログ",
+"gloss": [
+"blog"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ツイート",
+"reading": "ツイート",
+"gloss": [
+"tweet",
+"Twitter post"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "フォロー",
+"reading": "フォロー",
+"gloss": [
+"follow",
+"following (on social media, esp. Twitter)",
+"follow-up",
+"following up"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "スタンプ",
+"reading": "スタンプ",
+"gloss": [
+"stamp",
+"sticker (in messaging apps)",
+"(large) emoji"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "アカウント",
+"reading": "アカウント",
+"gloss": [
+"account"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "プロフィール",
+"reading": "プロフィール",
+"gloss": [
+"profile (of a person)",
+"biographical sketch",
+"profile (of a face)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ランキング",
+"reading": "ランキング",
+"gloss": [
+"ranking",
+"toplist (e.g. of WWW sites)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "リスト",
+"reading": "リスト",
+"gloss": [
+"list"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ミーティング",
+"reading": "ミーティング",
+"gloss": [
+"meeting"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "イメージ",
+"reading": "イメージ",
+"gloss": [
+"image (in one's mind)",
+"impression",
+"imagining",
+"mental image",
+"(forming a) mental picture"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "クーポン",
+"reading": "クーポン",
+"gloss": [
+"coupon",
+"voucher"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "バーゲン",
+"reading": "バーゲン",
+"gloss": [
+"bargain",
+"bargain sale"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "レシート",
+"reading": "レシート",
+"gloss": [
+"receipt",
+"cash-register slip"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "パンフレット",
+"reading": "パンフレット",
+"gloss": [
+"pamphlet",
+"brochure",
+"leaflet"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "パッケージ",
+"reading": "パッケージ",
+"gloss": [
+"package"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "P",
+"word": "ディナー",
+"reading": "ディナー",
+"gloss": [
+"dinner"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ドリンク",
+"reading": "ドリンク",
+"gloss": [
+"drink"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "パスタ",
+"reading": "パスタ",
+"gloss": [
+"pasta"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "P",
+"word": "ラーメン",
+"reading": "ラーメン",
+"gloss": [
+"rigid frame"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "ぎりぎり",
+"reading": "ぎりぎり",
+"gloss": [
+"grinding (sound)",
+"grating",
+"gnashing",
+"forcefully",
+"strongly"
+],
+"pos": [
+"adverb (fukushi)",
+"adverb taking the 'to' particle"
+]
+},
+{
+"theme": "K",
+"word": "わくわく",
+"reading": "わくわく",
+"gloss": [
+"to be excited",
+"to be nervous",
+"to be thrilled"
+],
+"pos": [
+"adverb (fukushi)",
+"adverb taking the 'to' particle"
+]
+},
+{
+"theme": "K",
+"word": "ぺらぺら",
+"reading": "ぺらぺら",
+"gloss": [
+"fluently (speaking a foreign language)",
+"incessantly (speaking)",
+"glibly",
+"garrulously",
+"volubly"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"adverb (fukushi)"
+]
+},
+{
+"theme": "K",
+"word": "ふらふら",
+"reading": "ふらふら",
+"gloss": [
+"unsteadily (e.g. on one's feet)",
+"shakily",
+"staggering",
+"tottering",
+"reeling"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"adverb (fukushi)"
+]
+},
+{
+"theme": "K",
+"word": "ぼろぼろ",
+"reading": "ぼろぼろ",
+"gloss": [
+"worn-out",
+"ragged",
+"tattered",
+"battered",
+"scruffy"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"adverb (fukushi)"
+]
+},
+{
+"theme": "K",
+"word": "ぐるぐる",
+"reading": "ぐるぐる",
+"gloss": [
+"(turning) round and round",
+"in circles",
+"wrapping around",
+"winding around"
+],
+"pos": [
+"adverb (fukushi)",
+"adverb taking the 'to' particle"
+]
+},
+{
+"theme": "K",
+"word": "てきぱき",
+"reading": "てきぱき",
+"gloss": [
+"briskly",
+"efficiently",
+"promptly",
+"quickly"
+],
+"pos": [
+"adverb (fukushi)",
+"adverb taking the 'to' particle"
+]
+},
+{
+"theme": "K",
+"word": "へとへと",
+"reading": "へとへと",
+"gloss": [
+"completely exhausted",
+"dead tired",
+"knackered"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "K",
+"word": "ぐらぐら",
+"reading": "ぐらぐら",
+"gloss": [
+"wobbling",
+"tottering",
+"shaking",
+"unstably",
+"unsteadily"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"adverb (fukushi)"
+]
+},
+{
+"theme": "K",
+"word": "くたくた",
+"reading": "くたくた",
+"gloss": [
+"exhausted",
+"worn out",
+"dead tired",
+"battered (esp. of clothing)",
+"worn out"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"adverb (fukushi)"
+]
+},
+{
+"theme": "K",
+"word": "ごちゃごちゃ",
+"reading": "ごちゃごちゃ",
+"gloss": [
+"messy",
+"confused",
+"chaotic",
+"disorderly",
+"mixed-up"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"adverb (fukushi)"
+]
+},
+{
+"theme": "K",
+"word": "ばたばた",
+"reading": "ばたばた",
+"gloss": [
+"flapping",
+"rattling",
+"fluttering",
+"(running) with a clatter",
+"noisily"
+],
+"pos": [
+"adverb (fukushi)",
+"adverb taking the 'to' particle"
+]
+},
+{
+"theme": "K",
+"word": "にやにや",
+"reading": "にやにや",
+"gloss": [
+"grinning",
+"smirking"
+],
+"pos": [
+"adverb (fukushi)",
+"adverb taking the 'to' particle"
+]
+},
+{
+"theme": "K",
+"word": "しっとり",
+"reading": "しっとり",
+"gloss": [
+"damp",
+"moist",
+"(slightly) wet",
+"quiet",
+"calm"
+],
+"pos": [
+"adverb (fukushi)",
+"adverb taking the 'to' particle"
+]
+},
+{
+"theme": "K",
+"word": "最新",
+"reading": "さいしん",
+"gloss": [
+"latest",
+"newest",
+"late-breaking (news)"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "K",
+"word": "最大",
+"reading": "さいだい",
+"gloss": [
+"biggest",
+"greatest",
+"largest",
+"maximum"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "K",
+"word": "最小",
+"reading": "さいしょう",
+"gloss": [
+"smallest (in size, degree, etc.)",
+"least",
+"minimum",
+"minimal"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "K",
+"word": "最適",
+"reading": "さいてき",
+"gloss": [
+"most suitable",
+"optimum",
+"optimal",
+"best"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "最良",
+"reading": "さいりょう",
+"gloss": [
+"the best",
+"ideal"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "常日頃",
+"reading": "つねひごろ",
+"gloss": [
+"everyday",
+"always",
+"at all times",
+"frequently"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "K",
+"word": "四六時中",
+"reading": "しろくじちゅう",
+"gloss": [
+"around the clock",
+"day and night"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "気取る",
+"reading": "きどる",
+"gloss": [
+"to be affected",
+"to put on airs",
+"to act like (something one isn't)",
+"to pretend to be"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "気にする",
+"reading": "きにする",
+"gloss": [
+"to mind (negative nuance)",
+"to care about",
+"to worry",
+"to pay undue (amount of) attention to (something)"
+],
+"pos": [
+"expressions (phrases, clauses, etc.)",
+"suru verb - included"
+]
+},
+{
+"theme": "L",
+"word": "目覚まし",
+"reading": "めざまし",
+"gloss": [
+"alarm clock",
+"waking up",
+"keeping oneself awake",
+"early-morning treat (traditionally given to children in some parts of Japan)",
+"wake-up sweet"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "割り当てる",
+"reading": "わりあてる",
+"gloss": [
+"to assign",
+"to allot",
+"to allocate",
+"to divide among",
+"to distribute"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "割り切る",
+"reading": "わりきる",
+"gloss": [
+"to find a clear solution",
+"to come to a clean decision",
+"to give a clear explanation",
+"to reason out",
+"to conclude"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "打ち解ける",
+"reading": "うちとける",
+"gloss": [
+"to open up (to someone)",
+"to become unreserved",
+"to lower one's guard",
+"to become friendly (with)",
+"to feel at ease"
+],
+"pos": [
+"Ichidan verb",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "打ち破る",
+"reading": "うちやぶる",
+"gloss": [
+"to break",
+"to smash",
+"to defeat",
+"to destroy",
+"to eliminate"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "持ち帰る",
+"reading": "もちかえる",
+"gloss": [
+"to take home",
+"to carry home",
+"to bring back home",
+"to take out (e.g. food)"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "持ち運ぶ",
+"reading": "もちはこぶ",
+"gloss": [
+"to carry",
+"to bring (to a place)"
+],
+"pos": [
+"Godan verb with 'bu' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "持ち寄る",
+"reading": "もちよる",
+"gloss": [
+"to gather (bringing something)",
+"to gather (to exchange something)"
+],
+"pos": [
+"Godan verb with 'ru' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "出向く",
+"reading": "でむく",
+"gloss": [
+"to head out (for)",
+"to head (to)",
+"to go (to)",
+"to leave (for)"
+],
+"pos": [
+"Godan verb with 'ku' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "L",
+"word": "出し合う",
+"reading": "だしあう",
+"gloss": [
+"to contribute jointly"
+],
+"pos": [
+"Godan verb with 'u' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "受け答え",
+"reading": "うけこたえ",
+"gloss": [
+"reply",
+"response",
+"answer"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "受け流す",
+"reading": "うけながす",
+"gloss": [
+"to ward off (e.g. an attack)",
+"to fend off (e.g. a question)",
+"to elude",
+"to evade",
+"to dodge"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "買い込む",
+"reading": "かいこむ",
+"gloss": [
+"to buy in quantity",
+"to buy a lot (of)",
+"to stock up (on)",
+"to lay in"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "売り込む",
+"reading": "うりこむ",
+"gloss": [
+"to build a market for",
+"to promote (a product)",
+"to sell",
+"to become well known",
+"to promote oneself"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "貸し出す",
+"reading": "かしだす",
+"gloss": [
+"to lend",
+"to loan",
+"to let out on hire"
+],
+"pos": [
+"Godan verb with 'su' ending",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "借り入れる",
+"reading": "かりいれる",
+"gloss": [
+"to borrow",
+"to rent",
+"to lease",
+"to charter"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "任せ",
+"reading": "まかせ",
+"gloss": [
+"leaving everything up to someone else"
+],
+"pos": [
+"noun, used as a suffix"
+]
+},
+{
+"theme": "G",
+"word": "食費",
+"reading": "しょくひ",
+"gloss": [
+"food expenses",
+"money for food",
+"charge for board"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "食後",
+"reading": "しょくご",
+"gloss": [
+"after a meal"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "食前",
+"reading": "しょくぜん",
+"gloss": [
+"before meals"
+],
+"pos": [
+"adverb (fukushi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "G",
+"word": "冷水",
+"reading": "れいすい",
+"gloss": [
+"cold water"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "初雪",
+"reading": "はつゆき",
+"gloss": [
+"first snow (of the season)",
+"first snowfall"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "大雪",
+"reading": "おおゆき",
+"gloss": [
+"heavy snow",
+"heavy snowfall",
+"\"major snow\" solar term (approx. Dec. 7)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "田畑",
+"reading": "たはた",
+"gloss": [
+"fields (of rice and other crops)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "集合住宅",
+"reading": "しゅうごうじゅうたく",
+"gloss": [
+"apartment building",
+"housing complex"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "間取り",
+"reading": "まどり",
+"gloss": [
+"layout (of a house or apartment)",
+"arrangement of rooms"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "和室",
+"reading": "わしつ",
+"gloss": [
+"Japanese-style room"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "洋室",
+"reading": "ようしつ",
+"gloss": [
+"Western-style room"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "違法",
+"reading": "いほう",
+"gloss": [
+"illegal",
+"illicit",
+"unlawful"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "合法",
+"reading": "ごうほう",
+"gloss": [
+"legal",
+"lawful",
+"legitimate"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "N",
+"word": "不法",
+"reading": "ふほう",
+"gloss": [
+"unlawful",
+"illegal",
+"unreasonable",
+"outrageous",
+"unjust"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "正誤",
+"reading": "せいご",
+"gloss": [
+"correct or incorrect",
+"right or wrong",
+"accuracy",
+"correction (of errors)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "O",
+"word": "合否",
+"reading": "ごうひ",
+"gloss": [
+"success or failure",
+"result"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "J",
+"word": "同様に",
+"reading": "どうように",
+"gloss": [
+"identically",
+"in the (exact) same way",
+"similarly"
+],
+"pos": [
+"adverb (fukushi)"
+]
+},
+{
+"theme": "J",
+"word": "同じく",
+"reading": "おなじく",
+"gloss": [
+"in the same way",
+"like",
+"likewise",
+"similarly"
+],
+"pos": [
+"adverb (fukushi)",
+"conjunction"
+]
+},
+{
+"theme": "J",
+"word": "反面",
+"reading": "はんめん",
+"gloss": [
+"while",
+"although",
+"though",
+"but",
+"(but) on the other hand"
+],
+"pos": [
+"conjunction",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "路地",
+"reading": "ろじ",
+"gloss": [
+"alley",
+"alleyway",
+"lane",
+"path through a gate or garden",
+"teahouse garden"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "反対側",
+"reading": "はんたいがわ",
+"gloss": [
+"opposite side",
+"opposition"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "向こう側",
+"reading": "むこうがわ",
+"gloss": [
+"other side",
+"opposite side",
+"other party"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "M",
+"word": "用地",
+"reading": "ようち",
+"gloss": [
+"site"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "事後",
+"reading": "じご",
+"gloss": [
+"after",
+"post",
+"ex-",
+"after the fact",
+"ex post"
+],
+"pos": [
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "難点",
+"reading": "なんてん",
+"gloss": [
+"fault",
+"weakness",
+"flaw",
+"defect",
+"drawback"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "出身地",
+"reading": "しゅっしんち",
+"gloss": [
+"the place one comes from",
+"one's birthplace",
+"one's hometown"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "下校",
+"reading": "げこう",
+"gloss": [
+"leaving school (at the end of the day)",
+"getting out of school",
+"coming home from school"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "備品",
+"reading": "びひん",
+"gloss": [
+"equipment",
+"fixtures",
+"furnishings",
+"fittings",
+"furniture"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "試作",
+"reading": "しさく",
+"gloss": [
+"trial manufacture",
+"experiment",
+"test piece",
+"prototype"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "試用",
+"reading": "しよう",
+"gloss": [
+"trial",
+"trying out",
+"giving (something) a trial"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "試食",
+"reading": "ししょく",
+"gloss": [
+"sampling food",
+"tasting",
+"trying"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "試着",
+"reading": "しちゃく",
+"gloss": [
+"trying on clothes"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "L",
+"word": "挨拶回り",
+"reading": "あいさつまわり",
+"gloss": [
+"courtesy call",
+"going around to say hello (or goodbye) to everybody",
+"making the rounds"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "行き来",
+"reading": "ゆきき",
+"gloss": [
+"coming and going",
+"keeping in touch",
+"visiting each other",
+"street traffic",
+"highway"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "食い違い",
+"reading": "くいちがい",
+"gloss": [
+"difference",
+"disagreement",
+"conflict",
+"clash",
+"discrepancy"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "見違える",
+"reading": "みちがえる",
+"gloss": [
+"to mistake (for something or someone else)",
+"to be unable to recognize"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "取り違える",
+"reading": "とりちがえる",
+"gloss": [
+"to mistake one thing for another",
+"to mix up two things",
+"to confuse two things",
+"to take by mistake",
+"to misunderstand"
+],
+"pos": [
+"Ichidan verb",
+"transitive verb"
+]
+},
+{
+"theme": "L",
+"word": "思い違い",
+"reading": "おもいちがい",
+"gloss": [
+"misunderstanding",
+"misapprehension",
+"misconception",
+"false impression",
+"wrong idea"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "聞き違い",
+"reading": "ききちがい",
+"gloss": [
+"mishearing"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "言い間違い",
+"reading": "いいまちがい",
+"gloss": [
+"slip of the tongue",
+"misstatement",
+"verbal slip-up"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "L",
+"word": "書き間違い",
+"reading": "かきまちがい",
+"gloss": [
+"slip of the pen",
+"mistake in writing",
+"misspelling",
+"lapsus calami"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "半身",
+"reading": "はんしん",
+"gloss": [
+"half the body",
+"half length"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "E",
+"word": "足首",
+"reading": "あしくび",
+"gloss": [
+"ankle"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "指先",
+"reading": "ゆびさき",
+"gloss": [
+"fingertip",
+"finger",
+"toe tip",
+"toe"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "E",
+"word": "顔つき",
+"reading": "かおつき",
+"gloss": [
+"(outward) looks",
+"features",
+"face",
+"countenance",
+"expression"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "E",
+"word": "目つき",
+"reading": "めつき",
+"gloss": [
+"look (in someone's eyes)",
+"expression (of the eyes)",
+"eyes"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "気長",
+"reading": "きなが",
+"gloss": [
+"patient",
+"unhurried",
+"leisurely"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "D",
+"word": "気さく",
+"reading": "きさく",
+"gloss": [
+"friendly",
+"openhearted",
+"sociable",
+"amiable",
+"good-humored"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)"
+]
+},
+{
+"theme": "D",
+"word": "気難しい",
+"reading": "きむずかしい",
+"gloss": [
+"hard to please",
+"difficult",
+"particular",
+"fussy",
+"choosy"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "D",
+"word": "気まずい",
+"reading": "きまずい",
+"gloss": [
+"unpleasant",
+"awkward",
+"embarrassing",
+"uneasy"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "D",
+"word": "気がかり",
+"reading": "きがかり",
+"gloss": [
+"worry",
+"anxiety",
+"concern"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "F",
+"word": "洗面台",
+"reading": "せんめんだい",
+"gloss": [
+"washbasin",
+"washstand"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "小雨",
+"reading": "こさめ",
+"gloss": [
+"light rain",
+"drizzle"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "小雪",
+"reading": "こゆき",
+"gloss": [
+"light snow"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "H",
+"word": "冷え込む",
+"reading": "ひえこむ",
+"gloss": [
+"to get (very) cold",
+"to get (much) colder",
+"to feel very cold (of the body)",
+"to be chilled to the bone",
+"to worsen (of relations, economic conditions, etc.)"
+],
+"pos": [
+"Godan verb with 'mu' ending",
+"intransitive verb"
+]
+},
+{
+"theme": "A",
+"word": "品切れ",
+"reading": "しなぎれ",
+"gloss": [
+"out of stock",
+"sold out"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"nouns which may take the genitive case particle 'no'"
+]
+},
+{
+"theme": "A",
+"word": "発送",
+"reading": "はっそう",
+"gloss": [
+"sending",
+"forwarding",
+"shipping"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "仕入れ",
+"reading": "しいれ",
+"gloss": [
+"buying (of stock, materials, etc.)",
+"purchasing",
+"stocking",
+"laying in",
+"procurement"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "取引先",
+"reading": "とりひきさき",
+"gloss": [
+"customer",
+"client",
+"client company",
+"business connection",
+"trade partner"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "運休",
+"reading": "うんきゅう",
+"gloss": [
+"suspension (of a transportation service)",
+"cancellation",
+"stoppage"
+],
+"pos": [
+"intransitive verb",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "払い戻し",
+"reading": "はらいもどし",
+"gloss": [
+"repayment",
+"refund",
+"payback"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "払い込み",
+"reading": "はらいこみ",
+"gloss": [
+"payment"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "引き落とし",
+"reading": "ひきおとし",
+"gloss": [
+"debit",
+"withdrawal",
+"pulling (one's opponent) down",
+"frontal pull-down",
+"hiki-otoshi"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "上乗せ",
+"reading": "うわのせ",
+"gloss": [
+"adding (an extra amount)",
+"increasing",
+"tacking on (a charge)"
+],
+"pos": [
+"noun (common) (futsuumeishi)",
+"noun or participle which takes the aux. verb suru"
+]
+},
+{
+"theme": "A",
+"word": "目途",
+"reading": "めど",
+"gloss": [
+"aim",
+"goal",
+"prospect",
+"outlook"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "日程表",
+"reading": "にっていひょう",
+"gloss": [
+"schedule",
+"itinerary"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "予定表",
+"reading": "よていひょう",
+"gloss": [
+"schedule",
+"program",
+"programme",
+"itinerary"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "早見表",
+"reading": "はやみひょう",
+"gloss": [
+"simplified chart",
+"quick reference table"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "年表",
+"reading": "ねんぴょう",
+"gloss": [
+"chronological table"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "説明書",
+"reading": "せつめいしょ",
+"gloss": [
+"(printed) instructions",
+"manual",
+"explanatory leaflet (pamphlet, note)",
+"description"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "注文書",
+"reading": "ちゅうもんしょ",
+"gloss": [
+"written order",
+"order form"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "受取人",
+"reading": "うけとりにん",
+"gloss": [
+"recipient (e.g. of mail)",
+"addressee",
+"payee",
+"beneficiary"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "送り先",
+"reading": "おくりさき",
+"gloss": [
+"destination",
+"recipient",
+"addressee"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "A",
+"word": "問い合わせ先",
+"reading": "といあわせさき",
+"gloss": [
+"contact information (for inquiries; e.g. corporate phone number)",
+"reference (e.g. personal reference)"
+],
+"pos": [
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "無愛想",
+"reading": "ぶあいそう",
+"gloss": [
+"unsociable",
+"unfriendly",
+"blunt",
+"surly",
+"curt"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "面倒くさい",
+"reading": "めんどくさい",
+"gloss": [
+"bothersome",
+"tiresome",
+"bother to do"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "D",
+"word": "気恥ずかしい",
+"reading": "きはずかしい",
+"gloss": [
+"embarrassed",
+"feeling ashamed",
+"feeling awkward"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "D",
+"word": "後ろめたい",
+"reading": "うしろめたい",
+"gloss": [
+"guilty (feeling, conscience, look, etc.)",
+"(feeling) uneasy"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "D",
+"word": "もどかしい",
+"reading": "もどかしい",
+"gloss": [
+"irritating",
+"irritated",
+"frustrating",
+"vexing",
+"(feeling things are) not quick enough"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "D",
+"word": "忙しない",
+"reading": "せわしない",
+"gloss": [
+"restless",
+"fidgety",
+"in a hurry"
+],
+"pos": [
+"adjective (keiyoushi)"
+]
+},
+{
+"theme": "D",
+"word": "気まま",
+"reading": "きまま",
+"gloss": [
+"willful",
+"wilful",
+"selfish",
+"self-centered",
+"egoistic"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+},
+{
+"theme": "D",
+"word": "好き勝手",
+"reading": "すきかって",
+"gloss": [
+"doing whatever one pleases",
+"selfishness",
+"self-indulgence"
+],
+"pos": [
+"adjectival nouns or quasi-adjectives (keiyodoshi)",
+"noun (common) (futsuumeishi)"
+]
+}
+]
